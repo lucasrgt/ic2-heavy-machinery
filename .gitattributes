@@ -1,0 +1,5 @@
+# Shell hooks must run in Git Bash. Authored sources retain their hashed bytes.
+*.sh text eol=lf
+.githooks/* text eol=lf
+*.bbmodel -text
+art/fractionator/*.json -text
