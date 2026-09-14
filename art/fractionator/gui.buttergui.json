@@ -1,0 +1,2479 @@
+{
+  "version": 1,
+  "root": {
+    "id": "screen",
+    "name": "Fractionator",
+    "kind": "screen",
+    "children": [
+      {
+        "id": "w24",
+        "name": "player",
+        "kind": "player",
+        "children": []
+      },
+      {
+        "id": "b3",
+        "name": "Processing",
+        "kind": "progress",
+        "children": []
+      },
+      {
+        "id": "b1",
+        "name": "Energy",
+        "kind": "energy",
+        "children": []
+      },
+      {
+        "id": "b2",
+        "name": "Water",
+        "kind": "tank",
+        "children": []
+      },
+      {
+        "id": "b4",
+        "name": "Feed",
+        "kind": "tank",
+        "children": []
+      },
+      {
+        "id": "b5",
+        "name": "Fuel",
+        "kind": "tank",
+        "children": []
+      }
+    ]
+  },
+  "hidden": [],
+  "locked": [],
+  "target": "b1.7.3",
+  "positions": {
+    "w24": {
+      "x": 7,
+      "y": 83
+    },
+    "b3": {
+      "x": 104,
+      "y": 35
+    },
+    "b1": {
+      "x": 17,
+      "y": 21
+    },
+    "b2": {
+      "x": 51,
+      "y": 21
+    },
+    "b4": {
+      "x": 77,
+      "y": 21
+    },
+    "b5": {
+      "x": 138,
+      "y": 21
+    }
+  },
+  "library": {
+    "ic2-classic@1.4.0": {
+      "schema": "butter.pack.v1",
+      "id": "ic2-classic",
+      "version": "1.4.0",
+      "title": "IndustrialCraft 2",
+      "targets": [
+        "b1.7.3"
+      ],
+      "categories": [
+        {
+          "id": "heavy",
+          "title": "Heavy machines · glass",
+          "parent": "original"
+        },
+        {
+          "id": "single",
+          "title": "Single-block machines",
+          "parent": "original"
+        },
+        {
+          "id": "process",
+          "title": "Processing",
+          "parent": "original"
+        },
+        {
+          "id": "inventory",
+          "title": "Inventory",
+          "parent": "original"
+        },
+        {
+          "id": "chrome",
+          "title": "Panels and text",
+          "parent": "original"
+        },
+        {
+          "id": "original",
+          "title": "IC2 v1.00 · original"
+        },
+        {
+          "id": "extensions",
+          "title": "Heavy Machinery · extensions"
+        },
+        {
+          "id": "fluids",
+          "title": "Fluid gauges",
+          "parent": "extensions"
+        },
+        {
+          "id": "legacy",
+          "title": "Legacy draft gauges",
+          "parent": "extensions"
+        }
+      ],
+      "components": [
+        {
+          "schema": "butter.component.v1",
+          "id": "energy-glass",
+          "title": "Heavy energy · generator glass",
+          "category": "heavy",
+          "base": "energy",
+          "variants": [
+            {
+              "id": "generator",
+              "title": "Horizontal · original · 32×17",
+              "w": 32,
+              "h": 17,
+              "base_variant": "tall",
+              "layers": [
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 0,
+                  "w": 32,
+                  "h": 17,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    35,
+                    32,
+                    17
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 4,
+                  "y": 0,
+                  "w": 24,
+                  "h": 17,
+                  "value": "level",
+                  "direction": "right",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    14,
+                    24,
+                    17
+                  ],
+                  "frame_ms": 100
+                }
+              ],
+              "props": {
+                "width": 32,
+                "height": 17
+              },
+              "resize": [
+                4,
+                4,
+                4,
+                4
+              ]
+            },
+            {
+              "id": "horizontal-thin",
+              "title": "Horizontal · thin · 32×9",
+              "w": 32,
+              "h": 9,
+              "base_variant": "tall",
+              "layers": [
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 0,
+                  "w": 32,
+                  "h": 1,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    35,
+                    32,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 4,
+                  "y": 0,
+                  "w": 24,
+                  "h": 1,
+                  "value": "level",
+                  "direction": "right",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    14,
+                    24,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 1,
+                  "w": 32,
+                  "h": 1,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    36,
+                    32,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 4,
+                  "y": 1,
+                  "w": 24,
+                  "h": 1,
+                  "value": "level",
+                  "direction": "right",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    15,
+                    24,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 2,
+                  "w": 32,
+                  "h": 1,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    38,
+                    32,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 4,
+                  "y": 2,
+                  "w": 24,
+                  "h": 1,
+                  "value": "level",
+                  "direction": "right",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    17,
+                    24,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 3,
+                  "w": 32,
+                  "h": 3,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    40,
+                    32,
+                    3
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 4,
+                  "y": 3,
+                  "w": 24,
+                  "h": 3,
+                  "value": "level",
+                  "direction": "right",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    19,
+                    24,
+                    3
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 6,
+                  "w": 32,
+                  "h": 1,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    48,
+                    32,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 4,
+                  "y": 6,
+                  "w": 24,
+                  "h": 1,
+                  "value": "level",
+                  "direction": "right",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    27,
+                    24,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 7,
+                  "w": 32,
+                  "h": 1,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    49,
+                    32,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 4,
+                  "y": 7,
+                  "w": 24,
+                  "h": 1,
+                  "value": "level",
+                  "direction": "right",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    28,
+                    24,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 8,
+                  "w": 32,
+                  "h": 1,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    51,
+                    32,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 4,
+                  "y": 8,
+                  "w": 24,
+                  "h": 1,
+                  "value": "level",
+                  "direction": "right",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    30,
+                    24,
+                    1
+                  ],
+                  "frame_ms": 100
+                }
+              ],
+              "props": {
+                "width": 32,
+                "height": 9
+              },
+              "semantics": {
+                "attributes": {
+                  "ic2.source-transform": "Original rows retained at 1:1 pixel size; compact frame."
+                }
+              },
+              "resize": [
+                4,
+                3,
+                4,
+                3
+              ]
+            },
+            {
+              "id": "vertical",
+              "title": "Vertical · 17×32",
+              "w": 17,
+              "h": 32,
+              "base_variant": "tall",
+              "layers": [
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 0,
+                  "w": 17,
+                  "h": 32,
+                  "rotation": 270,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    35,
+                    32,
+                    17
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 4,
+                  "w": 17,
+                  "h": 24,
+                  "rotation": 270,
+                  "value": "level",
+                  "direction": "up",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    14,
+                    24,
+                    17
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "rect",
+                  "x": 1,
+                  "y": 0,
+                  "w": 15,
+                  "h": 1,
+                  "color": "#ffffff"
+                },
+                {
+                  "type": "rect",
+                  "x": 1,
+                  "y": 31,
+                  "w": 15,
+                  "h": 1,
+                  "color": "#373737"
+                },
+                {
+                  "type": "rect",
+                  "x": 3,
+                  "y": 3,
+                  "w": 11,
+                  "h": 1,
+                  "color": "#373737"
+                },
+                {
+                  "type": "rect",
+                  "x": 3,
+                  "y": 28,
+                  "w": 11,
+                  "h": 1,
+                  "color": "#ffffff"
+                }
+              ],
+              "props": {
+                "width": 17,
+                "height": 32
+              },
+              "semantics": {
+                "attributes": {
+                  "ic2.source-transform": "Original pixels quarter-turned; fixed light direction on end caps."
+                }
+              },
+              "resize": [
+                4,
+                4,
+                4,
+                4
+              ]
+            },
+            {
+              "id": "vertical-thin",
+              "title": "Vertical · thin · 9×32",
+              "w": 9,
+              "h": 32,
+              "base_variant": "tall",
+              "layers": [
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 0,
+                  "w": 1,
+                  "h": 32,
+                  "rotation": 270,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    35,
+                    32,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 4,
+                  "w": 1,
+                  "h": 24,
+                  "rotation": 270,
+                  "value": "level",
+                  "direction": "up",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    14,
+                    24,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 1,
+                  "y": 0,
+                  "w": 1,
+                  "h": 32,
+                  "rotation": 270,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    36,
+                    32,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 1,
+                  "y": 4,
+                  "w": 1,
+                  "h": 24,
+                  "rotation": 270,
+                  "value": "level",
+                  "direction": "up",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    15,
+                    24,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 2,
+                  "y": 0,
+                  "w": 1,
+                  "h": 32,
+                  "rotation": 270,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    38,
+                    32,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 2,
+                  "y": 4,
+                  "w": 1,
+                  "h": 24,
+                  "rotation": 270,
+                  "value": "level",
+                  "direction": "up",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    17,
+                    24,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 3,
+                  "y": 0,
+                  "w": 3,
+                  "h": 32,
+                  "rotation": 270,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    40,
+                    32,
+                    3
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 3,
+                  "y": 4,
+                  "w": 3,
+                  "h": 24,
+                  "rotation": 270,
+                  "value": "level",
+                  "direction": "up",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    19,
+                    24,
+                    3
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 6,
+                  "y": 0,
+                  "w": 1,
+                  "h": 32,
+                  "rotation": 270,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    48,
+                    32,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 6,
+                  "y": 4,
+                  "w": 1,
+                  "h": 24,
+                  "rotation": 270,
+                  "value": "level",
+                  "direction": "up",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    27,
+                    24,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 7,
+                  "y": 0,
+                  "w": 1,
+                  "h": 32,
+                  "rotation": 270,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    49,
+                    32,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 7,
+                  "y": 4,
+                  "w": 1,
+                  "h": 24,
+                  "rotation": 270,
+                  "value": "level",
+                  "direction": "up",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    28,
+                    24,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 8,
+                  "y": 0,
+                  "w": 1,
+                  "h": 32,
+                  "rotation": 270,
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    90,
+                    51,
+                    32,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 8,
+                  "y": 4,
+                  "w": 1,
+                  "h": 24,
+                  "rotation": 270,
+                  "value": "level",
+                  "direction": "up",
+                  "asset": "GUIGenerator.png",
+                  "frames": 1,
+                  "crop": [
+                    176,
+                    30,
+                    24,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "rect",
+                  "x": 1,
+                  "y": 0,
+                  "w": 7,
+                  "h": 1,
+                  "color": "#ffffff"
+                },
+                {
+                  "type": "rect",
+                  "x": 1,
+                  "y": 31,
+                  "w": 7,
+                  "h": 1,
+                  "color": "#373737"
+                },
+                {
+                  "type": "rect",
+                  "x": 2,
+                  "y": 3,
+                  "w": 5,
+                  "h": 1,
+                  "color": "#373737"
+                },
+                {
+                  "type": "rect",
+                  "x": 2,
+                  "y": 28,
+                  "w": 5,
+                  "h": 1,
+                  "color": "#ffffff"
+                }
+              ],
+              "props": {
+                "width": 9,
+                "height": 32
+              },
+              "semantics": {
+                "attributes": {
+                  "ic2.source-transform": "Original pixels quarter-turned; fixed light direction on end caps."
+                }
+              },
+              "resize": [
+                3,
+                4,
+                3,
+                4
+              ]
+            }
+          ],
+          "description": "IC2 generator glass with adjustable width and height. Fixed pixel borders and tiled glass; horizontal or bottom-up vertical fill.",
+          "fields": [
+            {
+              "key": "width",
+              "label": "Width (px)",
+              "type": "number",
+              "default": 32,
+              "min": 9,
+              "max": 176
+            },
+            {
+              "key": "height",
+              "label": "Height (px)",
+              "type": "number",
+              "default": 17,
+              "min": 9,
+              "max": 166
+            }
+          ],
+          "preview": {
+            "level": 65
+          },
+          "semantics": {
+            "capabilities": [
+              "energy.store",
+              "energy.inspect"
+            ],
+            "attributes": {
+              "ic2.source": "ic2.GuiGenerator.a(float)",
+              "ic2.fill-rule": "gaugeStorageScaled(24); overlay at GUI (94,35), source (176,14), height 17.",
+              "ic2.usage": "Preferred Heavy Machinery energy gauge; user decision 2026-09-09."
+            }
+          },
+          "draw_base": false,
+          "layers": [],
+          "binding_hints": {
+            "value": "energyStored",
+            "max": "energyCapacity"
+          }
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "energy-storage",
+          "title": "Storage energy · BatBox / MFE / MFSU",
+          "category": "heavy",
+          "base": "energy",
+          "variants": [
+            {
+              "id": "original",
+              "title": "Original pixels",
+              "w": 32,
+              "h": 17,
+              "base_variant": "tall"
+            }
+          ],
+          "description": "gaugeEnergyScaled(24)+1 width; overlay at GUI (79,34), source (176,14), height 16.",
+          "fields": [],
+          "preview": {
+            "level": 65
+          },
+          "semantics": {
+            "capabilities": [
+              "energy.store",
+              "energy.inspect"
+            ],
+            "attributes": {
+              "ic2.source": "ic2.GuiElectricBlock.a(float)",
+              "ic2.fill-rule": "gaugeEnergyScaled(24)+1 width; overlay at GUI (79,34), source (176,14), height 16."
+            }
+          },
+          "draw_base": false,
+          "layers": [
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 32,
+              "h": 17,
+              "asset": "GUIElectricBlock.png",
+              "frames": 1,
+              "crop": [
+                75,
+                34,
+                32,
+                17
+              ],
+              "frame_ms": 100
+            },
+            {
+              "type": "image",
+              "x": 4,
+              "y": 0,
+              "w": 25,
+              "h": 16,
+              "value": "level",
+              "direction": "right",
+              "asset": "GUIElectricBlock.png",
+              "frames": 1,
+              "crop": [
+                176,
+                14,
+                25,
+                16
+              ],
+              "frame_ms": 100
+            }
+          ],
+          "binding_hints": {
+            "value": "energyStored",
+            "max": "energyCapacity"
+          }
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "energy-bolt",
+          "title": "Single-block energy · red lightning",
+          "category": "single",
+          "base": "energy",
+          "variants": [
+            {
+              "id": "original",
+              "title": "Original pixels",
+              "w": 14,
+              "h": 14,
+              "base_variant": "tall"
+            }
+          ],
+          "description": "gaugeFuelScaled(14); bottom-up crop from source (176,14-scaled).",
+          "fields": [],
+          "preview": {
+            "level": 65
+          },
+          "semantics": {
+            "capabilities": [
+              "energy.store",
+              "energy.inspect"
+            ],
+            "attributes": {
+              "ic2.source": "ic2.GuiMacerator.a(float)",
+              "ic2.fill-rule": "gaugeFuelScaled(14); bottom-up crop from source (176,14-scaled).",
+              "ic2.usage": "Standard single-block machine energy gauge."
+            }
+          },
+          "draw_base": false,
+          "layers": [
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 14,
+              "h": 14,
+              "asset": "GUIMacerator.png",
+              "frames": 1,
+              "crop": [
+                56,
+                36,
+                14,
+                14
+              ],
+              "frame_ms": 100
+            },
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 14,
+              "h": 14,
+              "value": "level",
+              "direction": "up",
+              "asset": "GUIMacerator.png",
+              "frames": 1,
+              "crop": [
+                176,
+                0,
+                14,
+                14
+              ],
+              "frame_ms": 100
+            }
+          ],
+          "binding_hints": {
+            "value": "energyStored",
+            "max": "energyCapacity"
+          }
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "progress-macerator",
+          "title": "Macerator · crushing",
+          "category": "process",
+          "base": "progress",
+          "variants": [
+            {
+              "id": "original",
+              "title": "Original pixels",
+              "w": 25,
+              "h": 16,
+              "base_variant": "arrow"
+            }
+          ],
+          "description": "gaugeProgressScaled(24)+1 width; GUI (79,34), source (176,14), height 16.",
+          "fields": [],
+          "preview": {
+            "level": 65
+          },
+          "semantics": {
+            "attributes": {
+              "ic2.source": "ic2.GuiMacerator.a(float)",
+              "ic2.fill-rule": "gaugeProgressScaled(24)+1 width; GUI (79,34), source (176,14), height 16."
+            }
+          },
+          "draw_base": false,
+          "layers": [
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 25,
+              "h": 16,
+              "asset": "GUIMacerator.png",
+              "frames": 1,
+              "crop": [
+                79,
+                34,
+                25,
+                16
+              ],
+              "frame_ms": 100
+            },
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 25,
+              "h": 16,
+              "value": "level",
+              "direction": "right",
+              "asset": "GUIMacerator.png",
+              "frames": 1,
+              "crop": [
+                176,
+                14,
+                25,
+                16
+              ],
+              "frame_ms": 100
+            }
+          ],
+          "binding_hints": {
+            "value": "processProgress",
+            "max": "processDuration"
+          }
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "progress-extractor",
+          "title": "Extractor · extraction",
+          "category": "process",
+          "base": "progress",
+          "variants": [
+            {
+              "id": "original",
+              "title": "Original pixels",
+              "w": 25,
+              "h": 16,
+              "base_variant": "arrow"
+            }
+          ],
+          "description": "gaugeProgressScaled(24)+1 width; GUI (79,34), source (176,14), height 16.",
+          "fields": [],
+          "preview": {
+            "level": 65
+          },
+          "semantics": {
+            "attributes": {
+              "ic2.source": "ic2.GuiExtractor.a(float)",
+              "ic2.fill-rule": "gaugeProgressScaled(24)+1 width; GUI (79,34), source (176,14), height 16."
+            }
+          },
+          "draw_base": false,
+          "layers": [
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 25,
+              "h": 16,
+              "asset": "GUIExtractor.png",
+              "frames": 1,
+              "crop": [
+                79,
+                34,
+                25,
+                16
+              ],
+              "frame_ms": 100
+            },
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 25,
+              "h": 16,
+              "value": "level",
+              "direction": "right",
+              "asset": "GUIExtractor.png",
+              "frames": 1,
+              "crop": [
+                176,
+                14,
+                25,
+                16
+              ],
+              "frame_ms": 100
+            }
+          ],
+          "binding_hints": {
+            "value": "processProgress",
+            "max": "processDuration"
+          }
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "progress-compressor",
+          "title": "Compressor · compression",
+          "category": "process",
+          "base": "progress",
+          "variants": [
+            {
+              "id": "original",
+              "title": "Original pixels",
+              "w": 25,
+              "h": 16,
+              "base_variant": "arrow"
+            }
+          ],
+          "description": "gaugeProgressScaled(24)+1 width; GUI (79,34), source (176,14), height 16.",
+          "fields": [],
+          "preview": {
+            "level": 65
+          },
+          "semantics": {
+            "attributes": {
+              "ic2.source": "ic2.GuiCompressor.a(float)",
+              "ic2.fill-rule": "gaugeProgressScaled(24)+1 width; GUI (79,34), source (176,14), height 16."
+            }
+          },
+          "draw_base": false,
+          "layers": [
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 25,
+              "h": 16,
+              "asset": "GUICompressor.png",
+              "frames": 1,
+              "crop": [
+                79,
+                34,
+                25,
+                16
+              ],
+              "frame_ms": 100
+            },
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 25,
+              "h": 16,
+              "value": "level",
+              "direction": "right",
+              "asset": "GUICompressor.png",
+              "frames": 1,
+              "crop": [
+                176,
+                14,
+                25,
+                16
+              ],
+              "frame_ms": 100
+            }
+          ],
+          "binding_hints": {
+            "value": "processProgress",
+            "max": "processDuration"
+          }
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "progress-recycler",
+          "title": "Recycler · recycling",
+          "category": "process",
+          "base": "progress",
+          "variants": [
+            {
+              "id": "original",
+              "title": "Original pixels",
+              "w": 25,
+              "h": 16,
+              "base_variant": "arrow"
+            }
+          ],
+          "description": "gaugeProgressScaled(24)+1 width; GUI (79,34), source (176,14), height 16.",
+          "fields": [],
+          "preview": {
+            "level": 65
+          },
+          "semantics": {
+            "attributes": {
+              "ic2.source": "ic2.GuiRecycler.a(float)",
+              "ic2.fill-rule": "gaugeProgressScaled(24)+1 width; GUI (79,34), source (176,14), height 16."
+            }
+          },
+          "draw_base": false,
+          "layers": [
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 25,
+              "h": 16,
+              "asset": "GUIRecycler.png",
+              "frames": 1,
+              "crop": [
+                79,
+                34,
+                25,
+                16
+              ],
+              "frame_ms": 100
+            },
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 25,
+              "h": 16,
+              "value": "level",
+              "direction": "right",
+              "asset": "GUIRecycler.png",
+              "frames": 1,
+              "crop": [
+                176,
+                14,
+                25,
+                16
+              ],
+              "frame_ms": 100
+            }
+          ],
+          "binding_hints": {
+            "value": "processProgress",
+            "max": "processDuration"
+          }
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "progress-furnace",
+          "title": "Electric furnace · arrow",
+          "category": "process",
+          "base": "progress",
+          "variants": [
+            {
+              "id": "original",
+              "title": "Original pixels",
+              "w": 25,
+              "h": 16,
+              "base_variant": "arrow"
+            }
+          ],
+          "description": "gaugeProgressScaled(24)+1 width; GUI (79,34), source (176,14), height 16.",
+          "fields": [],
+          "preview": {
+            "level": 65
+          },
+          "semantics": {
+            "attributes": {
+              "ic2.source": "ic2.GuiElecFurnace.a(float)",
+              "ic2.fill-rule": "gaugeProgressScaled(24)+1 width; GUI (79,34), source (176,14), height 16."
+            }
+          },
+          "draw_base": false,
+          "layers": [
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 25,
+              "h": 16,
+              "asset": "GUIElecFurnace.png",
+              "frames": 1,
+              "crop": [
+                79,
+                34,
+                25,
+                16
+              ],
+              "frame_ms": 100
+            },
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 25,
+              "h": 16,
+              "value": "level",
+              "direction": "right",
+              "asset": "GUIElecFurnace.png",
+              "frames": 1,
+              "crop": [
+                176,
+                14,
+                25,
+                16
+              ],
+              "frame_ms": 100
+            }
+          ],
+          "binding_hints": {
+            "value": "processProgress",
+            "max": "processDuration"
+          }
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "progress-induction",
+          "title": "Induction furnace · arrow",
+          "category": "process",
+          "base": "progress",
+          "variants": [
+            {
+              "id": "original",
+              "title": "Original pixels",
+              "w": 25,
+              "h": 16,
+              "base_variant": "arrow"
+            }
+          ],
+          "description": "gaugeProgressScaled(24)+1 width; GUI (79,34), source (176,14), height 16.",
+          "fields": [],
+          "preview": {
+            "level": 65
+          },
+          "semantics": {
+            "attributes": {
+              "ic2.source": "ic2.GuiInduction.a(float)",
+              "ic2.fill-rule": "gaugeProgressScaled(24)+1 width; GUI (79,34), source (176,14), height 16."
+            }
+          },
+          "draw_base": false,
+          "layers": [
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 25,
+              "h": 16,
+              "asset": "GUIInduction.png",
+              "frames": 1,
+              "crop": [
+                79,
+                34,
+                25,
+                16
+              ],
+              "frame_ms": 100
+            },
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 25,
+              "h": 16,
+              "value": "level",
+              "direction": "right",
+              "asset": "GUIInduction.png",
+              "frames": 1,
+              "crop": [
+                176,
+                14,
+                25,
+                16
+              ],
+              "frame_ms": 100
+            }
+          ],
+          "binding_hints": {
+            "value": "processProgress",
+            "max": "processDuration"
+          }
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "progress-canner",
+          "title": "Canner · filling cans",
+          "category": "process",
+          "base": "progress",
+          "variants": [
+            {
+              "id": "original",
+              "title": "Original pixels",
+              "w": 34,
+              "h": 13,
+              "base_variant": "arrow"
+            }
+          ],
+          "description": "gaugeProgressScaled(34); GUI (74,36), source (176,15), height 13.",
+          "fields": [],
+          "preview": {
+            "level": 65
+          },
+          "semantics": {
+            "attributes": {
+              "ic2.source": "ic2.GuiCanner.a(float)",
+              "ic2.fill-rule": "gaugeProgressScaled(34); GUI (74,36), source (176,15), height 13."
+            }
+          },
+          "draw_base": false,
+          "layers": [
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 34,
+              "h": 13,
+              "asset": "GUICanner.png",
+              "frames": 1,
+              "crop": [
+                74,
+                36,
+                34,
+                13
+              ],
+              "frame_ms": 100
+            },
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 34,
+              "h": 13,
+              "value": "level",
+              "direction": "right",
+              "asset": "GUICanner.png",
+              "frames": 1,
+              "crop": [
+                176,
+                15,
+                34,
+                13
+              ],
+              "frame_ms": 100
+            }
+          ]
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "progress-pump",
+          "title": "Pump · droplet charge",
+          "category": "process",
+          "base": "progress",
+          "variants": [
+            {
+              "id": "original",
+              "title": "Original pixels",
+              "w": 17,
+              "h": 24,
+              "base_variant": "arrow"
+            }
+          ],
+          "description": "pumpCharge*24/200, capped at 24; bottom-up crop from source (176,38-scaled).",
+          "fields": [],
+          "preview": {
+            "level": 65
+          },
+          "semantics": {
+            "attributes": {
+              "ic2.source": "ic2.GuiPump.a(float)",
+              "ic2.fill-rule": "pumpCharge*24/200, capped at 24; bottom-up crop from source (176,38-scaled)."
+            }
+          },
+          "draw_base": false,
+          "layers": [
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 17,
+              "h": 24,
+              "asset": "GUIPump.png",
+              "frames": 1,
+              "crop": [
+                91,
+                31,
+                17,
+                24
+              ],
+              "frame_ms": 100
+            },
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 17,
+              "h": 24,
+              "value": "level",
+              "direction": "up",
+              "asset": "GUIPump.png",
+              "frames": 1,
+              "crop": [
+                176,
+                14,
+                17,
+                24
+              ],
+              "frame_ms": 100
+            }
+          ]
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "generator-flame",
+          "title": "Generator · burning fuel",
+          "category": "single",
+          "base": "flame",
+          "variants": [
+            {
+              "id": "original",
+              "title": "Original pixels",
+              "w": 14,
+              "h": 14,
+              "base_variant": "normal"
+            }
+          ],
+          "description": "gaugeFuelScaled(12); native draw adds 2 rows. Editor normalized preview reveals the preserved 14px sprite.",
+          "fields": [],
+          "preview": {
+            "level": 65
+          },
+          "semantics": {
+            "attributes": {
+              "ic2.source": "ic2.GuiGenerator.a(float)",
+              "ic2.fill-rule": "gaugeFuelScaled(12); native draw adds 2 rows. Editor normalized preview reveals the preserved 14px sprite."
+            }
+          },
+          "draw_base": false,
+          "layers": [
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 14,
+              "h": 14,
+              "asset": "GUIGenerator.png",
+              "frames": 1,
+              "crop": [
+                66,
+                36,
+                14,
+                14
+              ],
+              "frame_ms": 100
+            },
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 14,
+              "h": 14,
+              "value": "level",
+              "direction": "up",
+              "asset": "GUIGenerator.png",
+              "frames": 1,
+              "crop": [
+                176,
+                0,
+                14,
+                14
+              ],
+              "frame_ms": 100
+            }
+          ]
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "geothermal-fuel",
+          "title": "Geothermal · fuel under glass",
+          "category": "heavy",
+          "base": "tank",
+          "variants": [
+            {
+              "id": "original",
+              "title": "Original pixels",
+              "w": 32,
+              "h": 17,
+              "base_variant": "big"
+            }
+          ],
+          "description": "gaugeFuelScaled(24); GUI (94,35), source (176,14), height 17. This reads fuel, not EU.",
+          "fields": [],
+          "preview": {
+            "level": 65
+          },
+          "semantics": {
+            "attributes": {
+              "ic2.source": "ic2.GuiGeoGenerator.a(float)",
+              "ic2.fill-rule": "gaugeFuelScaled(24); GUI (94,35), source (176,14), height 17. This reads fuel, not EU."
+            }
+          },
+          "draw_base": false,
+          "layers": [
+            {
+              "type": "image",
+              "x": 0,
+              "y": 0,
+              "w": 32,
+              "h": 17,
+              "asset": "GUIGeoGenerator.png",
+              "frames": 1,
+              "crop": [
+                90,
+                35,
+                32,
+                17
+              ],
+              "frame_ms": 100
+            },
+            {
+              "type": "image",
+              "x": 4,
+              "y": 0,
+              "w": 24,
+              "h": 17,
+              "value": "level",
+              "direction": "right",
+              "asset": "GUIGeoGenerator.png",
+              "frames": 1,
+              "crop": [
+                176,
+                14,
+                24,
+                17
+              ],
+              "frame_ms": 100
+            }
+          ]
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "slot",
+          "title": "IC2 inventory slot",
+          "category": "inventory",
+          "base": "slot",
+          "variants": [
+            {
+              "id": "normal",
+              "title": "Input / battery · 18×18",
+              "w": 18,
+              "h": 18,
+              "base_variant": "normal",
+              "layers": [
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 0,
+                  "w": 18,
+                  "h": 1,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    55,
+                    16,
+                    18,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 17,
+                  "w": 18,
+                  "h": 1,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    55,
+                    33,
+                    18,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 1,
+                  "w": 1,
+                  "h": 16,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    55,
+                    17,
+                    1,
+                    16
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 17,
+                  "y": 1,
+                  "w": 1,
+                  "h": 16,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    72,
+                    17,
+                    1,
+                    16
+                  ],
+                  "frame_ms": 100
+                }
+              ]
+            },
+            {
+              "id": "output",
+              "title": "Output · 26×26",
+              "w": 26,
+              "h": 26,
+              "base_variant": "big",
+              "layers": [
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 0,
+                  "w": 26,
+                  "h": 1,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    111,
+                    30,
+                    26,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 25,
+                  "w": 26,
+                  "h": 1,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    111,
+                    55,
+                    26,
+                    1
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 1,
+                  "w": 1,
+                  "h": 24,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    111,
+                    31,
+                    1,
+                    24
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 25,
+                  "y": 1,
+                  "w": 1,
+                  "h": 24,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    136,
+                    31,
+                    1,
+                    24
+                  ],
+                  "frame_ms": 100
+                }
+              ]
+            }
+          ],
+          "fields": [],
+          "semantics": {
+            "capabilities": [
+              "item.inspect"
+            ]
+          },
+          "draw_base": true,
+          "layers": []
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "panel",
+          "title": "IC2 panel frame",
+          "category": "chrome",
+          "base": "separator",
+          "variants": [
+            {
+              "id": "screen",
+              "title": "Screen · 176×166",
+              "w": 176,
+              "h": 166,
+              "base_variant": "normal",
+              "layers": [
+                {
+                  "type": "rect",
+                  "x": 4,
+                  "y": 4,
+                  "w": 168,
+                  "h": 158,
+                  "color": "#c6c6c6"
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 0,
+                  "w": 176,
+                  "h": 4,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    0,
+                    0,
+                    176,
+                    4
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 4,
+                  "w": 4,
+                  "h": 158,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    0,
+                    4,
+                    4,
+                    158
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 172,
+                  "y": 4,
+                  "w": 4,
+                  "h": 158,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    172,
+                    4,
+                    4,
+                    158
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 162,
+                  "w": 176,
+                  "h": 4,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    0,
+                    162,
+                    176,
+                    4
+                  ],
+                  "frame_ms": 100
+                }
+              ]
+            },
+            {
+              "id": "machine",
+              "title": "Machine area · 176×76",
+              "w": 176,
+              "h": 76,
+              "base_variant": "normal",
+              "layers": [
+                {
+                  "type": "rect",
+                  "x": 4,
+                  "y": 4,
+                  "w": 168,
+                  "h": 68,
+                  "color": "#c6c6c6"
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 0,
+                  "w": 176,
+                  "h": 4,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    0,
+                    0,
+                    176,
+                    4
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 4,
+                  "w": 4,
+                  "h": 68,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    0,
+                    4,
+                    4,
+                    68
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 172,
+                  "y": 4,
+                  "w": 4,
+                  "h": 68,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    172,
+                    4,
+                    4,
+                    68
+                  ],
+                  "frame_ms": 100
+                },
+                {
+                  "type": "image",
+                  "x": 0,
+                  "y": 72,
+                  "w": 176,
+                  "h": 4,
+                  "asset": "GUIMacerator.png",
+                  "frames": 1,
+                  "crop": [
+                    0,
+                    162,
+                    176,
+                    4
+                  ],
+                  "frame_ms": 100
+                }
+              ]
+            }
+          ],
+          "description": "Composed from exact source border strips and the original #c6c6c6 fill. No baked inventory slots.",
+          "fields": [],
+          "draw_base": false,
+          "layers": []
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "label",
+          "title": "IC2 bitmap text",
+          "category": "chrome",
+          "base": "separator",
+          "variants": [
+            {
+              "id": "original",
+              "title": "Original pixels",
+              "w": 160,
+              "h": 8,
+              "base_variant": "normal"
+            }
+          ],
+          "description": "Uses the loaded Beta bitmap font and IC2 foreground color 4210752 / #404040. Font pixels are not bundled.",
+          "fields": [
+            {
+              "key": "label",
+              "label": "Text",
+              "type": "text",
+              "default": "Power Level:"
+            }
+          ],
+          "draw_base": false,
+          "layers": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 0,
+              "w": 160,
+              "h": 8,
+              "color": "#404040",
+              "text": "$label"
+            }
+          ]
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "fluid-gauge",
+          "title": "Labeled fluid gauge",
+          "category": "fluids",
+          "base": "tank",
+          "variants": [
+            {
+              "id": "compact",
+              "title": "Compact",
+              "w": 30,
+              "h": 52,
+              "base_variant": "big",
+              "layers": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 0,
+                  "w": 30,
+                  "h": 8,
+                  "color": "#404040",
+                  "text": "$label"
+                }
+              ],
+              "base_bounds": [
+                6,
+                10,
+                18,
+                40
+              ]
+            },
+            {
+              "id": "plain",
+              "title": "Unlabeled liquid · 18×44",
+              "w": 18,
+              "h": 44,
+              "base_variant": "big",
+              "base_bounds": [
+                0,
+                0,
+                18,
+                44
+              ]
+            }
+          ],
+          "description": "Custom Heavy Machinery extension; not an original IC2 v1.00 sprite.",
+          "fields": [
+            {
+              "key": "label",
+              "label": "Label",
+              "type": "text",
+              "default": "Water"
+            }
+          ],
+          "preview": {
+            "animated": true
+          },
+          "semantics": {
+            "capabilities": [
+              "fluid.store",
+              "fluid.inspect"
+            ]
+          },
+          "draw_base": true,
+          "layers": []
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "energy-gauge",
+          "title": "EU gauge",
+          "category": "legacy",
+          "base": "energy",
+          "variants": [
+            {
+              "id": "compact",
+              "title": "Compact",
+              "w": 12,
+              "h": 52,
+              "base_variant": "tall",
+              "base_bounds": [
+                2,
+                10,
+                8,
+                40
+              ]
+            }
+          ],
+          "description": "Legacy draft gauge retained for compatible project migration. Prefer energy-glass for new Heavy Machinery GUIs.",
+          "fields": [],
+          "semantics": {
+            "capabilities": [
+              "energy.store",
+              "energy.inspect"
+            ]
+          },
+          "draw_base": true,
+          "layers": [
+            {
+              "type": "text",
+              "x": 0,
+              "y": 0,
+              "w": 12,
+              "h": 8,
+              "color": "#404040",
+              "text": "EU"
+            }
+          ]
+        },
+        {
+          "schema": "butter.component.v1",
+          "id": "product-gauge",
+          "title": "Amber fuel gauge",
+          "category": "fluids",
+          "base": "tank",
+          "variants": [
+            {
+              "id": "compact",
+              "title": "Compact",
+              "w": 30,
+              "h": 52,
+              "base_variant": "big",
+              "layers": [
+                {
+                  "type": "text",
+                  "x": 0,
+                  "y": 0,
+                  "w": 30,
+                  "h": 8,
+                  "color": "#404040",
+                  "text": "Fuel"
+                },
+                {
+                  "type": "rect",
+                  "x": 6,
+                  "y": 10,
+                  "w": 18,
+                  "h": 40,
+                  "color": "#ffffff"
+                },
+                {
+                  "type": "rect",
+                  "x": 6,
+                  "y": 10,
+                  "w": 17,
+                  "h": 39,
+                  "color": "#373737"
+                },
+                {
+                  "type": "rect",
+                  "x": 7,
+                  "y": 11,
+                  "w": 16,
+                  "h": 38,
+                  "color": "#8b8b8b"
+                },
+                {
+                  "type": "fill",
+                  "x": 7,
+                  "y": 11,
+                  "w": 16,
+                  "h": 38,
+                  "color": "#c99935",
+                  "value": "level",
+                  "direction": "up"
+                },
+                {
+                  "type": "rect",
+                  "x": 7,
+                  "y": 16,
+                  "w": 5,
+                  "h": 1,
+                  "color": "#665024"
+                },
+                {
+                  "type": "rect",
+                  "x": 7,
+                  "y": 23,
+                  "w": 5,
+                  "h": 1,
+                  "color": "#665024"
+                },
+                {
+                  "type": "rect",
+                  "x": 7,
+                  "y": 30,
+                  "w": 9,
+                  "h": 1,
+                  "color": "#665024"
+                },
+                {
+                  "type": "rect",
+                  "x": 7,
+                  "y": 37,
+                  "w": 5,
+                  "h": 1,
+                  "color": "#665024"
+                },
+                {
+                  "type": "rect",
+                  "x": 7,
+                  "y": 44,
+                  "w": 5,
+                  "h": 1,
+                  "color": "#665024"
+                }
+              ],
+              "base_bounds": [
+                6,
+                10,
+                18,
+                40
+              ]
+            },
+            {
+              "id": "plain",
+              "title": "Unlabeled liquid · 18×44",
+              "w": 18,
+              "h": 44,
+              "base_variant": "big",
+              "base_bounds": [
+                0,
+                0,
+                18,
+                44
+              ]
+            }
+          ],
+          "description": "Custom Heavy Machinery extension; not an original IC2 v1.00 sprite.",
+          "fields": [],
+          "preview": {
+            "animated": true,
+            "substance": "custom",
+            "color": "#c99935"
+          },
+          "semantics": {
+            "capabilities": [
+              "fluid.store",
+              "fluid.inspect"
+            ],
+            "label": "Fuel",
+            "description": "Refined fuel buffer; amber level independent of machine activity."
+          },
+          "draw_base": true,
+          "layers": []
+        }
+      ],
+      "assets": {
+        "GUI6by3.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAU4SURBVHja7N2xCeQwEIZRdeVKVJX6UluzibXJJguS8ch+C1/6B4f9OHMwVyKiREQppYS0Q+OZ1Xzfl9/Pb5cfBBYC4OX32+3Xe4fAVQD03qXU1Vqj1gqB1QB4uAQAAEgAAIAEAABIAACABAAASAAAgAQAAEgAAIAEAABIAACABAAASAAAgAQAAKTqOI7pWmvpdgAgAPwJQGttqohItwMAAQAAABAAAAAAAQAAABAAAAAAAQAAABAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMDOjRdm9pdtBwACgItAABAAfAIAQAAAAAAEAAAAQAAAAAAEAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOAikItAAACAi0AuAgEAAD4BfAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgJcYAC4CuQgkALgIBAABwCcAAAQAAABAAAAAAAQAAABAAAAAAAQAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC4CuQgEAAC4COQiEAAA4BPAJwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALgK5COQlBoCLQC4CCQA+AQAgAAAAAAIAAAAgAAAAAAIAAAAgAAAAAAIAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHARyEUgAABAAgAAJAAAQAIAACQAAEACAAAkAABAAgAAJAAAQAIAACQAAEACAAAkAABAAgAAJADcCMCq/7fejp2ZHQDcCMATD2fY2fvQCQAAYAcAAACAHQB4iQFgBwACgB0ACAB2ACAA2AGAAGAHAAKAHQAIAHYAIADYAYAAYAcAAACAHQAAAAB2AAAAANgBAAAAYAcAbwdg1f9bb8fOzA8ALgLZcREIAD4B7PgEAAAA7AAAAACwAwAvMQDsAEAAsAMAAcAOAAQAOwAQAOwAQACwAwABwA4ABAA7ABAA7AAAAACwAwAAAMAOAAAAADsAAAAA7AAAAC7V2HERyEUgl2rsuAjkE8BfTe34BACAB9MOAADgwbQDAAB4wO0AAAAecDsAAIAH3A4AAOABtwMAAHjA7QAAAB5wOwAAgB07AACAHTsAAIAdOwAAgB07AACAHTsAAIAdOwAAgB07AHARyI4dF4FuBUDKGAAAIAAAAAACgJcYAAKAXAW24yqw/DOgHf8MKADYAYAAYAcAAoAdAAgAdgAgANgBgABgBwAAAIAdAAAAAHYAAAAA2AEAAABgBwAA8GDaAQAAPJh2AAAAD6YdAADAg2kHAADwYNoBgKvArt7acRXYSTDJSTAASAAAgAQAAEgXvfwAWATAqcDPH66UPQAsAmAg4KGSl/+lAAwEpB3y8l4AgCQASAKAJABIAoAkAEgCgCQASAKAJABIAoAkAEgCgCQASAKAJABIAoAkAEgCgCQASAKAJABIAoAkAEgCgCQASAKAJABIAoAkAEgCgCQASAKAJABIOvsMAB2qgtwIFI6MAAAAAElFTkSuQmCC",
+        "GUI6by4.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAVGSURBVHja7N27DeMwEEVRdqVKWBX7YlvjRHTikJTFzzFw0xcspIMVFphNEZEiIqWUQlqh9syqv+/L7+e3yg8CAwHw8vut9qu1QuApAGqt0tTlnCPnDIHRAHi4BAAASAAAgAQAAEgAAIAEAABIAACABAAASAAAgAQAAEgAAIAEAABIAACABAAA/K3rurorpWy7AwBtD0AppauI2HYHAAIAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA3ag9672/XHQDIRSAXgQAgnwA+AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABwEchFIAAAwEUgF4EAAACfAD4BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALzEAAAAAAQAAABAAAAAAAQAAABAAAAAAOQikItALgLJRSAXgQAgnwA+AQAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHARyEUgAADARSAXgQAAAJ8APgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAiwwAAABAAAAAAAQAAABAAAAAAOQikItALgLJRSAXgVwEkk8AnwAAEAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALgI5CIQAAAgAQAAEgAAIAEAABIAACABAAASAAAgAQAAEgAAIAEAABIAACABAAACAAAAIAAAAAACgB4CYLb/297OmTsAeBEAxzXszHbEBAAAsAMAAADADgC8xACwAwABwA4ABAA7ABAA7ABAALADAAHADgAEADsAEADsAEAAsAMAAADADgAAAAA7AAAAAOwAAAAAsAOA0wGY7f+2t3PmDgBcBLLjIhAAfALY8QkAAADYAQAAAGAHAF5iANgBgABgBwACgB0ACAB2ACAA2AGAAGAHAAKAHQAIAHYAIADYAQAAAGAHAAAAgB0AAAAAdgAAAADYAQAAXKqx4yKQi0Au1dhxEcgngL+a2vEJAAAPph0AAMCDaQcAAPCA2wEAADzgdgAAAA+4HQAAwANuBwAA8IDbAQAAPOB2AAAAO3YAAAA7dgAAADt2AAAAO3YAAAA7dgAAADt2AAAAO3YA4CKQHTsuAr0KgDRjAACAAAAAAAgAXmIACAByFdiOq8Dyz4B2/DOgAGAHAAKAHQAIAHYAIADYAYAAYAcAAoAdAAAAAHYAAAAA2AEAAABgBwAAAIAdAADAg2kHAADwYNoBAAA8mHYAAAAPph0AAMCDaQcArgK7emvHVWAnwSQnwQAgAQAAEgAAID308gNgEAC3Aj9/uNLsAWAQAA0BD5W8/IcC0BCQVsjL+wAAkgAgCQCSACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgCQCSACDp7jMAvxaMuZw/kl0AAAAASUVORK5CYII=",
+        "GUI6by5.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAVNSURBVHja7N3BCeMwFEVRdeVKVJX6Uls/GyubQEwiGUvoBO72LQb7MGbgT4qIFBEppRTSCrVnVv29X34/v1V+EBgIgJffb7VfrRUCdwFQa5WmLuccOWcIjAbAwyUAAEACAAAkAABAAgAAJAAAQAIAACQAAEACAAAkAABAAgAAJAAAQAIAACQAAGBIx3F0V0qxc7EDAABMC0AppauIsHOxAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAvtQe092fn+w8AAHARyEUgAADAJ4BPAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABcBHIRCAAAcBHIRSAAAMAngE8AAAAAAAAAAAAAAAAAAMCLCwAAAMCLCwAAAMCLCwAvMgC8uAAQAAAAAAEAAAAQAAAAAAEAAAAQAAAAAAEAAAAQAOwAQACwAwAAAMAOAADgIpAdF4EA4CKQi0AAAIBPAJ8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALgI5CIQAADgIpCLQAAAgE8AnwAAAAAAAAAAAAAAAAAAgBcXAAAAgBcXAAAAgBcXAAAAgBcXAAKAFxcAAgAAACAAAAAAAgAAACAAAAAAAgAAACAAAAAAAoAdAAgAdgAAABeB7LgIBAAXgey4CAQAnwA+AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABwEchFIAAAQAIAACQAAEACAAAkAABAAgAAJAAAQAAAAAAEAAAAQAAQAAQAAUAAEAAEAAFAABAABAD9AcBs/2+9nT13APAgAA5n2JntQAkAAGAHAAAAgB0AeIkBYAcAAoAdAAgAdgAgANgBgABgBwACgB0ACAB2ACAA2AGAAGAHAAAAgB0AAAAAdgAAAADYAQAAAGAHALsDMNv/W29nzx0AuAhkx0UgAPgEsOMTAAAAsAMAAADADgC8xACwAwABwA4ABAA7ABAA7ABAALADAAHADgAEADsAEADsAEAAsAMAAADADgAAAAA7AAAAAOwAAAAAsAMAALhUY8dFIBeBXKqx4yKQTwB/NbXjEwAAHkw7AACAB9MOAADgAbcDAAB4wO0AAAAecDsAAIAH3A4AAOABtwMAAHjA7QAAAHbsAAAAduwAAAB27AAAAHbsAAAAduwAAAB27AAAAHbsAMBFIDt2XAR6FABpxgAAAAEAAAAQALzEABAA5CqwHVeB5Z8B7fhnQAHADgAEADsAEADsAEAAsAMAAcAOAAQAOwAAAADsAAAAALADAAAAwA4AAAAAOwAAgAfTDgAA4MG0AwAAeDDtAAAAHkw7AACAB9MOAFwFdvXWjqvAToJJToIBQAIAACQAAEC66eUHwCAATgU+/nCl2QPAIAAaAh4qefk3BaAhIK2Ql/cGACQBQBIAJAFAEgAkAUASACQBQBIAJAFAEgAkAUASACQBQBIAJAFAEgAkAUASACQBQBIAJAFAEgAkAUASACQBQBIAJAFAEgAkAUASACQBQBIAJAFA0tlrAGCRlpYRi28aAAAAAElFTkSuQmCC",
+        "GUI6by6.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAVVSURBVHja7N2xDeQgFEVRunIlVEVftPUnMU4mGGnANthnpJu+YAVHa63EpohIEZFSSiGtUDuz6u+4/H5+q/wgMBAAl99vtV+tFQJnAVBrlaYu5xw5ZwiMBsDhEgAAIAEAABIAACABAAASAAAgAQAAEgAAIAEAABIAACABAAASAAAgAQAAEgAA8LNt27orpdi5aAcAABgOQCmlq4iwc9EOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALhwAAAAAFw4AAACACwcAAADAhQMAAN4BQDtYvT871+wAAABeBPIiEAAA4BPAJwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALhwAAAAAFw4AAACACwcAAADAhQMAAADgwgEAAABwcQEAAC8CecnHi0AA8CKQl3y8CAQAnwD+6u4TQABwcQEgALi4ABAA7ABAALADAAHADgAEADsAEADsAEAAsAMAAcAOAAAAADsAAAAA7AAAAACwAwAAAMAOAAAAADsAAAAA7AAAAF4EsuNFIAB4EciLQAAAgE8AnwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACACwcAAADAhQMAAADgwgEAAABw4QAAAAC4cAAAgBeBvOTjRSAAeBHISz5eBAKATwB/dfcJAAAAuLgAEABcXAAIAHYAIADYAYAAYAcAAoAdAAgAdgAgANgBgABgBwACgB0AAAAAdgAAAADYAQAAAGAHAAAAgB0AAAAAdgAAAC8C2fEiEAC8CGTHi0AA8AngEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAXDgAAAIALBwAAAMCFAwAAAODCAQAAXgTyAo8XgQDwaAAkAABAAgAAJAAAQAIAACQAAEACAAAEAAAAQAAAAAAEAAFAABAABAABQAAQAAQAAUAA0D8APPX/trez1g4AbgTAoxh2Znt8BAAAsAMAAADADgBcYgDYAYAAYAcAAoAdAAgAdgAgANgBgABgBwACgB0ACAB2ACAA2AEAAABgBwAAAIAdAAAAAHYAAAAA2AHA2wF46v9tb2etHQB4EciOF4EA4BPAjk8AAADADgAAAAA7AHCJAWAHAAKAHQAIAHYAIADYAYAAYAcAAoAdAAgAdgAgANgBgABgBwAAAIAdAAAAAHYAAAAA2AEAAABgBwAA8FKNHS8CeRHISzV2vAjkE8BfTe34BACAg2kHAABwMO0AAAAOuB0AAMABtwMAADjgdgAAAAfcDgAA4IDbAQAAHHA7AACAHTsAAIAdOwAAgB07AACAHTsAAIAdOwAAgB07AACAHTsA8CKQHTteBLoVAGnGAAAAAQAAABAAXGIACADyKrAdrwLLPwPa8c+AAoAdAAgAdgAgANgBgABgBwACgB0ACAB2AAAAANgBAAAAYAcAAACAHQAAAAB2AAAAB9MOAADgYNoBAAAcTDsAAICDaQcAAHAw7QDAq8BevbXjVWBPgkmeBAOABAAASAAAgHTS5QfAIAB2Bb7+cKXZA8AgABoCDpVc/pcC0BCQVsjlPQEASQCQBABJAJAEAEkAkAQASQCQBABJAJAEAEkAkAQASQCQBABJAJAEAEkAkAQASQCQBABJAJAEAEkAkAQASQCQBABJAJAEAEkAkAQASQCQBABJAJC09xkAAgygc2agu9cAAAAASUVORK5CYII=",
+        "GUI6by7.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAVISURBVHja7N2xrcQ2EEVRdqVKWBX7YluziahkQ1IQRzofuOkLDM2BFwboEhElIkopJaQMjW9W813H789flj8ILATA8fvL9td7h8BdAPTepa2rtUatFQKrAfBxCQAAkAAAAAkAAJAAAAAJAACQAAAACQAAkAAAAAkAAJAAAAAJAACQAAAACQAfB+A4julaa3aS7QAAABcArbWpIsJOsh0AAAAAAAAAABwKAAAAAIcCAAAAwKEAAAAAcCgAAAAAHAoAAAAABwcAAADAwQEAAABwcAAAAAAcHAAAAAAHBwAAAMAOAAAAADsAAAAA7AAAAACwAwDtDcD4IGb/7OTaAQAAvAjkRSAAAMC/KvsJAAAAOBQAAAAADgUAAACAQwEAAADgUAAAAAA4OAAAAAAODgAAAICDAwAAAODgAAAAADg4AAAAAHYAAAAA2AEAAABgBwAAAIAdAAgAdgAgANgBgLwIZMeLQPIikB0vAslPADt+AggAdgAgANgBgABgBwACgB0AAAAAdgAAAADYAQAAAGAHAAAAgB0AAAAAdgAAAADYAQAAAGAHAAAAgB0AAAAAdgAAAADYAQAAAGAHAADwIpAdLwIBwItAXgQCAAD8BPATAAAAcCgAAAAAHAoAAAAAhwIAAADAoQAAAABwcAAAAAAcHAAAAAAHBwAAAMDBAQAAAHBwAAAAABwcAAAAADsAAAAA7AAAAACwAwAAAMAOAAQAOwCQF4HseBFIXgSy40Ug+Qlgx08AAcAOAAQAOwAQAOwAQACwAwABwA4AAAAAOwAAAADsAAAAALADAAAAwA4AAAAAOwAAAADsAAAAALADAAAAwA4AAAAAOwAAAADsAAAAXgSy40UgAHgRyI4XgQDgJ4CfAAAAAAAAAAAAOBQAAAAADgUAAACAQwEAAADgUAAAAAA4OAAAAAAODgAAAICDAwAAAODgAAAAADg4AAAAAA4OAAAAgB0AAAAAdgAAAADYAYAjBoAdAMiLQHa8CKQtAZAAAAAJAACQAAAACQAAkAAAAAkAAJAAAAAJAACQAAAACQAAkAAAAAEAAAAQAAAAAAHAId8FwFv/v/V2cu0A4EEAPHhhZ7eHRQAAADsAAAAA7ADAEQPADgAEADsAEADsAEAAsAMAAcAOAAQAOwAQAOwAQACwAwABwA4AAAAAOwAAAADsAAAAALADAAAAwA4Avg7AW/+/9XZy7QDAi0B2vAgEAD8B7PgJAAAA2AEAAABgBwCOGAB2ACAA2AGAAGAHAAKAHQAIAHYAIADYAYAAYAcAAoAdAAgAdgAAAADYAQAAAGAHAAAAgB0AAAAAdgAAAC/V2PEikBeBvFRjx4tAfgL4V1M7fgIAwIdpBwAA8GHaAQAAfOB2AAAAH7gdAADAB24HAADwgdsBAAB84HYAAAAfuB0AAMCOHQAAwI4dAADAjh0AAMCOHQAAwI4dAADAjh0AAMCOHQB4EciOHS8CPQqAtGMAAIAAAAAACACOGAACgLwKbMerwPKfAe34z4ACgB0ACAB2ACAA2AGAAGAHAAKAHQAIAHYAAAAA2AEAAABgBwAAAIAdAAAAAHYAAAAfph0AAMCHaQcAAPBh2gEAAHyYdgAAAB+mHQB4Fdirt3a8CuxJMMmTYACQAAAACQAAkG46fgAsAuBU4O8frrR7AFgEwEDARyXH/1EABgJShhzvDQBIAoAkAEgCgCQASAKAJABIAoAkAEgCgCQASAKAJABIAoAkAEgCgCQASAKAJABIAoAkAEgCgCQASAKAJABIAoAkAEgCgCQASAKAJABIAoAkAEgCgKSz3wCjeKpQKcKcLgAAAABJRU5ErkJggg==",
+        "GUI6by8.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAU4SURBVHja7N2xsSMrFEVRsupIiIq8SOvKaWRIJqAGsV7Vdo8xH1a9rqnPpIhIEZFSSiHtUDuz6u99+f342eUHAgMBcPn97PZTa4XALABqrdLS5Zwj5wyB0QA4XAIAACQAAEACAAAkAABAAgAAJAAAQAIAACQAAEACAAAkAABAAgAAJAAAQALAHwNwXVd3pRQ7h+4A4A8AKKV0FRF2Dt0BAABcFAAAAAB2AAAAANgBAAAAYAcAAACAHQAAAAB2AAAAANgBAAAAYAcAAACAHQAAAAB2ACAA2AGAAGAHAAKAHQAIAHYAIADYAYDmAND+Q/b+2DlzBwBeBPJyjheBAOATwI5PAAAAwA4AAAAAOwAAAADsAAAAALADAAAAwA4AAAAAOwAAAADsAAAAALADAAHADgAEADsAEADsAEAAsAMAAcAOAAQAOwAQAOwAQF4EsuNFIHkRyI4XgQDgE8COTwAAAMAOAAAAADsAAAAA7AAAAACwAwAAAMAOAAAAADsAAAAA7AAAAACwAwAAOOB2AAAAB9wOAADggNsBAAAccDsAAICLYgcAAHBR7AAAAC6KHQB4EcjLOXa8CORFIC/neBEIAD4B/KrsEwAAALADAAAAwA4AAAAAOwAAAADsAAAAALADAAAAwA4AAAAAOwAAAADsAMAlBoAdAAgAdgAgANgBgABgBwACgB0ACAB2ACAA2AGAvAhkx4tA8iKQHS8CAcAngB2fAAAAgB0AAAAAdgAAAADYAQAAAGAHAAAAgB0AAAAAdgAAAADYAQAAAGAHAABwwO0AAAAOuB0AAMABtwMAADjgdgAAAAfcDgAA4KLYAQAAXBQ7APAikJdz7HgRyItAXs6x40UgnwB+VfYJAAAAuCgAAAAA7AAAAACwAwAAAMAOAAAAADsAAAAA7AAAAACwAwAAAMAOAAAAADsAcIkBYAcAAoAdAAgAdgAgANgBgABgBwACgB0AyItAdrwIpKEASL8OAAAQAAAAAAHAJQaAACAACAACgAAgAAgAAoAAIAAIAAKAACAACAACgAAAAAAIAAAAgAAAgM//19+/bW/n6R0APAiAxyzsrPZoCAAAYAcAAACAHQC4xACwAwABwA4ABAA7ABAA7ABAALADAAHADgAEADsAEADsAEAAsAMAAADADgAAAAA7AAAAAOwAAAAAsAOA0wHwb9vbWWEHAF4EsuNFIAD4BLDjEwAAALADAAAAwA4AXGIA2AGAAGAHAAKAHQAIAHYAIADYAYAAYAcAAoAdAAgAdgAgANgBAAAAYAcAAACAHQAAAAB2AAAAANgBAAC8VGPHi0BeBPJSjR0vAvkE8KupHZ8AAHAw7QAAAA6mHQAAwAG3AwAAOOB2AAAAB9wOAADggNsBAAAccDsAAIADbgcAALBjBwAAsGMHAACwYwcAALBjBwAAsGMHAACwYwcAALBjBwBeBLJjx4tAjwIgrRgAACAAAAAAAoBLDAABQF4FtuNVYPlrQDv+GlAAsAMAAcAOAAQAOwAQAOwAQACwAwABwA4AAAAAOwAAAADsAAAAALADAAAAwA4AAOBg2gEAABxMOwAAgINpBwAAcDDtAAAADqYdAHgV2Ku3drwK7EkwyZNgAJAAAAAJAACQJl1+AAwC4Fbg6w9XWj0ADAKgIeBQyeU/FICGgLRDLu8EACQBQBIAJAFAEgAkAUASACQBQBIAJAFAEgAkAUASACQBQBIAJAFAEgAkAUASACQBQBIAJAFAEgAkAUASACQBQBIAJAFAEgAkAUASACQBQBIAJAFA0t1rAETztC0/wXoaAAAAAElFTkSuQmCC",
+        "GUI6by9.png": "data:image/png;base64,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",
+        "GUICanner.png": "data:image/png;base64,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",
+        "GUICompressor.png": "data:image/png;base64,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",
+        "GUIElecFurnace.png": "data:image/png;base64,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",
+        "GUIElectricBlock.png": "data:image/png;base64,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",
+        "GUIElectrolyzer.png": "data:image/png;base64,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",
+        "GUIExtractor.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAACXBIWXMAAA7BAAAOwQG4kWvtAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAbeSURBVHja7N29bxNnHMDx35WkEKAwlIm+v6h/QJeKZA9ElaoMiQQL6liPqB5KK1HB1CGShw5UnTpUohWhQiwBho72ytaqUjt0QPRFLYWEAIlzHdCFEIKT2GfHvvt8JhScR3Dx8/U959zjJB5LAwZDkv2hXq+39bwdHR1NtvK4NC32tBh6/P80/xmQ2Z8kaZqmSUREo9HY8DGHp9+Ph/v2x73l5bj37SUH7RmeM/kZNPV6PZIkafmk/XdoOA7duR2Jw7WlM4BVzyoq9ItarRbT09ORJElar9ef+vu9JyZjZKUZzSSJBa/+m54BmPwUyt6VZryzuBA/HX7VwdhOAGDQ7TkxGW8vLsT80HAMffm1A7LdJQAMst1pGklE7F9eioPHP4hdQ8PxsNmM+QuXHRxnABT91f+VB4sR8egi4L5mM968eztWHBoBoPgWX3sjHjz36Cn98w/X4tbrb8X8riEBEADKIPmiFr+9+140rvwYkabx4q2b8fvukbjv9N81AMqh+dnZR3/49ON46e5/8cvIvg0fl6Zpy3e9jhw5IgAwiEY++jAO/f1njKw04+WH9+Pm8cmY/+7yppO8jG+DCwDFuxbw1Tfxz4nJONhcjmYkG07+rbzqNxqNwp8JuAZAIS1cuBx/PL8nfr00t+3vzc4EyrAMcAZAYf31/ZVWf522Ov1fE4FEAKAgnvWqnn29bNcBCh2AU6dOdTzG1NRUjI2NmTkFnfgbPa5MESj8GcDU1FRH31+tVt0kVYKJX9YIWAJg4peYdwEo3MTPY/L7RSDwiu8MAEx+AYC+1Wg0olKpRKVSyW3MPMeyBIAuO3ny5BMT9/z58w6KACAE2w9BpVJZHUcAwBmBAEAZQlCmV38BQAjWTPy1jxMAKEEI1n/dEgBKFALXABhYedztuBl3QwoAfazTux030+93Q251w44kaW9fj6J/cK7fBARnAMV9daxWq37KUMYAjI2N9eXp6/q1e61W80xEAIoum/jr1+3Z14UAASjRxF+7VMkeJwIIQA8n5dHx8Tg2MbEjE3+jEIgAAtAj2UXCvK8TbHfigwD0+NW/G5M/j4nvLAABKNgaHwSgoK/+V+fmcp/4R8fHPTMRgG76/MyZuHb9+uqEa/dC4LGJidVNKWdmZnL5t31y+nTcuHHDsxMB6Marf0TE2XPnIiLihQMHOj4byL43+63DTkMwMjLimUlPlPJegGzCZ2cAeWk0GtFoNKJarbb9K8g+igwB6JJarRZ379x5YoJ1Y8LlEQKwBOiCbK2/djnQLdtdGnj1RwB6fC1gZmam6xNvsxBkXzf5EYAeLQWuzs3lcgGwkxCs/zoIQA+XAnl8DvzS0lIMDw+3FQIQgB2Ux0Tc7uQnX+1u9cUjtgQDZwDFlMeuuXbFRQAGWKdv9XlrDksAwBkA/Xd24zcNEYCS6tddj7EEAAQAEABAAAABAAQAEABAAAABAAQAEABAAIDuKPTNQO6WgxIHwN1yYAkACAAgAIAAAAIAAgAIACAAgAAAAgAIACAAQJG0vBkor4/Xnp2dNY5x2h7Hx7PvUACyH0AnqtVqzM7OGsc4bY/jjk5LAEAAAAEABAAQAEAAAAEABAAQAEAAAAEABAAQABAAhwAEACihlvsB5PXx2sYxDv0piYg0TdOIiKc2XrAjkHH6YZz1OwLVarWIiLh48WL2HO6abG6U8gwg+wF0wo43xul0HDsCuQYACAAgAIAAAAIACAAgAIAAAAIACAAgAIAAAAIAAuAQgAAAJWRHIOP0/Th0jx2BjNP349gRaIfOALIfQCfseGOcTsexI5BrAIAAAAIACAAgAIAAAAIACAAgAIAAAAIACAAgACAADgEIAFBCdgQyTt+PQ/e03BEI+pEdgSwBAAEABABoS8uLgHYFNk4/jLN+V2B6FIDsB9AJu94ap9NxXJy2BAAEABAAQAAAAQAEABAAQAAAAQAEABAAQAAAAQABcAhAAIASsiuwcfp+HLrHrsAMHLsCWwIAAgAIAKU7/ScfQxGRJEmS1ut1BxdKegaQjI6OOhoMjF5cACyD9QcwdUgY0OduVxT9XYCk6P9BYPMlACAAgAAAAgAIACAAgAAAAgAIACAAgAAAAgAIACAAgAAAAgAIACAAgAAAAgAIACAAgAAAAgAIACAAgAAAAgAIACAAgAAAAgAIACAAgAAAAgACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAACAAIACAAgAIAAAAIACAAgAIAAAAIACAAgAIAAAAIACAAgAIAAAH3m/wEAbCRK7+bTnvgAAAAASUVORK5CYII=",
+        "GUIGenerator.png": "data:image/png;base64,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",
+        "GUIGeoGenerator.png": "data:image/png;base64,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",
+        "GUIInduction.png": "data:image/png;base64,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",
+        "GUIMacerator.png": "data:image/png;base64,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",
+        "GUIMatter.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADr8AAA6/ATgFUyQAAAVnSURBVHhe7d2/bxt1HMfhr0tRaCmqKGUplN/iD2Chav4EJITURIDUoStjRCaY2JAyZGBAQkJi4MfQghAbC1uSmQmEBANCqBMU2hICpCFnX2hs1KtknyX73s8jRT670XeI7172ufbHvXLbXn0Js+7wfssEDv6Qe/vqTZhtvV5/txWBFhzZ/3HwM1c2NzerCzttC6qKDgVga2ur3oLZtL6+3r+8fPlydeGZwASqZwD/cfBDlqEAAFkEAIIJAAQTAAgmABBMACCYAEAwAYBgQ+8E9Eag+bCyslJvTc/S0lJZXFysr80W7wRsjwDMoSoA1QE6TaurqzO7PwhAe5wCQDABgGACAMEEAIIJAAQTAAgmABBMACCYAEAwAYBgAgDBBACCCQAEEwAIJgAQTAAgmABAMAGAYAIAwQQAggkABBMACCYAEMz3AsyhjY2N/tz+afO9AN0nAMwdAWiPU4AAZ5ZfKKcvvVyOX7xQ3wIDAhDg16P3ltO/X/NQyf8IQMcdf/WlcvzWbtnt9crNDz+tb4UBAei46uB/dvtm+ebMY/UtcJsAdNh9+4/+z+wf/Df2TwGOvvNefSvcJgAdtrC31z/vP/HP3+XkKy+WUxcvlBP7UYADAtBR1aP/2Z3t/nb1IuD9u7vlqevXyq3+LTAgAB21/fiTZefI4O799rMvy9Unni437jkqAAwRgI7qvb1efnju+bL1xVfVW73KQ1d/Lj8uHCt/fvJ5/RsgAJ22++Zbg403Xi+PXP9tsA2HCEDHHXvtUjn7/XflWNktj/6140VAhghAx22/+0H55YGT5fqDD5c/FhbKDacAHCIAAW6+/1H5+uSp8tPHDn6G+TRgB6ysrNRb41taWiqLi4v1tdnm04DtEYAOqAJQHcCTqOYLzMv9LwDtcQoAwQQAggkABBMACCYAEEwAIJgAQDABgGACAMEEAIIJAAQTAAgmABBMACCYAEAw8wA6YGNjo/95/kmZB5BHAJg7AtAepwAQTAAgmABAMAGAYAIAwQQAggkABBMACCYAEEwAIJgAQLDGzwK09a2zV65cqa+NzzrNurzO6LcW+yxAe+4agOoOmET1KbVz585Z5w6s06xaZ3S/FID2OAWAYAIAwQQAggkABBMACCYAEEwAIJgAQDABgGACAMEEAIIJAAQTAAgmABBMACBcNQ+gb3Nzc+hnbW2t/pfJWKeZdZqN7pfLy8v9n2rfHezCjMtEoDFZp1mb65gIND0mAo3JOs3aXMdEoOnxGgAEEwAIJgAQTAAgmABAMAGAYAIAwQQAggkABBMACCYAEEwAIJgAQDABgGACAOGqeQB9o5NXTKppZp1mba0zul+aCNQeE4HGZJ1mba5jItD0mAg0Jus0a3MdE4Gmx2sAEEwAIJgAQDABgGACAMEEAIIJAAQTAAgmABBMACCYAEAwAYBgAgDBBACCCQCEq+YB9I1OXjGpppl1mrW1zuh+aSJQexoHgsAsMhCkPU4BIJgAQDABgGB3HQo6qWoopKm3d2adZtU6pgJPz10DUN0BkzD1tpl1mlXrmAo8PU4BIJgAQDABgGACAMEEAIIJAAQTAAgmABBMACCYAEAwAYBgAgDBBACCCQAEEwAIV80D6BudvmpabTPrNGtrndH90lTg9jQOBIFZZCBIe5wCQDABgGACwFw5ePpPOw7On6oXV/xxmSteA5jcwTOA3vnz5+tNmH0O/naM/gH9twrzwsEPAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEDnlPIvkG6zkD7Sk5IAAAAASUVORK5CYII=",
+        "GUIMiner.png": "data:image/png;base64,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",
+        "GUIPump.png": "data:image/png;base64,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",
+        "GUIRecycler.png": "data:image/png;base64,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",
+        "GUISolarGenerator.png": "data:image/png;base64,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",
+        "GUITradeOMatClosed.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAACXBIWXMAAA6/AAAOvwE4BVMkAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAATISURBVHja7N1NbusgAIVRduWJt8Gq2BfbopO6g9Y/UcCpgRPpSE990h1U9tdEbUgopYRSSgghFOjBds1S7+fm9/Do5SECDQPg5vfo7ZFzFoG7ApBzhkeLMZYYowi0DoCLCwEQABAAAQABEAAQAAEAARAAEAABAAEQABAAAQABEAAQAAEAARAAEAABYEzLslRLKQmAANBrAFJKVd695gRAABAAARAABMBNLAD8ewDWdX2JAAgAgwbg6ie+AAgAAiAAAsDoAdh7yi8AAsAEAXjl3wIgAAwYgL2XAkf/JwACgGcAAiAACIAACAACIAACQP9/CHT1dQEQAAb9U+Czm14ABADvBRAAAUAABEAA6NJ2A7f4qG8BEAAQAAEAARAAEAABAAEQABAAAQABEAAEQAAEAAEQAAFAANzIAoAAIAAIAAKAACAACAACgAAgAAgAAoAAIAAIAAKAAAiAAPDWmYC1UkoCIAA4FFQABAABEAABoM8A/P4wkCMCIAAMGoCrn/gCIAAIgAAIAAIgAALAkAE4+6RgARAAJgjA1b8FQAAQAAEQAARAAAQAARAAAWCMPwS6+roACAAD/inw3q8Dj35FKAACwIDvBTh72i8AAsAEbwbae8ovAAKAdwMKgADQu+0Grn0IgACAAAgACIAAgAAIAAiAAIAACAAIgACAAAgAAiAAAoAACIAAIAAIAAKAACAACAACQG0AWn0EtB07LT9CXAA+GIAW7/m2Y6flmQECIAB2BEAABMCOALiJBcCOACAAdgQAAbAjAAiAHQFAAOwIAAJgRwAQADsCgADYEQAEwI4ACIAA2BEAARAAOwIgAAJgRwAEQADsCMDsAWj1EdB27LT8CHEBcCKQHScCCYCXAHa8BHATC4AdAUAA7AgAAmBHABAAOwKAANgRAATAjgAgAHYEAAGwIwAIgB0BEAABsCMAAiAAdgRAAATAjgAIgADYEQABcGHaEQABcGHaEQAnAjmpxo4TgZwI5KQaO04E8hLAU1M7XgIIgAvcjgAIgAvcjgAIgAvcjgAIgAvcjgAIgAvcjgAIgB07AiAAduwIgADYsSMAAmDHjgAIgB07AiAAduwIgADYsSMAAmDHjgAIgB07AiAAdgRAAJwIZMeJQALw0QDAEwmAACAAAiAACICbWAAQAJwKbMepwPg1oB2/BkQA7AgAAmBHABAAOwKAANgRAATAjgAgAHYEQAAEwI4ACIAA2BEAARAAOwIgAAJgRwAEwIVpRwAEwIVpRwAEwIVpRwAEwIVpRwAEwIVpRwCcCuzUWztOBXYkGDgSTABAAAQABEAA4KabXwAaBeC7An++ufB0AtAoAFsEXFS4+ScNwBYB6IGb94YAAAIACAAgAIAAAAIACAAgAIAAAAIACAAgAIAAAAIACAAgAIAAAAIACAAgAIAAAAIACAAgAIAAAAIACAAgAIAAAAIACAAgAIAAAAIACADgmwACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAACAAgAIACAAIAA+CaAAAACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAACAAgAIACAAAAP8DUA2pkKLLS7NacAAAAASUVORK5CYII=",
+        "GUITradeOMatOpen.png": "data:image/png;base64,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",
+        "GUIWaterGenerator.png": "data:image/png;base64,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",
+        "GUIWindGenerator.png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAACXBIWXMAAA6/AAAOvwE4BVMkAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAATlSURBVHja7NwxbqNAGIbhuRUn4ThI6adzldqlD5DGPfIN7Nv8aQIhiUyiDJaBeSy91UpfwTLPkmRDiogUESmlFNIWGu7ZiEh938e9jufb3T+bbtTcePh9fLbymSIwd/iHADADgMPvs7VP3/cjAnefALruMwD8HYC5RyppDbVtG23bRkopPAEsCICbS3sC4HC6AAAAqgGA4/kWfdeN/+ofTpd4eX0bEZj+OQAAoB0B8P2ATw//FIEpEA4/AOQJAAAAkO8BAAAA8lMAALi5tA8A/D8AAMgTgCcAAKjKJwC/CwAA1Q3AXA4/ALQDABxiAAgAAoAAIAAIAAKAACAACAACgAAgAAgAAoAAIAAIAAAAgAAAAAD8o6Zpiss5u5YAAMBWAcg5F+W6AwAAABAAAAAAAQAAABAAAAAAAQAAABAAAAAAAQAAABAAAAAAAAAAAAAAgEMMAAAAQAAAAAAEAAAAQAAAAAAEAAAAQAAAAAAEgGUbDnDpx7UEAAAkAABAAgAAdtH1enUdAACAWg//kOsBAAAAQAAAAAAEAAAAQAAAwD4P/G+5XgAAQKWHHwIAAIAnAAEAAL4HIAAAAAACAAAAIAAAAAACAAD8LoAAAAAJAACQAAAACQAAEAAAAAABAAAAEAAEAAFAABAABAABQAAQAAQAAUAAEAAEAAFAABAABAABAAAAEAAA4OYSAAAgAQAAEgAAIAEAABIAACABAAASAAAgAQAAEgD2B0DTNMXlnO3YKdoBwBMByDkXFRF27BTtAAAAdgAAAADYAQAAAGAHAAAAgB0AOMQAsAMAAcAOAAQAOwAQAOwAQACwAwABwA4ABAA7ABAA7ABAALADAAAAwA4AAAAAOwAAwNcLPfwFlH7s2Cn5AMAbgex4IxAAfAlgx5cAAACAHQAAAAB2AOAQA8AOAAQAOwAQAOwAQACwAwABwA4ABAA7ABAA7ABAALADAAHADgAAAAA7AAAAAOwAAAAAsAMAAADADgAA4E01drwRyBuBvKnGjjcC+RLAo6kdXwIAwI1pBwAAcGPaAQAA3OB2AAAAN7gdAADADW4HAABwg9sBAADc4HYAAAA3uB0AAMCOHQAAwI4dAADAjh0AAMCOHQAAwI4dAADAjh0AAMCOHQB4I5AdO94I9FQApDUGAAAIAAAAgADgEANAAJC3AtvxVmD5MaAdPwYUAOwAQACwAwABwA4ABAA7ABAA7ABAALADAAAAwA4AAAAAOwAAAADsAAAAALADAAC4Me0AAABuTDsAAIAb0w4AAODGtAMAALgx7QDAW4G99daOtwJ7JZjklWAAkAAAAAkAAJAedPgBsBAAHwr8uLjS2gPAQgAMCLip5PBXCsCAgLSFHN4HACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgyUWQACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgCQASAFwECQCSACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAkgAgCQCSACAJAJIAIAkAklbQ+wDocXkKxG+EpwAAAABJRU5ErkJggg=="
+      },
+      "mod": {
+        "id": "ic2",
+        "role": "primary"
+      },
+      "description": "Exact IC2 v1.00 GUI sprites. Heavy machines use generator glass; single-block machines retain red lightning. Requires directional image-fill support in the Butter editor."
+    }
+  },
+  "component_refs": {
+    "b1": {
+      "pack": "ic2-classic@1.4.0",
+      "component": "energy-glass"
+    },
+    "b2": {
+      "pack": "ic2-classic@1.4.0",
+      "component": "fluid-gauge"
+    },
+    "b4": {
+      "pack": "ic2-classic@1.4.0",
+      "component": "fluid-gauge"
+    },
+    "b5": {
+      "pack": "ic2-classic@1.4.0",
+      "component": "product-gauge"
+    },
+    "b3": {
+      "pack": "ic2-classic@1.4.0",
+      "component": "progress-extractor"
+    }
+  },
+  "semantics": {
+    "screen": {
+      "id": "fractionator",
+      "label": "Fractionator",
+      "description": "GUI authoring draft. Processing recipe, capacities and runtime wiring are pending."
+    },
+    "w24": {
+      "id": "player",
+      "slot": 0
+    },
+    "b3": {
+      "id": "progress",
+      "label": "Processing progress",
+      "bindings": {
+        "value": "processProgress",
+        "max": "processDuration"
+      }
+    },
+    "b1": {
+      "id": "energy",
+      "label": "Stored energy (EU)",
+      "bindings": {
+        "value": "energyStored",
+        "max": "energyCapacity"
+      }
+    },
+    "b2": {
+      "id": "water",
+      "label": "Water",
+      "bindings": {
+        "value": "waterAmount",
+        "max": "waterCapacity"
+      }
+    },
+    "b4": {
+      "id": "feed",
+      "label": "Feedstock",
+      "description": "Proposed inlet buffer. Feedstock and recipe remain to be defined.",
+      "bindings": {
+        "value": "feedAmount",
+        "max": "feedCapacity"
+      }
+    },
+    "b5": {
+      "id": "fuel",
+      "label": "Fuel",
+      "bindings": {
+        "value": "fuelAmount",
+        "max": "fuelCapacity"
+      }
+    }
+  },
+  "components": {
+    "b1": {
+      "variant": "vertical",
+      "props": {
+        "width": 18,
+        "height": 44
+      }
+    },
+    "b2": {
+      "variant": "plain"
+    },
+    "b4": {
+      "variant": "plain"
+    },
+    "b5": {
+      "variant": "plain"
+    },
+    "b3": {
+      "variant": "original"
+    }
+  },
+  "preview": {
+    "b1": {
+      "level": 65
+    },
+    "b2": {
+      "level": 67,
+      "substance": "water",
+      "color": "#2468bb",
+      "animated": true
+    },
+    "b4": {
+      "level": 50,
+      "substance": "custom",
+      "color": "#51412c",
+      "animated": true
+    },
+    "b5": {
+      "level": 70,
+      "substance": "custom",
+      "color": "#c99935",
+      "animated": true
+    },
+    "b3": {
+      "level": 45
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "source": "BlockbenchButter.call preview, scale=1, native approved GUI",
+  "captures": {
+    "0": "5adbd32b5d25a537c171330dd2c58949eaeaab8444777ec2793d42686a4b0777",
+    "100": "381df338713f4970f6f9e0e861610646055c61a5ae0aa74d2d4106c1f0b19a49"
+  },
+  "canvas": [
+    176,
+    166
+  ],
+  "texture": [
+    256,
+    256
+  ],
+  "sampling": "nearest",
+  "title": "native font, centered at y=6",
+  "runtime": "Water uses the live terrain sprite; oil/fuel use native water simulation in the Retronism grayscale range, tinted at draw time."
+}

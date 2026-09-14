@@ -2,6 +2,7 @@ package ic2heavymachinery.block;
 
 import net.minecraft.src.*;
 import ic2heavymachinery.*;
+import ic2heavymachinery.mod_IC2HeavyMachinery;
 import ic2heavymachinery.tile.*;
 import aero.machineapi.*;
 import forge.ITextureProvider;

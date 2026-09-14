@@ -1,0 +1,791 @@
+{
+  "schema": "butter.semantics.v1",
+  "screen": "fractionator",
+  "nodes": [
+    {
+      "widget_id": "screen",
+      "id": "fractionator",
+      "role": "screen",
+      "name": "fractionator",
+      "index": -1,
+      "parent_id": null,
+      "attributes": {
+        "id": "fractionator",
+        "label": "Fractionator",
+        "description": "GUI authoring draft. Processing recipe, capacities and runtime wiring are pending."
+      },
+      "bindings": {},
+      "actions": []
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.0",
+      "name": "player.0",
+      "role": "slot",
+      "index": 0,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.0",
+        "label": "Player inventory 1"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.1",
+      "name": "player.1",
+      "role": "slot",
+      "index": 1,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.1",
+        "label": "Player inventory 2"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.2",
+      "name": "player.2",
+      "role": "slot",
+      "index": 2,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.2",
+        "label": "Player inventory 3"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.3",
+      "name": "player.3",
+      "role": "slot",
+      "index": 3,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.3",
+        "label": "Player inventory 4"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.4",
+      "name": "player.4",
+      "role": "slot",
+      "index": 4,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.4",
+        "label": "Player inventory 5"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.5",
+      "name": "player.5",
+      "role": "slot",
+      "index": 5,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.5",
+        "label": "Player inventory 6"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.6",
+      "name": "player.6",
+      "role": "slot",
+      "index": 6,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.6",
+        "label": "Player inventory 7"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.7",
+      "name": "player.7",
+      "role": "slot",
+      "index": 7,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.7",
+        "label": "Player inventory 8"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.8",
+      "name": "player.8",
+      "role": "slot",
+      "index": 8,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.8",
+        "label": "Player inventory 9"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.9",
+      "name": "player.9",
+      "role": "slot",
+      "index": 9,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.9",
+        "label": "Player inventory 10"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.10",
+      "name": "player.10",
+      "role": "slot",
+      "index": 10,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.10",
+        "label": "Player inventory 11"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.11",
+      "name": "player.11",
+      "role": "slot",
+      "index": 11,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.11",
+        "label": "Player inventory 12"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.12",
+      "name": "player.12",
+      "role": "slot",
+      "index": 12,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.12",
+        "label": "Player inventory 13"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.13",
+      "name": "player.13",
+      "role": "slot",
+      "index": 13,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.13",
+        "label": "Player inventory 14"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.14",
+      "name": "player.14",
+      "role": "slot",
+      "index": 14,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.14",
+        "label": "Player inventory 15"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.15",
+      "name": "player.15",
+      "role": "slot",
+      "index": 15,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.15",
+        "label": "Player inventory 16"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.16",
+      "name": "player.16",
+      "role": "slot",
+      "index": 16,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.16",
+        "label": "Player inventory 17"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.17",
+      "name": "player.17",
+      "role": "slot",
+      "index": 17,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.17",
+        "label": "Player inventory 18"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.18",
+      "name": "player.18",
+      "role": "slot",
+      "index": 18,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.18",
+        "label": "Player inventory 19"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.19",
+      "name": "player.19",
+      "role": "slot",
+      "index": 19,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.19",
+        "label": "Player inventory 20"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.20",
+      "name": "player.20",
+      "role": "slot",
+      "index": 20,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.20",
+        "label": "Player inventory 21"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.21",
+      "name": "player.21",
+      "role": "slot",
+      "index": 21,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.21",
+        "label": "Player inventory 22"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.22",
+      "name": "player.22",
+      "role": "slot",
+      "index": 22,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.22",
+        "label": "Player inventory 23"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.23",
+      "name": "player.23",
+      "role": "slot",
+      "index": 23,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.23",
+        "label": "Player inventory 24"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.24",
+      "name": "player.24",
+      "role": "slot",
+      "index": 24,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.24",
+        "label": "Player inventory 25"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.25",
+      "name": "player.25",
+      "role": "slot",
+      "index": 25,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.25",
+        "label": "Player inventory 26"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.26",
+      "name": "player.26",
+      "role": "slot",
+      "index": 26,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.26",
+        "label": "Player inventory 27"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.27",
+      "name": "player.27",
+      "role": "slot",
+      "index": 27,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.27",
+        "label": "Player inventory 28"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.28",
+      "name": "player.28",
+      "role": "slot",
+      "index": 28,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.28",
+        "label": "Player inventory 29"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.29",
+      "name": "player.29",
+      "role": "slot",
+      "index": 29,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.29",
+        "label": "Player inventory 30"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.30",
+      "name": "player.30",
+      "role": "slot",
+      "index": 30,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.30",
+        "label": "Player inventory 31"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.31",
+      "name": "player.31",
+      "role": "slot",
+      "index": 31,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.31",
+        "label": "Player inventory 32"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.32",
+      "name": "player.32",
+      "role": "slot",
+      "index": 32,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.32",
+        "label": "Player inventory 33"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.33",
+      "name": "player.33",
+      "role": "slot",
+      "index": 33,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.33",
+        "label": "Player inventory 34"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.34",
+      "name": "player.34",
+      "role": "slot",
+      "index": 34,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.34",
+        "label": "Player inventory 35"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "w24",
+      "id": "player.35",
+      "name": "player.35",
+      "role": "slot",
+      "index": 35,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "player.35",
+        "label": "Player inventory 36"
+      },
+      "bindings": {},
+      "actions": [
+        "click",
+        "right_click"
+      ]
+    },
+    {
+      "widget_id": "b3",
+      "id": "progress",
+      "role": "progress",
+      "name": "progress",
+      "index": -1,
+      "parent_id": "fractionator",
+      "attributes": {
+        "ic2.source": "ic2.GuiExtractor.a(float)",
+        "ic2.fill-rule": "gaugeProgressScaled(24)+1 width; GUI (79,34), source (176,14), height 16.",
+        "id": "progress",
+        "label": "Processing progress"
+      },
+      "bindings": {
+        "value": "processProgress",
+        "max": "processDuration"
+      },
+      "actions": []
+    },
+    {
+      "widget_id": "b1",
+      "id": "energy",
+      "role": "energy",
+      "name": "energy",
+      "index": -1,
+      "parent_id": "fractionator",
+      "attributes": {
+        "ic2.source-transform": "Original pixels quarter-turned; fixed light direction on end caps.",
+        "id": "energy",
+        "label": "Stored energy (EU)",
+        "capabilities": "energy.store,energy.inspect"
+      },
+      "bindings": {
+        "value": "energyStored",
+        "max": "energyCapacity"
+      },
+      "actions": []
+    },
+    {
+      "widget_id": "b2",
+      "id": "water",
+      "role": "tank",
+      "name": "water",
+      "index": -1,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "water",
+        "label": "Water",
+        "capabilities": "fluid.store,fluid.inspect"
+      },
+      "bindings": {
+        "value": "waterAmount",
+        "max": "waterCapacity"
+      },
+      "actions": []
+    },
+    {
+      "widget_id": "b4",
+      "id": "feed",
+      "role": "tank",
+      "name": "feed",
+      "index": -1,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "feed",
+        "label": "Feedstock",
+        "capabilities": "fluid.store,fluid.inspect",
+        "description": "Proposed inlet buffer. Feedstock and recipe remain to be defined."
+      },
+      "bindings": {
+        "value": "feedAmount",
+        "max": "feedCapacity"
+      },
+      "actions": []
+    },
+    {
+      "widget_id": "b5",
+      "id": "fuel",
+      "role": "tank",
+      "name": "fuel",
+      "index": -1,
+      "parent_id": "fractionator",
+      "attributes": {
+        "id": "fuel",
+        "label": "Fuel",
+        "capabilities": "fluid.store,fluid.inspect",
+        "description": "Refined fuel buffer; amber level independent of machine activity."
+      },
+      "bindings": {
+        "value": "fuelAmount",
+        "max": "fuelCapacity"
+      },
+      "actions": []
+    }
+  ],
+  "bindings": [
+    {
+      "widget_id": "b3",
+      "id": "progress",
+      "field": "value",
+      "symbol": "processProgress"
+    },
+    {
+      "widget_id": "b3",
+      "id": "progress",
+      "field": "max",
+      "symbol": "processDuration"
+    },
+    {
+      "widget_id": "b1",
+      "id": "energy",
+      "field": "value",
+      "symbol": "energyStored"
+    },
+    {
+      "widget_id": "b1",
+      "id": "energy",
+      "field": "max",
+      "symbol": "energyCapacity"
+    },
+    {
+      "widget_id": "b2",
+      "id": "water",
+      "field": "value",
+      "symbol": "waterAmount"
+    },
+    {
+      "widget_id": "b2",
+      "id": "water",
+      "field": "max",
+      "symbol": "waterCapacity"
+    },
+    {
+      "widget_id": "b4",
+      "id": "feed",
+      "field": "value",
+      "symbol": "feedAmount"
+    },
+    {
+      "widget_id": "b4",
+      "id": "feed",
+      "field": "max",
+      "symbol": "feedCapacity"
+    },
+    {
+      "widget_id": "b5",
+      "id": "fuel",
+      "field": "value",
+      "symbol": "fuelAmount"
+    },
+    {
+      "widget_id": "b5",
+      "id": "fuel",
+      "field": "max",
+      "symbol": "fuelCapacity"
+    }
+  ],
+  "compilerValidated": false,
+  "runtimeObserved": false
+}

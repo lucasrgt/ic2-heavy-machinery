@@ -1,0 +1,222 @@
+{
+  "status": "PASS",
+  "pack": "ic2-classic@1.4.0",
+  "native_validation": {
+    "valid": true,
+    "warnings": []
+  },
+  "model_comparison": {
+    "against": "fractionation-plant-gui-v1.bbmodel",
+    "changed_root_keys": [
+      "butter_editor",
+      "butter_gui"
+    ],
+    "geometry_uv_textures": "unchanged",
+    "artifact": "fractionation-plant-gui-v2.bbmodel"
+  },
+  "layout": {
+    "tanks": {
+      "size": [
+        18,
+        44
+      ],
+      "y": 24
+    },
+    "energy": {
+      "component": "energy-glass",
+      "variant": "vertical",
+      "position": [
+        17,
+        24
+      ],
+      "size": [
+        18,
+        44
+      ]
+    },
+    "progress": {
+      "component": "progress-extractor",
+      "position": [
+        104,
+        38
+      ]
+    },
+    "inventory": [
+      7,
+      83
+    ]
+  },
+  "removed": [
+    "visible EU/Water/Feed/Fuel labels",
+    "status lamp",
+    "green toggle"
+  ],
+  "live_animation": {
+    "before": [
+      {
+        "id": "b2",
+        "hash": 1441935877
+      },
+      {
+        "id": "b4",
+        "hash": 4028626501
+      },
+      {
+        "id": "b5",
+        "hash": 739993445
+      }
+    ],
+    "after": [
+      {
+        "id": "b2",
+        "hash": 511312421
+      },
+      {
+        "id": "b4",
+        "hash": 3384466053
+      },
+      {
+        "id": "b5",
+        "hash": 443248645
+      }
+    ],
+    "all_changed": true
+  },
+  "checks": {
+    "butter_tests": 92,
+    "assertions": 11748,
+    "typescript": "PASS",
+    "build": "PASS",
+    "java_gate": "PASS",
+    "csm": "PASS",
+    "skill_validator": "PASS",
+    "original_sprite_comparisons": 45,
+    "glass_variant_comparisons": 12,
+    "differing_pixels": 0,
+    "resizing_comparisons": 36
+  },
+  "limitations": [
+    "Authoring and live editor rendering verified; Minecraft runtime backing and behavior are not implemented."
+  ],
+  "adjustable_size": {
+    "width": 18,
+    "height": 44,
+    "bounds_preserved": false,
+    "native_pixel_comparisons": 36,
+    "different_pixels": 0,
+    "matches_fluid_bounds": true,
+    "other_gui_state_unchanged": true
+  },
+  "graduations": {
+    "status": "PASS",
+    "fractionator": "3 short + central separator + 3 short",
+    "four_marks": "no separator",
+    "tall_scales": "complete groups of four short marks",
+    "native_pixels": [
+      {
+        "tank": "water",
+        "marks": [
+          {
+            "y": 6,
+            "width": 8
+          },
+          {
+            "y": 11,
+            "width": 8
+          },
+          {
+            "y": 16,
+            "width": 8
+          },
+          {
+            "y": 21,
+            "width": 16
+          },
+          {
+            "y": 26,
+            "width": 8
+          },
+          {
+            "y": 31,
+            "width": 8
+          },
+          {
+            "y": 36,
+            "width": 8
+          }
+        ]
+      },
+      {
+        "tank": "feed",
+        "marks": [
+          {
+            "y": 6,
+            "width": 8
+          },
+          {
+            "y": 11,
+            "width": 8
+          },
+          {
+            "y": 16,
+            "width": 8
+          },
+          {
+            "y": 21,
+            "width": 16
+          },
+          {
+            "y": 26,
+            "width": 8
+          },
+          {
+            "y": 31,
+            "width": 8
+          },
+          {
+            "y": 36,
+            "width": 8
+          }
+        ]
+      },
+      {
+        "tank": "fuel",
+        "marks": [
+          {
+            "y": 6,
+            "width": 8
+          },
+          {
+            "y": 11,
+            "width": 8
+          },
+          {
+            "y": 16,
+            "width": 8
+          },
+          {
+            "y": 21,
+            "width": 16
+          },
+          {
+            "y": 26,
+            "width": 8
+          },
+          {
+            "y": 31,
+            "width": 8
+          },
+          {
+            "y": 36,
+            "width": 8
+          }
+        ]
+      }
+    ]
+  },
+  "current_model": "C:\\Users\\lucas\\Pictures\\ic2-multiblocks\\fractionation-plant\\fractionation-plant-active-v32.bbmodel",
+  "service_ports_proof": "C:\\Users\\lucas\\Pictures\\ic2-multiblocks\\fractionation-plant\\v29-redstone-proof.json",
+  "indicator_state_proof": "C:\\Users\\lucas\\Pictures\\ic2-multiblocks\\fractionation-plant\\v30-indicator-proof.json",
+  "effects_preview_proof": "C:\\Users\\lucas\\Pictures\\ic2-multiblocks\\fractionation-plant\\v31-effects-proof.json",
+  "furnace_smoke_proof": "C:\\Users\\lucas\\Pictures\\ic2-multiblocks\\fractionation-plant\\v32-furnace-smoke-proof.json"
+}
