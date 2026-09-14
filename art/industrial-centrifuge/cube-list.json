@@ -1,0 +1,1351 @@
+[
+  {
+    "name": "foot_nw",
+    "uuid": "97f975d1-60e4-d222-dfa0-efe34ad12df2",
+    "from": [
+      2,
+      0,
+      2
+    ],
+    "to": [
+      6,
+      4,
+      6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "foot_ne",
+    "uuid": "e6fe8937-5451-fd6e-c969-3bd9ca0a5744",
+    "from": [
+      42,
+      0,
+      2
+    ],
+    "to": [
+      46,
+      4,
+      6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "foot_sw",
+    "uuid": "aeb5251b-970b-05b3-9ada-fac31eec7c12",
+    "from": [
+      2,
+      0,
+      42
+    ],
+    "to": [
+      6,
+      4,
+      46
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "foot_se",
+    "uuid": "cd696113-8bc5-87c0-fda2-3900b7eb3865",
+    "from": [
+      42,
+      0,
+      42
+    ],
+    "to": [
+      46,
+      4,
+      46
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "rail_n",
+    "uuid": "c73f0f1b-e71c-f949-3ca7-2d5522864f2e",
+    "from": [
+      6,
+      1,
+      2
+    ],
+    "to": [
+      42,
+      3,
+      6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "rail_s",
+    "uuid": "37f39fb0-404e-1015-65bc-32dfcd1f6a8c",
+    "from": [
+      6,
+      1,
+      42
+    ],
+    "to": [
+      42,
+      3,
+      46
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "rail_w",
+    "uuid": "007636db-d6ae-d66c-4442-b826b4ebd8eb",
+    "from": [
+      2,
+      1,
+      6
+    ],
+    "to": [
+      6,
+      3,
+      42
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "rail_e",
+    "uuid": "bf672ff0-a6f4-766c-a30c-71a7cd9f972f",
+    "from": [
+      42,
+      1,
+      6
+    ],
+    "to": [
+      46,
+      3,
+      42
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pad_n",
+    "uuid": "91cf751d-84c5-cace-6e48-90fb76abb172",
+    "from": [
+      18,
+      1,
+      12
+    ],
+    "to": [
+      26,
+      3,
+      14
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pad_s",
+    "uuid": "0ddd27bc-8f39-7400-e6db-ed42bd415f1c",
+    "from": [
+      18,
+      1,
+      26
+    ],
+    "to": [
+      26,
+      3,
+      28
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pad_w",
+    "uuid": "47d28e50-412d-6731-7c6c-bed4188a3fbb",
+    "from": [
+      12,
+      1,
+      18
+    ],
+    "to": [
+      14,
+      3,
+      22
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pad_e",
+    "uuid": "0f7d85b7-b656-15cd-dce0-1e2867466acf",
+    "from": [
+      30,
+      1,
+      18
+    ],
+    "to": [
+      32,
+      3,
+      22
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "cage_n",
+    "uuid": "0fbe2b31-b5f7-d9ac-53f4-75ccf871c5a6",
+    "from": [
+      21,
+      16,
+      10
+    ],
+    "to": [
+      23,
+      26,
+      12
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "cage_s",
+    "uuid": "e8fe7989-be82-cfbd-51b3-2e2209011e6b",
+    "from": [
+      21,
+      16,
+      28
+    ],
+    "to": [
+      23,
+      26,
+      30
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "cage_w",
+    "uuid": "5715ddca-ecd5-75cf-4cf3-7450ae0fb840",
+    "from": [
+      12,
+      16,
+      19
+    ],
+    "to": [
+      14,
+      26,
+      21
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "cage_e",
+    "uuid": "fc28cf27-94fe-0c3a-0ab1-1de2d74f5abe",
+    "from": [
+      30,
+      16,
+      19
+    ],
+    "to": [
+      32,
+      26,
+      21
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "cage_nw",
+    "uuid": "76ff38c5-041e-9404-1eb8-51c37a3490a6",
+    "from": [
+      14,
+      16,
+      12
+    ],
+    "to": [
+      16,
+      26,
+      14
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "cage_ne",
+    "uuid": "e795b242-409a-1301-bfd5-5d9948fadb14",
+    "from": [
+      28,
+      16,
+      12
+    ],
+    "to": [
+      30,
+      26,
+      14
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "cage_sw",
+    "uuid": "d05d9fef-9ede-2379-ead3-90a4c2e3c89a",
+    "from": [
+      14,
+      16,
+      26
+    ],
+    "to": [
+      16,
+      26,
+      28
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "cage_se",
+    "uuid": "d11fa9ad-9347-fa65-5215-112dcf32abfd",
+    "from": [
+      28,
+      16,
+      26
+    ],
+    "to": [
+      30,
+      26,
+      28
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "cabinet_body",
+    "uuid": "cf1a8bf2-2e15-7ee8-0cbb-a6a0d7f73dcd",
+    "from": [
+      10,
+      4,
+      34
+    ],
+    "to": [
+      32,
+      22,
+      48
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "cabinet_lid",
+    "uuid": "4a40ccf4-aabd-8df6-c893-f6b931f34ac9",
+    "from": [
+      10,
+      22,
+      34
+    ],
+    "to": [
+      32,
+      24,
+      46
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "controls",
+    "uuid": "40b946fd-f744-4672-6206-725811d9d013",
+    "from": [
+      12,
+      10,
+      47
+    ],
+    "to": [
+      26,
+      18,
+      48
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "latch",
+    "uuid": "8b25d4e9-049b-8d12-07d9-d21c2af68d0d",
+    "from": [
+      26,
+      10,
+      47
+    ],
+    "to": [
+      32,
+      18,
+      48
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "tank_body",
+    "uuid": "f11caca4-bd5a-cc73-c0f6-e1460931a0c3",
+    "from": [
+      34,
+      4,
+      12
+    ],
+    "to": [
+      47,
+      22,
+      30
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "tank_lid",
+    "uuid": "4e2b26e8-eb41-ba3a-1042-7237488ac72c",
+    "from": [
+      34,
+      22,
+      12
+    ],
+    "to": [
+      47,
+      24,
+      30
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "water_fill",
+    "uuid": "976d46d2-2467-a63b-b41b-152acc226cc3",
+    "from": [
+      36,
+      6,
+      14
+    ],
+    "to": [
+      46,
+      14,
+      28
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "window",
+    "uuid": "4c033f4e-6d0e-8c75-9b36-a922653c08ef",
+    "from": [
+      47,
+      5,
+      16
+    ],
+    "to": [
+      48,
+      22,
+      26
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "power_body",
+    "uuid": "eadb4161-d783-b5ff-2741-e950771c26e8",
+    "from": [
+      16,
+      4,
+      3
+    ],
+    "to": [
+      32,
+      20,
+      11
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "hv_stub",
+    "uuid": "f338834a-34f1-8007-b077-5b472b7428b3",
+    "from": [
+      18,
+      6,
+      0
+    ],
+    "to": [
+      30,
+      18,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "fibre_rise",
+    "uuid": "4f2ae18f-1d4c-e3cf-681e-2e0f3323547c",
+    "from": [
+      22,
+      16,
+      6
+    ],
+    "to": [
+      26,
+      34,
+      10
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "fibre_run",
+    "uuid": "3bb95d4e-564e-4ba1-8a4f-11c220ad03c9",
+    "from": [
+      22,
+      34,
+      10
+    ],
+    "to": [
+      26,
+      38,
+      16
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "hopper",
+    "uuid": "d4411a9e-fe0f-9026-b2ea-4f2294de78fd",
+    "from": [
+      16,
+      4,
+      16
+    ],
+    "to": [
+      28,
+      8,
+      28
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "chute",
+    "uuid": "94f1c19d-34e3-6041-e602-23ca3cea601b",
+    "from": [
+      20,
+      4,
+      28
+    ],
+    "to": [
+      26,
+      10,
+      44
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pulp_housing_down",
+    "uuid": "851c6c85-439c-4b07-0a24-64e68cf778f8",
+    "from": [
+      0,
+      20,
+      20
+    ],
+    "to": [
+      2,
+      21,
+      28
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pulp_housing_up",
+    "uuid": "1d245f5e-4b03-911d-6cc8-aec879d7f9e7",
+    "from": [
+      0,
+      27,
+      20
+    ],
+    "to": [
+      2,
+      28,
+      28
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pulp_housing_north",
+    "uuid": "b83f9d49-ce5d-0ca2-2556-182d9ae345c9",
+    "from": [
+      0,
+      21,
+      20
+    ],
+    "to": [
+      2,
+      27,
+      21
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pulp_housing_south",
+    "uuid": "e9983e0d-26ad-09c8-45ca-b16c6230ec58",
+    "from": [
+      0,
+      21,
+      27
+    ],
+    "to": [
+      2,
+      27,
+      28
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pulp_ring_down",
+    "uuid": "e306fe98-fbb1-25e1-951a-08bf3280bd3a",
+    "from": [
+      2,
+      21,
+      21
+    ],
+    "to": [
+      3,
+      22,
+      27
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pulp_ring_up",
+    "uuid": "ba8e8d83-363b-c541-01d8-fe20f1fa3cc2",
+    "from": [
+      2,
+      26,
+      21
+    ],
+    "to": [
+      3,
+      27,
+      27
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pulp_ring_north",
+    "uuid": "f75f578c-399e-7d47-3403-93efc8307542",
+    "from": [
+      2,
+      22,
+      21
+    ],
+    "to": [
+      3,
+      26,
+      22
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pulp_ring_south",
+    "uuid": "315e2342-7015-e4bc-5c72-a1e43ec21f1f",
+    "from": [
+      2,
+      22,
+      26
+    ],
+    "to": [
+      3,
+      26,
+      27
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pulp_tube_d",
+    "uuid": "24d1a61e-6cff-8c5f-703e-fb8976be863d",
+    "from": [
+      3,
+      22,
+      22
+    ],
+    "to": [
+      14,
+      23,
+      26
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pulp_tube_u",
+    "uuid": "79e08c8c-0d41-7fbc-40d2-6023fc6eed7c",
+    "from": [
+      3,
+      25,
+      22
+    ],
+    "to": [
+      14,
+      26,
+      26
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pulp_tube_n",
+    "uuid": "e374ac89-a9ee-e8fd-d903-d273ffc17d57",
+    "from": [
+      3,
+      22,
+      22
+    ],
+    "to": [
+      14,
+      26,
+      23
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pulp_tube_s",
+    "uuid": "9e229368-1764-e212-5a69-8644e63afc36",
+    "from": [
+      3,
+      22,
+      25
+    ],
+    "to": [
+      14,
+      26,
+      26
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "water_housing_down",
+    "uuid": "3344226b-9f13-58f4-2c30-36bcd8afd424",
+    "from": [
+      46,
+      5,
+      19
+    ],
+    "to": [
+      48,
+      6,
+      27
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "water_housing_up",
+    "uuid": "9e7c4233-73d9-1ff7-d7b3-3b9a88381cd6",
+    "from": [
+      46,
+      12,
+      19
+    ],
+    "to": [
+      48,
+      13,
+      27
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "water_housing_north",
+    "uuid": "14bbf6d3-7160-b4b9-c8e2-ef016b11c835",
+    "from": [
+      46,
+      6,
+      19
+    ],
+    "to": [
+      48,
+      12,
+      20
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "water_housing_south",
+    "uuid": "d602b3f9-1a57-d49c-eee4-867b559781c1",
+    "from": [
+      46,
+      6,
+      26
+    ],
+    "to": [
+      48,
+      12,
+      27
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "water_ring_down",
+    "uuid": "58adfd63-d24e-47c7-493e-8dbebf877b93",
+    "from": [
+      46,
+      6,
+      20
+    ],
+    "to": [
+      47,
+      7,
+      26
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "water_ring_up",
+    "uuid": "154c33ff-c964-a8ca-5782-ad34a05ad1c6",
+    "from": [
+      46,
+      11,
+      20
+    ],
+    "to": [
+      47,
+      12,
+      26
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "water_ring_north",
+    "uuid": "80a1f209-6bab-ab54-1590-814903fe4b52",
+    "from": [
+      46,
+      7,
+      20
+    ],
+    "to": [
+      47,
+      11,
+      21
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "water_ring_south",
+    "uuid": "9ee2595e-7746-824f-663f-8a6b2928baed",
+    "from": [
+      46,
+      7,
+      25
+    ],
+    "to": [
+      47,
+      11,
+      26
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "water_throat_d",
+    "uuid": "237106eb-de72-ab9d-b164-e76a17b4f7a9",
+    "from": [
+      38,
+      8,
+      22
+    ],
+    "to": [
+      46,
+      9,
+      26
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "water_throat_u",
+    "uuid": "ad2c5549-affa-3001-43b1-bb55e7d5c57e",
+    "from": [
+      38,
+      11,
+      22
+    ],
+    "to": [
+      46,
+      12,
+      26
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "water_throat_n",
+    "uuid": "5bedae0d-3b45-595d-26f1-3da6ff3ba4c9",
+    "from": [
+      38,
+      8,
+      22
+    ],
+    "to": [
+      46,
+      12,
+      23
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "water_throat_s",
+    "uuid": "49e65e25-8a65-f140-6e48-62039307fad0",
+    "from": [
+      38,
+      8,
+      25
+    ],
+    "to": [
+      46,
+      12,
+      26
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "overflow_h_d",
+    "uuid": "1e75f074-e293-bfd6-42cc-c60df1b6d925",
+    "from": [
+      32,
+      28,
+      18
+    ],
+    "to": [
+      40,
+      29,
+      22
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "overflow_h_u",
+    "uuid": "d89c2092-2775-4a28-8891-d0a5bc874499",
+    "from": [
+      32,
+      31,
+      18
+    ],
+    "to": [
+      40,
+      32,
+      22
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "overflow_h_n",
+    "uuid": "9728c549-dedd-9593-6b15-edb7a1fefa28",
+    "from": [
+      32,
+      28,
+      18
+    ],
+    "to": [
+      40,
+      32,
+      19
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "overflow_h_s",
+    "uuid": "607baafb-b3fb-1410-0c3a-1fe1dc17b6f9",
+    "from": [
+      32,
+      28,
+      21
+    ],
+    "to": [
+      40,
+      32,
+      22
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "overflow_v_n",
+    "uuid": "a5a6dd94-35bf-311a-2b20-206efc3313c7",
+    "from": [
+      36,
+      20,
+      18
+    ],
+    "to": [
+      40,
+      28,
+      19
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "overflow_v_s",
+    "uuid": "49deede1-250a-85c6-d6f3-1806a129b5a9",
+    "from": [
+      36,
+      20,
+      21
+    ],
+    "to": [
+      40,
+      28,
+      22
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "overflow_v_w",
+    "uuid": "f3bc5523-b8f7-7782-a3f4-86c4217aa85d",
+    "from": [
+      36,
+      20,
+      18
+    ],
+    "to": [
+      37,
+      28,
+      22
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "overflow_v_e",
+    "uuid": "e8df1bea-c8e9-c2cc-4175-178ad8ff3f74",
+    "from": [
+      39,
+      20,
+      18
+    ],
+    "to": [
+      40,
+      28,
+      22
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "mouth_0",
+    "uuid": "632f062b-3eee-3d3d-0bc6-ed60aa720dda",
+    "from": [
+      21,
+      4,
+      44
+    ],
+    "to": [
+      22,
+      10,
+      48
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "mouth_1",
+    "uuid": "59db2ad6-17de-4f4d-821d-2169c572017a",
+    "from": [
+      26,
+      4,
+      44
+    ],
+    "to": [
+      27,
+      10,
+      48
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "mouth_2",
+    "uuid": "a8fc1dc5-e5d4-e73a-21b2-cbe1effce941",
+    "from": [
+      22,
+      4,
+      44
+    ],
+    "to": [
+      26,
+      5,
+      48
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "mouth_3",
+    "uuid": "6126a5a8-9a08-76c9-a451-8b65b81a9bae",
+    "from": [
+      22,
+      9,
+      44
+    ],
+    "to": [
+      26,
+      10,
+      48
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "mouth_4",
+    "uuid": "a1d573b9-a43f-47c4-3e6e-eccbf8c1cc00",
+    "from": [
+      22,
+      5,
+      44
+    ],
+    "to": [
+      26,
+      9,
+      47
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  }
+]

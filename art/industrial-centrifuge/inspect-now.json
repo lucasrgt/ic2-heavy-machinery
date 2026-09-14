@@ -1,0 +1,1136 @@
+{
+  "sync": {
+    "server_generation": "6c14930d-952e-416e-ac6a-2636865d39f8",
+    "project_id": "eab17e8a-a880-f5af-4a39-1bc88a325fe4",
+    "name": "industrial-centrifuge",
+    "save_path": "",
+    "mode": "edit",
+    "edit_revision": "29:1789007034489",
+    "camera": {
+      "preview_id": "main",
+      "projection": "perspective",
+      "position": [
+        -79.52531739960443,
+        51.9725012035114,
+        -80.36249568181628
+      ],
+      "target": [
+        0,
+        12,
+        0
+      ],
+      "zoom": 0.19328598299874789,
+      "perspective_position": [
+        -79.52531739960443,
+        51.9725012035114,
+        -80.36249568181628
+      ],
+      "orthographic_position": [
+        38.90259787449727,
+        23.23912070707735,
+        154.5453110868735
+      ]
+    },
+    "projects": [
+      {
+        "id": "890afdbe-f039-0d6c-77c0-870a93c75c46",
+        "name": "CrusherControl",
+        "save_path": "C:/Users/lucas/Documents/Codex/2026-09-07/no-nosso-blockbench-pixel-harness/outputs/CrusherControl.bbmodel",
+        "active": false
+      },
+      {
+        "id": "08a9addf-1508-abfd-0262-37b744a51609",
+        "name": "ie-refinery",
+        "save_path": "C:/Users/lucas/dev/blockbench-pixel-harness/workspace/machines/ie-refinery-validation/ie-refinery.bbmodel",
+        "active": false
+      },
+      {
+        "id": "49e88207-12d0-ae97-4a2f-f36c61a02818",
+        "name": "electrolysis-array",
+        "save_path": "C:\\Users\\lucas\\Pictures\\ic2-multiblocks\\electrolysis-array\\electrolysis-array.bbmodel",
+        "active": false
+      },
+      {
+        "id": "ba8020aa-419b-6243-b36d-8a6e76215270",
+        "name": "surface-workshop-demo",
+        "save_path": "C:\\Users\\lucas\\dev\\blockbench-pixel-harness\\workspace\\surface-workshop-proof\\surface-workshop-demo.bbmodel",
+        "active": false
+      },
+      {
+        "id": "37a4b610-48d2-6b7d-482e-c529e0818997",
+        "name": "fractionation-plant",
+        "save_path": "C:\\Users\\lucas\\Pictures\\ic2-multiblocks\\fractionation-plant\\fractionation-plant.bbmodel",
+        "active": false
+      },
+      {
+        "id": "5fe317af-b853-35ec-ec01-29891baadc16",
+        "name": "IC2 Classic Pack",
+        "save_path": "C:/Users/lucas/dev/minecraft-beta-modding/tools/butter-packs/ic2-v1.00/previews/ic2-classic-gallery.bbmodel",
+        "active": false
+      },
+      {
+        "id": "f0079a05-bc73-bf57-118b-57690f8db9fc",
+        "name": "IC2 Adjustable Glass",
+        "save_path": "C:/Users/lucas/dev/minecraft-beta-modding/tools/butter-packs/ic2-v1.00/previews/glass-resizable.bbmodel",
+        "active": false
+      },
+      {
+        "id": "08ff9f6c-80b5-b64c-029f-4522afcb1ffb",
+        "name": "fractionation-plant-active-v32",
+        "save_path": "C:\\Users\\lucas\\Pictures\\ic2-multiblocks\\fractionation-plant\\fractionation-plant-active-v32.bbmodel",
+        "active": false
+      },
+      {
+        "id": "0666233f-7588-d237-585c-b64d8a6dfaef",
+        "name": "industrial-centrifuge",
+        "save_path": "",
+        "active": false
+      },
+      {
+        "id": "e0baaf3e-805b-8e80-715f-91e5e9b867dc",
+        "name": "harness-asset-quality-proof",
+        "save_path": "",
+        "active": false
+      },
+      {
+        "id": "140630fa-158f-562b-35ad-f0eea65941b2",
+        "name": "harness-asset-quality-proof-v2",
+        "save_path": "",
+        "active": false
+      },
+      {
+        "id": "f2f0c057-d48e-6b5a-8fa0-df5b11d19f4c",
+        "name": "harness-asset-quality-proof-v2",
+        "save_path": "",
+        "active": false
+      },
+      {
+        "id": "afb5fcef-517c-c8dd-508c-f14fae2e6d56",
+        "name": "centrifuge-greenfield",
+        "save_path": "",
+        "active": false
+      },
+      {
+        "id": "effcf725-52f0-3266-7cf1-e406e31a2ca0",
+        "name": "harness-model-style-proof",
+        "save_path": "",
+        "active": false
+      },
+      {
+        "id": "b0895925-1b28-e73e-bc46-51da4bf4272c",
+        "name": "harness-pixel-style-proof",
+        "save_path": "",
+        "active": false
+      },
+      {
+        "id": "006a0132-2a78-d44b-7653-0c136720bf56",
+        "name": "harness-pixel-style-proof",
+        "save_path": "",
+        "active": false
+      },
+      {
+        "id": "8f76a668-574a-5d2a-071e-64864b10af9c",
+        "name": "harness-model-style-proof",
+        "save_path": "",
+        "active": false
+      },
+      {
+        "id": "04fee3f9-268f-100b-7e04-dccac3e17083",
+        "name": "harness-pixel-style-proof",
+        "save_path": "",
+        "active": false
+      },
+      {
+        "id": "eab17e8a-a880-f5af-4a39-1bc88a325fe4",
+        "name": "industrial-centrifuge",
+        "save_path": "",
+        "active": true
+      }
+    ]
+  },
+  "info": {
+    "project": {
+      "name": "industrial-centrifuge",
+      "uuid": "eab17e8a-a880-f5af-4a39-1bc88a325fe4",
+      "save_path": ""
+    },
+    "format": {
+      "id": "free",
+      "name": "Generic Model"
+    },
+    "resolution": {
+      "texture_width": 16,
+      "texture_height": 16
+    },
+    "counts": {
+      "cubes": 71,
+      "meshes": 11,
+      "groups": 9,
+      "textures": 2,
+      "outliner_elements": 82
+    },
+    "root_groups": [
+      {
+        "name": "structure",
+        "uuid": "dbf2468b-7e1a-5d10-c3db-c69656e2f840",
+        "children": 24
+      },
+      {
+        "name": "skid",
+        "uuid": "3148532f-b94c-ca87-4118-a02158285de1",
+        "children": 12
+      },
+      {
+        "name": "drum",
+        "uuid": "0dcb6372-3c6d-4eec-4dbe-6b576546579e",
+        "children": 17
+      },
+      {
+        "name": "motor",
+        "uuid": "62d2d696-4931-44be-961e-6f9b7f1e9d3f",
+        "children": 2
+      },
+      {
+        "name": "cabinet",
+        "uuid": "99f8b33c-c1b1-daad-f63e-f7de2bd94ab3",
+        "children": 4
+      },
+      {
+        "name": "tank",
+        "uuid": "115736a7-8f9f-f4ea-5da2-5411c416058f",
+        "children": 4
+      },
+      {
+        "name": "power",
+        "uuid": "d3f40758-a766-2f6c-7aed-b251d7254d45",
+        "children": 4
+      },
+      {
+        "name": "solids",
+        "uuid": "a41fcf68-5909-773b-f069-903c0f6b1a02",
+        "children": 7
+      },
+      {
+        "name": "pulp_line",
+        "uuid": "c8a64036-6d27-f987-0cd5-b14fa6899a55",
+        "children": 8
+      }
+    ]
+  },
+  "cubes": 71,
+  "cube_names": [
+    "foot_nw",
+    "foot_ne",
+    "foot_sw",
+    "foot_se",
+    "rail_n",
+    "rail_s",
+    "rail_w",
+    "rail_e",
+    "pad_n",
+    "pad_s",
+    "pad_w",
+    "pad_e",
+    "cage_n",
+    "cage_s",
+    "cage_w",
+    "cage_e",
+    "cage_nw",
+    "cage_ne",
+    "cage_sw",
+    "cage_se",
+    "cabinet_body",
+    "cabinet_lid",
+    "controls",
+    "latch",
+    "tank_body",
+    "tank_lid",
+    "water_fill",
+    "window",
+    "power_body",
+    "hv_stub",
+    "fibre_rise",
+    "fibre_run",
+    "hopper",
+    "chute",
+    "pulp_housing_down",
+    "pulp_housing_up",
+    "pulp_housing_north",
+    "pulp_housing_south",
+    "pulp_ring_down",
+    "pulp_ring_up",
+    "pulp_ring_north",
+    "pulp_ring_south",
+    "pulp_tube_d",
+    "pulp_tube_u",
+    "pulp_tube_n",
+    "pulp_tube_s",
+    "water_housing_down",
+    "water_housing_up",
+    "water_housing_north",
+    "water_housing_south",
+    "water_ring_down",
+    "water_ring_up",
+    "water_ring_north",
+    "water_ring_south",
+    "water_throat_d",
+    "water_throat_u",
+    "water_throat_n",
+    "water_throat_s",
+    "overflow_h_d",
+    "overflow_h_u",
+    "overflow_h_n",
+    "overflow_h_s",
+    "overflow_v_n",
+    "overflow_v_s",
+    "overflow_v_w",
+    "overflow_v_e",
+    "mouth_0",
+    "mouth_1",
+    "mouth_2",
+    "mouth_3",
+    "mouth_4"
+  ],
+  "faces": [
+    {
+      "name": "bowl_floor",
+      "uuid": "e12f578c-dc39-9e7b-b818-218a692ebd61",
+      "faces": [
+        "iUCAxjxt",
+        "ory32CcQ",
+        "aEQws1iP",
+        "wRTdpF28",
+        "5xkqEnjR",
+        "ytCQoAAs",
+        "2IFXy3bp",
+        "eG56BvVj",
+        "R9lYAo0G",
+        "DZyocAts",
+        "uJJL7Hlg",
+        "k2i8mpVf",
+        "FwYoAhtb",
+        "wRSSS0SK",
+        "ewIZ2Pys",
+        "9MTvwG6J",
+        "o8JJ0bih",
+        "qgDxSDIg",
+        "tJPwtCLY",
+        "fIzZ0hg6"
+      ]
+    },
+    {
+      "name": "bowl_lower",
+      "uuid": "eb34a312-ca46-4548-cfe2-94a999a44b69",
+      "faces": [
+        "ktlKTiXe",
+        "RVHalWq6",
+        "X04CmtGD",
+        "22h795lM",
+        "ZVVVPZIR",
+        "zsQ6cdR3",
+        "VjFAbLUR",
+        "cDjD9eMN",
+        "SHQd2Q2D",
+        "Znh1VG9y",
+        "KlE2h9Dk",
+        "j3kIjeNK",
+        "mT2XTS3v",
+        "x1B16Xdt",
+        "cBKPQ4IJ",
+        "Fq8dqz7K",
+        "Aarlbxss",
+        "Lt8Lg7BW",
+        "NwQj4NjX",
+        "dDhzdok8",
+        "zqdWDVD5",
+        "kbDYmcGT",
+        "qKS5V54X",
+        "bSgpJFS8",
+        "yWvJN5Ad",
+        "bh9kqBR4",
+        "3b4nl4SW",
+        "AOKMzl3v",
+        "BY1uo6qv",
+        "skfT9xBm",
+        "0Uk8yPHF",
+        "fiFAwBuI"
+      ]
+    },
+    {
+      "name": "bowl_upper",
+      "uuid": "c7e1ad2b-d8bd-888c-1f49-eefb91bebe9e",
+      "faces": [
+        "V1ACi0WH",
+        "YzMihLib",
+        "otFA5o4w",
+        "9nKJstY9",
+        "S4QWGF45",
+        "aOUVGctK",
+        "qb0yq0Dy",
+        "Qd21kWYV",
+        "q4djxQ2K",
+        "F6ZANTOe",
+        "cuM2qDYb",
+        "FWnTNE05",
+        "JkoibVJC",
+        "sebhd9Mz",
+        "f7uz5ynR",
+        "UygNSU7O",
+        "sWrPmva5",
+        "5ghxhsCc",
+        "y83pqLzk",
+        "5MUPuz4M",
+        "vjDGeFfh",
+        "TvDfbIkx",
+        "qFOSCYNH",
+        "LdQR3jLH",
+        "wcLGxxmc",
+        "ttG5z2CX",
+        "MfZrFY8G",
+        "RydFAxvs",
+        "ftgwxPYt",
+        "8ImqRdEI",
+        "gKUJMocL",
+        "qIeaMYR1"
+      ]
+    },
+    {
+      "name": "bowl_lid",
+      "uuid": "8baf6ac4-0618-aff1-6ca4-8237019cd186",
+      "faces": [
+        "v169XMFl",
+        "KAJbfssm",
+        "AlKP5rJa",
+        "vOWQLfgi",
+        "NuX0eCP9",
+        "Y1C4rxnr",
+        "uqKpeS0X",
+        "JPCnhYDl",
+        "PVubqsaI",
+        "oqnJOPEE",
+        "e9NGEpEK",
+        "gszlq85O",
+        "qTrY2apn",
+        "s72tK6oY",
+        "GHjJfyjh",
+        "sstvlTii",
+        "32i98bwy",
+        "9QviqyUj",
+        "5ww2Qdh5",
+        "4n4fLqlI"
+      ]
+    },
+    {
+      "name": "band_low",
+      "uuid": "b7a87523-c875-3770-28ce-6b3a36f81589",
+      "faces": [
+        "DBODEbrZ",
+        "N1j6X0U5",
+        "zaSxmxGI",
+        "ur2UhmHR",
+        "Q8rLBEc7",
+        "IyLYuVMu",
+        "PTib37lm",
+        "HhXqwMMp",
+        "U4kvP0fe",
+        "k2oviRoV",
+        "fMKf30R4",
+        "palTS2wU",
+        "15ICOIB8",
+        "Rs5iH9Xn",
+        "yfqBEltI",
+        "TamUtCYi",
+        "l0QGFmTK",
+        "3n7oaU6U",
+        "xjxHPG1g",
+        "4btlcQ0T",
+        "oCj0rYcK",
+        "EQVxsELe",
+        "VkQHAO5M",
+        "HzW4voob",
+        "aHQ1RiZM",
+        "qZfiaNJY",
+        "DseMJkax",
+        "QIlyaElG",
+        "9eT0MPTB",
+        "zxv48ILo",
+        "JVkiwvr0",
+        "amUECoy1"
+      ]
+    },
+    {
+      "name": "band_cage_lo",
+      "uuid": "2e2860fc-caaf-a12d-a859-30e775df3c18",
+      "faces": [
+        "BsVKLrkr",
+        "fvVaS6Lo",
+        "vAklqSpD",
+        "DLYidj9A",
+        "9tc50Fc8",
+        "ancjt8Fi",
+        "g6VuO3X2",
+        "0nNsfd6r",
+        "rZhpDCeZ",
+        "BLBbwDtK",
+        "TfiuqCh4",
+        "rmhuM3hQ",
+        "HgcR65Ev",
+        "nJV9Zj9l",
+        "p1OQ0aay",
+        "OOS37qZ2",
+        "sD6JaCaw",
+        "ckCSasYG",
+        "jcKcI0il",
+        "JbkugeQR",
+        "kK2mWIaH",
+        "T9XJ6NwJ",
+        "en7A2L6C",
+        "vTkY7efv",
+        "bUPWK5yC",
+        "gw8yvrVf",
+        "XnRgCACR",
+        "6wIeteC8",
+        "pqwJ7J2z",
+        "KtQv6TXs",
+        "2Y16dXGX",
+        "kzajwJOn"
+      ]
+    },
+    {
+      "name": "band_cage_hi",
+      "uuid": "2c2dc949-73ba-b122-ca45-5e54286a4b46",
+      "faces": [
+        "CI7LAWli",
+        "vdTEQ6JZ",
+        "0R6sDIGc",
+        "mdByw9HS",
+        "RuNqsGoW",
+        "bSdCVeov",
+        "ggQcasAF",
+        "25W9COBo",
+        "nCaErkJb",
+        "tUuKC2Ig",
+        "bsLZByT1",
+        "ckeXpNJ3",
+        "77krww5O",
+        "OozcB0hs",
+        "3XvlfoFu",
+        "tJQ961l5",
+        "0Q80GWv5",
+        "V3CdKrA3",
+        "p7WEzrNU",
+        "DO4SEM0X",
+        "jj0CfuUY",
+        "sm3W0SbJ",
+        "86iRpIAi",
+        "zqQcqUkV",
+        "bvC5Sv8R",
+        "YAe6PcPE",
+        "S0AE0a4t",
+        "r5KkwJsQ",
+        "NcB8AtgF",
+        "HrYAOKRR",
+        "PeayxDwG",
+        "2ehTiVoA"
+      ]
+    },
+    {
+      "name": "band_lid",
+      "uuid": "099d8b24-8a28-10be-c851-a62a36823cdd",
+      "faces": [
+        "2EiduArq",
+        "lrdpLO2o",
+        "gNwjp7tX",
+        "0HgjDHCe",
+        "DgHNAnjM",
+        "QBIwjjCV",
+        "iUpWXFpw",
+        "H9RecF03",
+        "70v2HOn9",
+        "vY8dYwgT",
+        "c8k8CoEu",
+        "oMcg1ksi",
+        "hFMjyW7c",
+        "3pe9L3bi",
+        "WWcCDgNL",
+        "EIKaFOno",
+        "sPslslk5",
+        "eU6PDIaz",
+        "cx5uZVQc",
+        "a139k6lM",
+        "lFOhS1gl",
+        "y9zS1fgc",
+        "XhGlPRvN",
+        "10rySYC9",
+        "4K9EVOUO",
+        "hpUN03g7",
+        "uUtycV6O",
+        "oJwtKPJy",
+        "3xFpi8Rc",
+        "r0nNU8gN",
+        "9Ncre1I3",
+        "wMMnqDc8"
+      ]
+    },
+    {
+      "name": "drive_shaft",
+      "uuid": "1d7bed82-f451-052f-8a8c-1f50c396ce84",
+      "faces": [
+        "hFwRr33A",
+        "0lacHmvx",
+        "K7w0srrv",
+        "37FYsq09",
+        "JolepzNS",
+        "wNdXxYwI",
+        "5YFYhNjM",
+        "TlKPwYCf",
+        "0zLtqc0C",
+        "5XceImXy",
+        "ZuQnwVQs",
+        "SLewO2l8",
+        "3J5TQ8vr",
+        "wdAtssXK",
+        "RG26oy60",
+        "7oEpPo6j",
+        "cuGvrpGV",
+        "MnE95lM2",
+        "G7956CUC",
+        "VIHc3yco"
+      ]
+    },
+    {
+      "name": "motor_body",
+      "uuid": "531c1d2a-bedd-d3a3-f06a-19f86f45bc3b",
+      "faces": [
+        "xxIdu9ho",
+        "9vtv3UxV",
+        "CFo1wpSq",
+        "4R7cWIEV",
+        "ia1KvQWt",
+        "gnc8Oz61",
+        "AnhM3jxT",
+        "eQDogmZa",
+        "3Sos3sCr",
+        "sBFFFuRt",
+        "coCNSdCi",
+        "YqmBSbNC",
+        "TRzetALc",
+        "1Ci6ICRe",
+        "4EMzVYJ5",
+        "byQh3zoj",
+        "RZIPNZvI",
+        "snEz0K28",
+        "FgmAcFIb",
+        "BggxnzV3"
+      ]
+    },
+    {
+      "name": "motor_cap",
+      "uuid": "0c260e3d-8be1-2392-4328-cfcb96e6721c",
+      "faces": [
+        "GTvifnZA",
+        "sJD52vDw",
+        "mTgqLfvI",
+        "fms5qwog",
+        "IBS4Rgjz",
+        "wY4VD5jV",
+        "ZyHowFyU",
+        "vkiZr8Jz",
+        "5TaqEECR",
+        "Ct5aCobJ",
+        "bJefyDYa",
+        "6zNyFYOa",
+        "CJ1qSFcd",
+        "DfkngluR",
+        "MTAuSmSC",
+        "ncT6A9Oq",
+        "DjcVX8dl",
+        "rq4BnQvX",
+        "yemNvlCq",
+        "UhuWHQf2"
+      ]
+    }
+  ],
+  "outline": {
+    "counts": {
+      "groups": 9,
+      "cubes": 71,
+      "meshes": 11
+    },
+    "roots": [
+      {
+        "name": "structure",
+        "uuid": "dbf2468b-7e1a-5d10-c3db-c69656e2f840",
+        "type": "group",
+        "children": [
+          {
+            "name": "pulp_tube_d",
+            "uuid": "24d1a61e-6cff-8c5f-703e-fb8976be863d",
+            "type": "cube"
+          },
+          {
+            "name": "pulp_tube_u",
+            "uuid": "79e08c8c-0d41-7fbc-40d2-6023fc6eed7c",
+            "type": "cube"
+          },
+          {
+            "name": "pulp_tube_n",
+            "uuid": "e374ac89-a9ee-e8fd-d903-d273ffc17d57",
+            "type": "cube"
+          },
+          {
+            "name": "pulp_tube_s",
+            "uuid": "9e229368-1764-e212-5a69-8644e63afc36",
+            "type": "cube"
+          },
+          {
+            "name": "water_housing_down",
+            "uuid": "3344226b-9f13-58f4-2c30-36bcd8afd424",
+            "type": "cube"
+          },
+          {
+            "name": "water_housing_up",
+            "uuid": "9e7c4233-73d9-1ff7-d7b3-3b9a88381cd6",
+            "type": "cube"
+          },
+          {
+            "name": "water_housing_north",
+            "uuid": "14bbf6d3-7160-b4b9-c8e2-ef016b11c835",
+            "type": "cube"
+          },
+          {
+            "name": "water_housing_south",
+            "uuid": "d602b3f9-1a57-d49c-eee4-867b559781c1",
+            "type": "cube"
+          },
+          {
+            "name": "water_ring_down",
+            "uuid": "58adfd63-d24e-47c7-493e-8dbebf877b93",
+            "type": "cube"
+          },
+          {
+            "name": "water_ring_up",
+            "uuid": "154c33ff-c964-a8ca-5782-ad34a05ad1c6",
+            "type": "cube"
+          },
+          {
+            "name": "water_ring_north",
+            "uuid": "80a1f209-6bab-ab54-1590-814903fe4b52",
+            "type": "cube"
+          },
+          {
+            "name": "water_ring_south",
+            "uuid": "9ee2595e-7746-824f-663f-8a6b2928baed",
+            "type": "cube"
+          },
+          {
+            "name": "water_throat_d",
+            "uuid": "237106eb-de72-ab9d-b164-e76a17b4f7a9",
+            "type": "cube"
+          },
+          {
+            "name": "water_throat_u",
+            "uuid": "ad2c5549-affa-3001-43b1-bb55e7d5c57e",
+            "type": "cube"
+          },
+          {
+            "name": "water_throat_n",
+            "uuid": "5bedae0d-3b45-595d-26f1-3da6ff3ba4c9",
+            "type": "cube"
+          },
+          {
+            "name": "water_throat_s",
+            "uuid": "49e65e25-8a65-f140-6e48-62039307fad0",
+            "type": "cube"
+          },
+          {
+            "name": "overflow_h_d",
+            "uuid": "1e75f074-e293-bfd6-42cc-c60df1b6d925",
+            "type": "cube"
+          },
+          {
+            "name": "overflow_h_u",
+            "uuid": "d89c2092-2775-4a28-8891-d0a5bc874499",
+            "type": "cube"
+          },
+          {
+            "name": "overflow_h_n",
+            "uuid": "9728c549-dedd-9593-6b15-edb7a1fefa28",
+            "type": "cube"
+          },
+          {
+            "name": "overflow_h_s",
+            "uuid": "607baafb-b3fb-1410-0c3a-1fe1dc17b6f9",
+            "type": "cube"
+          },
+          {
+            "name": "overflow_v_n",
+            "uuid": "a5a6dd94-35bf-311a-2b20-206efc3313c7",
+            "type": "cube"
+          },
+          {
+            "name": "overflow_v_s",
+            "uuid": "49deede1-250a-85c6-d6f3-1806a129b5a9",
+            "type": "cube"
+          },
+          {
+            "name": "overflow_v_w",
+            "uuid": "f3bc5523-b8f7-7782-a3f4-86c4217aa85d",
+            "type": "cube"
+          },
+          {
+            "name": "overflow_v_e",
+            "uuid": "e8df1bea-c8e9-c2cc-4175-178ad8ff3f74",
+            "type": "cube"
+          }
+        ]
+      },
+      {
+        "name": "skid",
+        "uuid": "3148532f-b94c-ca87-4118-a02158285de1",
+        "type": "group",
+        "children": [
+          {
+            "name": "foot_nw",
+            "uuid": "97f975d1-60e4-d222-dfa0-efe34ad12df2",
+            "type": "cube"
+          },
+          {
+            "name": "foot_ne",
+            "uuid": "e6fe8937-5451-fd6e-c969-3bd9ca0a5744",
+            "type": "cube"
+          },
+          {
+            "name": "foot_sw",
+            "uuid": "aeb5251b-970b-05b3-9ada-fac31eec7c12",
+            "type": "cube"
+          },
+          {
+            "name": "foot_se",
+            "uuid": "cd696113-8bc5-87c0-fda2-3900b7eb3865",
+            "type": "cube"
+          },
+          {
+            "name": "rail_n",
+            "uuid": "c73f0f1b-e71c-f949-3ca7-2d5522864f2e",
+            "type": "cube"
+          },
+          {
+            "name": "rail_s",
+            "uuid": "37f39fb0-404e-1015-65bc-32dfcd1f6a8c",
+            "type": "cube"
+          },
+          {
+            "name": "rail_w",
+            "uuid": "007636db-d6ae-d66c-4442-b826b4ebd8eb",
+            "type": "cube"
+          },
+          {
+            "name": "rail_e",
+            "uuid": "bf672ff0-a6f4-766c-a30c-71a7cd9f972f",
+            "type": "cube"
+          },
+          {
+            "name": "pad_n",
+            "uuid": "91cf751d-84c5-cace-6e48-90fb76abb172",
+            "type": "cube"
+          },
+          {
+            "name": "pad_s",
+            "uuid": "0ddd27bc-8f39-7400-e6db-ed42bd415f1c",
+            "type": "cube"
+          },
+          {
+            "name": "pad_w",
+            "uuid": "47d28e50-412d-6731-7c6c-bed4188a3fbb",
+            "type": "cube"
+          },
+          {
+            "name": "pad_e",
+            "uuid": "0f7d85b7-b656-15cd-dce0-1e2867466acf",
+            "type": "cube"
+          }
+        ]
+      },
+      {
+        "name": "drum",
+        "uuid": "0dcb6372-3c6d-4eec-4dbe-6b576546579e",
+        "type": "group",
+        "children": [
+          {
+            "name": "bowl_floor",
+            "uuid": "e12f578c-dc39-9e7b-b818-218a692ebd61",
+            "type": "mesh"
+          },
+          {
+            "name": "bowl_lower",
+            "uuid": "eb34a312-ca46-4548-cfe2-94a999a44b69",
+            "type": "mesh"
+          },
+          {
+            "name": "bowl_upper",
+            "uuid": "c7e1ad2b-d8bd-888c-1f49-eefb91bebe9e",
+            "type": "mesh"
+          },
+          {
+            "name": "bowl_lid",
+            "uuid": "8baf6ac4-0618-aff1-6ca4-8237019cd186",
+            "type": "mesh"
+          },
+          {
+            "name": "band_low",
+            "uuid": "b7a87523-c875-3770-28ce-6b3a36f81589",
+            "type": "mesh"
+          },
+          {
+            "name": "band_cage_lo",
+            "uuid": "2e2860fc-caaf-a12d-a859-30e775df3c18",
+            "type": "mesh"
+          },
+          {
+            "name": "band_cage_hi",
+            "uuid": "2c2dc949-73ba-b122-ca45-5e54286a4b46",
+            "type": "mesh"
+          },
+          {
+            "name": "band_lid",
+            "uuid": "099d8b24-8a28-10be-c851-a62a36823cdd",
+            "type": "mesh"
+          },
+          {
+            "name": "drive_shaft",
+            "uuid": "1d7bed82-f451-052f-8a8c-1f50c396ce84",
+            "type": "mesh"
+          },
+          {
+            "name": "cage_n",
+            "uuid": "0fbe2b31-b5f7-d9ac-53f4-75ccf871c5a6",
+            "type": "cube"
+          },
+          {
+            "name": "cage_s",
+            "uuid": "e8fe7989-be82-cfbd-51b3-2e2209011e6b",
+            "type": "cube"
+          },
+          {
+            "name": "cage_w",
+            "uuid": "5715ddca-ecd5-75cf-4cf3-7450ae0fb840",
+            "type": "cube"
+          },
+          {
+            "name": "cage_e",
+            "uuid": "fc28cf27-94fe-0c3a-0ab1-1de2d74f5abe",
+            "type": "cube"
+          },
+          {
+            "name": "cage_nw",
+            "uuid": "76ff38c5-041e-9404-1eb8-51c37a3490a6",
+            "type": "cube"
+          },
+          {
+            "name": "cage_ne",
+            "uuid": "e795b242-409a-1301-bfd5-5d9948fadb14",
+            "type": "cube"
+          },
+          {
+            "name": "cage_sw",
+            "uuid": "d05d9fef-9ede-2379-ead3-90a4c2e3c89a",
+            "type": "cube"
+          },
+          {
+            "name": "cage_se",
+            "uuid": "d11fa9ad-9347-fa65-5215-112dcf32abfd",
+            "type": "cube"
+          }
+        ]
+      },
+      {
+        "name": "motor",
+        "uuid": "62d2d696-4931-44be-961e-6f9b7f1e9d3f",
+        "type": "group",
+        "children": [
+          {
+            "name": "motor_body",
+            "uuid": "531c1d2a-bedd-d3a3-f06a-19f86f45bc3b",
+            "type": "mesh"
+          },
+          {
+            "name": "motor_cap",
+            "uuid": "0c260e3d-8be1-2392-4328-cfcb96e6721c",
+            "type": "mesh"
+          }
+        ]
+      },
+      {
+        "name": "cabinet",
+        "uuid": "99f8b33c-c1b1-daad-f63e-f7de2bd94ab3",
+        "type": "group",
+        "children": [
+          {
+            "name": "cabinet_body",
+            "uuid": "cf1a8bf2-2e15-7ee8-0cbb-a6a0d7f73dcd",
+            "type": "cube"
+          },
+          {
+            "name": "cabinet_lid",
+            "uuid": "4a40ccf4-aabd-8df6-c893-f6b931f34ac9",
+            "type": "cube"
+          },
+          {
+            "name": "controls",
+            "uuid": "40b946fd-f744-4672-6206-725811d9d013",
+            "type": "cube"
+          },
+          {
+            "name": "latch",
+            "uuid": "8b25d4e9-049b-8d12-07d9-d21c2af68d0d",
+            "type": "cube"
+          }
+        ]
+      },
+      {
+        "name": "tank",
+        "uuid": "115736a7-8f9f-f4ea-5da2-5411c416058f",
+        "type": "group",
+        "children": [
+          {
+            "name": "tank_body",
+            "uuid": "f11caca4-bd5a-cc73-c0f6-e1460931a0c3",
+            "type": "cube"
+          },
+          {
+            "name": "tank_lid",
+            "uuid": "4e2b26e8-eb41-ba3a-1042-7237488ac72c",
+            "type": "cube"
+          },
+          {
+            "name": "water_fill",
+            "uuid": "976d46d2-2467-a63b-b41b-152acc226cc3",
+            "type": "cube"
+          },
+          {
+            "name": "window",
+            "uuid": "4c033f4e-6d0e-8c75-9b36-a922653c08ef",
+            "type": "cube"
+          }
+        ]
+      },
+      {
+        "name": "power",
+        "uuid": "d3f40758-a766-2f6c-7aed-b251d7254d45",
+        "type": "group",
+        "children": [
+          {
+            "name": "power_body",
+            "uuid": "eadb4161-d783-b5ff-2741-e950771c26e8",
+            "type": "cube"
+          },
+          {
+            "name": "hv_stub",
+            "uuid": "f338834a-34f1-8007-b077-5b472b7428b3",
+            "type": "cube"
+          },
+          {
+            "name": "fibre_rise",
+            "uuid": "4f2ae18f-1d4c-e3cf-681e-2e0f3323547c",
+            "type": "cube"
+          },
+          {
+            "name": "fibre_run",
+            "uuid": "3bb95d4e-564e-4ba1-8a4f-11c220ad03c9",
+            "type": "cube"
+          }
+        ]
+      },
+      {
+        "name": "solids",
+        "uuid": "a41fcf68-5909-773b-f069-903c0f6b1a02",
+        "type": "group",
+        "children": [
+          {
+            "name": "hopper",
+            "uuid": "d4411a9e-fe0f-9026-b2ea-4f2294de78fd",
+            "type": "cube"
+          },
+          {
+            "name": "chute",
+            "uuid": "94f1c19d-34e3-6041-e602-23ca3cea601b",
+            "type": "cube"
+          },
+          {
+            "name": "mouth_0",
+            "uuid": "632f062b-3eee-3d3d-0bc6-ed60aa720dda",
+            "type": "cube"
+          },
+          {
+            "name": "mouth_1",
+            "uuid": "59db2ad6-17de-4f4d-821d-2169c572017a",
+            "type": "cube"
+          },
+          {
+            "name": "mouth_2",
+            "uuid": "a8fc1dc5-e5d4-e73a-21b2-cbe1effce941",
+            "type": "cube"
+          },
+          {
+            "name": "mouth_3",
+            "uuid": "6126a5a8-9a08-76c9-a451-8b65b81a9bae",
+            "type": "cube"
+          },
+          {
+            "name": "mouth_4",
+            "uuid": "a1d573b9-a43f-47c4-3e6e-eccbf8c1cc00",
+            "type": "cube"
+          }
+        ]
+      },
+      {
+        "name": "pulp_line",
+        "uuid": "c8a64036-6d27-f987-0cd5-b14fa6899a55",
+        "type": "group",
+        "children": [
+          {
+            "name": "pulp_housing_down",
+            "uuid": "851c6c85-439c-4b07-0a24-64e68cf778f8",
+            "type": "cube"
+          },
+          {
+            "name": "pulp_housing_up",
+            "uuid": "1d245f5e-4b03-911d-6cc8-aec879d7f9e7",
+            "type": "cube"
+          },
+          {
+            "name": "pulp_housing_north",
+            "uuid": "b83f9d49-ce5d-0ca2-2556-182d9ae345c9",
+            "type": "cube"
+          },
+          {
+            "name": "pulp_housing_south",
+            "uuid": "e9983e0d-26ad-09c8-45ca-b16c6230ec58",
+            "type": "cube"
+          },
+          {
+            "name": "pulp_ring_down",
+            "uuid": "e306fe98-fbb1-25e1-951a-08bf3280bd3a",
+            "type": "cube"
+          },
+          {
+            "name": "pulp_ring_up",
+            "uuid": "ba8e8d83-363b-c541-01d8-fe20f1fa3cc2",
+            "type": "cube"
+          },
+          {
+            "name": "pulp_ring_north",
+            "uuid": "f75f578c-399e-7d47-3403-93efc8307542",
+            "type": "cube"
+          },
+          {
+            "name": "pulp_ring_south",
+            "uuid": "315e2342-7015-e4bc-5c72-a1e43ec21f1f",
+            "type": "cube"
+          }
+        ]
+      }
+    ]
+  }
+}

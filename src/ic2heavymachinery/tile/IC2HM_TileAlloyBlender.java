@@ -213,13 +213,7 @@ public class IC2HM_TileAlloyBlender extends TileEntity
     @Override
     public void readFromNBT(NBTTagCompound nbt) {
         super.readFromNBT(nbt);
-        NBTTagList list = nbt.getTagList("Items");
-        inventory = new ItemStack[getSizeInventory()];
-        for (int i = 0; i < list.tagCount(); i++) {
-            NBTTagCompound tag = (NBTTagCompound) list.tagAt(i);
-            int slot = tag.getByte("Slot") & 0xFF;
-            if (slot < inventory.length) inventory[slot] = new ItemStack(tag);
-        }
+        inventory = IC2HM_InventoryPersistence.read(nbt, getSizeInventory());
         energy = nbt.getInteger("Energy");
         cookTime = nbt.getInteger("CookTime");
         facing = nbt.getInteger("Facing");
@@ -236,15 +230,6 @@ public class IC2HM_TileAlloyBlender extends TileEntity
         nbt.setInteger("CookTime", cookTime);
         nbt.setInteger("Facing", facing);
         for (int i = 0; i < 24; i++) nbt.setInteger("SideConfig" + i, sideConfig[i]);
-        NBTTagList list = new NBTTagList();
-        for (int i = 0; i < inventory.length; i++) {
-            if (inventory[i] != null) {
-                NBTTagCompound tag = new NBTTagCompound();
-                tag.setByte("Slot", (byte) i);
-                inventory[i].writeToNBT(tag);
-                list.setTag(tag);
-            }
-        }
-        nbt.setTag("Items", list);
+        IC2HM_InventoryPersistence.write(nbt, inventory);
     }
 }

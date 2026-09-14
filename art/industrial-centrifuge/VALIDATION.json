@@ -1,0 +1,17 @@
+{
+  "project_id": "eab17e8a-a880-f5af-4a39-1bc88a325fe4",
+  "model_style": "detailed",
+  "size_blocks": [3, 3, 3],
+  "size_pixels": [48, 48, 48],
+  "geometry": { "cubes": 85, "meshes": 11, "groups": 9 },
+  "pixel_assert": true,
+  "formed_visual": true,
+  "visual_in_air": [],
+  "pixel_asset_audit": { "ok": true, "issues": 0, "textures_synchronized": true },
+  "native_reopen": { "cubes": 85, "meshes": 11, "groups": 9, "textures": 2 },
+  "master_source_sheets": {
+    "visually_preserved": true,
+    "transparent_rgb_note": "Canvas export stores fully transparent texels as RGBA(0,0,0,0) instead of (255,255,255,0). No opaque source-sheet pixel was rewritten."
+  },
+  "runtime": "not requested; visual model only"
+}

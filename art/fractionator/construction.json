@@ -1,0 +1,1270 @@
+{
+  "name": "Fractionator",
+  "structType": "machine",
+  "dimensions": [
+    5,
+    4,
+    3
+  ],
+  "ioTypes": [
+    "energy",
+    "fluid"
+  ],
+  "capacity": {
+    "energy": 64000,
+    "fluid": 16000,
+    "gas": 0
+  },
+  "processTime": 200,
+  "energyPerTick": 64,
+  "blockId": 230,
+  "defaultShellBlock": "iron_block",
+  "controllerPos": "2,1,2",
+  "structure": [
+    {
+      "layer": 0,
+      "pattern": [
+        [
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        [
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        [
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ]
+      ]
+    },
+    {
+      "layer": 1,
+      "pattern": [
+        [
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        [
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        [
+          "R",
+          "R",
+          "H",
+          "R",
+          "R"
+        ]
+      ]
+    },
+    {
+      "layer": 2,
+      "pattern": [
+        [
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        [
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        [
+          "R",
+          "R",
+          "R",
+          "R",
+          "R"
+        ]
+      ]
+    },
+    {
+      "layer": 3,
+      "pattern": [
+        [
+          "R",
+          "R",
+          "R",
+          " ",
+          " "
+        ],
+        [
+          "R",
+          "R",
+          "R",
+          "R",
+          " "
+        ],
+        [
+          "R",
+          "R",
+          " ",
+          " ",
+          " "
+        ]
+      ]
+    }
+  ],
+  "legend": {
+    " ": "air",
+    "R": "iron_block",
+    "H": "gold_block"
+  },
+  "portModes": {
+    "4,0,0": "input",
+    "0,0,1": "output",
+    "4,0,1": "input",
+    "4,0,2": "input",
+    "2,1,0": "input"
+  },
+  "portTypes": {
+    "4,0,0": "fluid",
+    "0,0,1": "fluid",
+    "4,0,1": "fluid",
+    "4,0,2": "fluid",
+    "2,1,0": "energy"
+  },
+  "guiComponents": [],
+  "registry": [
+    {
+      "id": "gold_block",
+      "category": "vanilla",
+      "label": "Gold controller",
+      "color": 16176200,
+      "char": "H",
+      "builtIn": false,
+      "mcId": 41
+    },
+    {
+      "id": "buildcraft:redstone_engine",
+      "category": "mod",
+      "label": "Redstone Engine",
+      "color": 12359778,
+      "char": "a",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:steam_engine",
+      "category": "mod",
+      "label": "Steam Engine",
+      "color": 8026746,
+      "char": "c",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:combustion_engine",
+      "category": "mod",
+      "label": "Combustion Engine",
+      "color": 13158600,
+      "char": "C",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:quarry",
+      "category": "mod",
+      "label": "Quarry",
+      "color": 13158600,
+      "char": "Q",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:auto_crafting_table",
+      "category": "mod",
+      "label": "Auto Crafting Table",
+      "color": 11570004,
+      "char": "d",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:mining_well",
+      "category": "mod",
+      "label": "Mining Well",
+      "color": 13158600,
+      "char": "M",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:pump",
+      "category": "mod",
+      "label": "Pump",
+      "color": 13158600,
+      "char": "e",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:refinery",
+      "category": "mod",
+      "label": "Refinery",
+      "color": 8947848,
+      "char": "f",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:filler",
+      "category": "mod",
+      "label": "Filler",
+      "color": 13158600,
+      "char": "F",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:wooden_pipe",
+      "category": "mod",
+      "label": "Wooden Transport Pipe",
+      "color": 12359778,
+      "char": "g",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:cobblestone_pipe",
+      "category": "mod",
+      "label": "Cobblestone Transport Pipe",
+      "color": 8026746,
+      "char": "h",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:stone_pipe",
+      "category": "mod",
+      "label": "Stone Transport Pipe",
+      "color": 10132122,
+      "char": "i",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:iron_pipe",
+      "category": "mod",
+      "label": "Iron Transport Pipe",
+      "color": 13158600,
+      "char": "I",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:gold_pipe",
+      "category": "mod",
+      "label": "Gold Transport Pipe",
+      "color": 16111872,
+      "char": "G",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:diamond_pipe",
+      "category": "mod",
+      "label": "Diamond Transport Pipe",
+      "color": 7268580,
+      "char": "D",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:obsidian_pipe",
+      "category": "mod",
+      "label": "Obsidian Transport Pipe",
+      "color": 1773609,
+      "char": "j",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "buildcraft:tank",
+      "category": "mod",
+      "label": "Tank",
+      "color": 8969727,
+      "char": "T",
+      "builtIn": false,
+      "modId": "buildcraft",
+      "modName": "BuildCraft"
+    },
+    {
+      "id": "ic2:batbox",
+      "category": "mod",
+      "label": "BatBox",
+      "color": 7033136,
+      "char": "B",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:copper_cable",
+      "category": "mod",
+      "label": "Copper Cable",
+      "color": 12088115,
+      "char": "k",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:glass_fibre_cable",
+      "category": "mod",
+      "label": "Glass Fibre Cable",
+      "color": 14540253,
+      "char": "l",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:gold_cable",
+      "category": "mod",
+      "label": "Gold Cable",
+      "color": 16111872,
+      "char": "m",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:hv_cable",
+      "category": "mod",
+      "label": "HV Cable",
+      "color": 3355443,
+      "char": "n",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:hv_transformer",
+      "category": "mod",
+      "label": "HV Transformer",
+      "color": 12088115,
+      "char": "o",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:lv_transformer",
+      "category": "mod",
+      "label": "LV Transformer",
+      "color": 12088115,
+      "char": "L",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:mfe",
+      "category": "mod",
+      "label": "MFE Unit",
+      "color": 12088115,
+      "char": "p",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:mfsu",
+      "category": "mod",
+      "label": "MFSU",
+      "color": 13684944,
+      "char": "q",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:mv_transformer",
+      "category": "mod",
+      "label": "MV Transformer",
+      "color": 12088115,
+      "char": "r",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:tin_cable",
+      "category": "mod",
+      "label": "Tin Cable",
+      "color": 9215904,
+      "char": "s",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:geothermal_generator",
+      "category": "mod",
+      "label": "Geothermal Generator",
+      "color": 9127187,
+      "char": "t",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:nuclear_reactor",
+      "category": "mod",
+      "label": "Nuclear Reactor",
+      "color": 4868682,
+      "char": "N",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:solar_panel",
+      "category": "mod",
+      "label": "Solar Panel",
+      "color": 3364283,
+      "char": "u",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:water_mill",
+      "category": "mod",
+      "label": "Water Mill",
+      "color": 6719658,
+      "char": "v",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:wind_mill",
+      "category": "mod",
+      "label": "Wind Mill",
+      "color": 13158600,
+      "char": "w",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:advanced_machine_block",
+      "category": "mod",
+      "label": "Advanced Machine Block",
+      "color": 11061464,
+      "char": "x",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:canning_machine",
+      "category": "mod",
+      "label": "Canning Machine",
+      "color": 11579568,
+      "char": "y",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:compressor",
+      "category": "mod",
+      "label": "Compressor",
+      "color": 11579568,
+      "char": "z",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:electric_furnace",
+      "category": "mod",
+      "label": "Electric Furnace",
+      "color": 11579568,
+      "char": "E",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:extractor",
+      "category": "mod",
+      "label": "Extractor",
+      "color": 11579568,
+      "char": "K",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:generator",
+      "category": "mod",
+      "label": "Generator",
+      "color": 11579568,
+      "char": "U",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:induction_furnace",
+      "category": "mod",
+      "label": "Induction Furnace",
+      "color": 10528952,
+      "char": "V",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:macerator",
+      "category": "mod",
+      "label": "Macerator",
+      "color": 11579568,
+      "char": "X",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:machine_block",
+      "category": "mod",
+      "label": "Machine Block",
+      "color": 13158600,
+      "char": "Y",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:recycler",
+      "category": "mod",
+      "label": "Recycler",
+      "color": 11579568,
+      "char": "Z",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:construction_foam",
+      "category": "mod",
+      "label": "Construction Foam",
+      "color": 15261896,
+      "char": "0",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:reinforced_glass",
+      "category": "mod",
+      "label": "Reinforced Glass",
+      "color": 8969727,
+      "char": "1",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:reinforced_stone",
+      "category": "mod",
+      "label": "Reinforced Stone",
+      "color": 8947848,
+      "char": "2",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2:rubber_wood",
+      "category": "mod",
+      "label": "Rubber Wood",
+      "color": 7033136,
+      "char": "3",
+      "builtIn": false,
+      "modId": "ic2",
+      "modName": "IndustrialCraft 2"
+    },
+    {
+      "id": "ic2hm:alloy_blender",
+      "category": "mod",
+      "label": "Alloy Blender",
+      "color": 10528952,
+      "char": "4",
+      "builtIn": false,
+      "modId": "ic2hm",
+      "modName": "IC2 Heavy Machinery"
+    },
+    {
+      "id": "ic2hm:heavy_crusher_controller",
+      "category": "mod",
+      "label": "Heavy Crusher Controller",
+      "color": 9072752,
+      "char": "5",
+      "builtIn": false,
+      "modId": "ic2hm",
+      "modName": "IC2 Heavy Machinery"
+    },
+    {
+      "id": "ic2hm:cinnabar_ore",
+      "category": "mod",
+      "label": "Cinnabar Ore",
+      "color": 9969688,
+      "char": "6",
+      "builtIn": false,
+      "modId": "ic2hm",
+      "modName": "IC2 Heavy Machinery"
+    },
+    {
+      "id": "ic2hm:nickel_ore",
+      "category": "mod",
+      "label": "Nickel Ore",
+      "color": 13154432,
+      "char": "7",
+      "builtIn": false,
+      "modId": "ic2hm",
+      "modName": "IC2 Heavy Machinery"
+    },
+    {
+      "id": "ic2hm:platinum_ore",
+      "category": "mod",
+      "label": "Platinum Ore",
+      "color": 11055320,
+      "char": "8",
+      "builtIn": false,
+      "modId": "ic2hm",
+      "modName": "IC2 Heavy Machinery"
+    },
+    {
+      "id": "ic2hm:silver_ore",
+      "category": "mod",
+      "label": "Silver Ore",
+      "color": 13160664,
+      "char": "9",
+      "builtIn": false,
+      "modId": "ic2hm",
+      "modName": "IC2 Heavy Machinery"
+    },
+    {
+      "id": "redpower2:blulectric_furnace",
+      "category": "mod",
+      "label": "Blulectric Furnace",
+      "color": 6719692,
+      "char": "!",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:blulectric_alloy_furnace",
+      "category": "mod",
+      "label": "Blulectric Alloy Furnace",
+      "color": 6719692,
+      "char": "@",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:block_breaker",
+      "category": "mod",
+      "label": "Block Breaker",
+      "color": 8026746,
+      "char": "#",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:deployer",
+      "category": "mod",
+      "label": "Deployer",
+      "color": 8026746,
+      "char": "$",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:filter",
+      "category": "mod",
+      "label": "Filter",
+      "color": 8026746,
+      "char": "%",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:transposer",
+      "category": "mod",
+      "label": "Transposer",
+      "color": 8026746,
+      "char": "^",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:sorting_machine",
+      "category": "mod",
+      "label": "Sorting Machine",
+      "color": 8026746,
+      "char": "&",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:retriever",
+      "category": "mod",
+      "label": "Retriever",
+      "color": 8026746,
+      "char": "*",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:blulectric_cable",
+      "category": "mod",
+      "label": "Blue Alloy Wire",
+      "color": 4482764,
+      "char": "?",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:battery_box",
+      "category": "mod",
+      "label": "Battery Box",
+      "color": 6719692,
+      "char": "?",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:solar_panel",
+      "category": "mod",
+      "label": "Solar Panel (RP2)",
+      "color": 3364283,
+      "char": "?",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:thermopile",
+      "category": "mod",
+      "label": "Thermopile",
+      "color": 8026746,
+      "char": "?",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:pneumatic_tube",
+      "category": "mod",
+      "label": "Pneumatic Tube",
+      "color": 13421772,
+      "char": "?",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:restriction_tube",
+      "category": "mod",
+      "label": "Restriction Tube",
+      "color": 13404228,
+      "char": "?",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:magtubes",
+      "category": "mod",
+      "label": "Magtube",
+      "color": 4482764,
+      "char": "?",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:basalt",
+      "category": "mod",
+      "label": "Basalt",
+      "color": 3815994,
+      "char": "?",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:basalt_brick",
+      "category": "mod",
+      "label": "Basalt Brick",
+      "color": 3815994,
+      "char": "?",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:marble",
+      "category": "mod",
+      "label": "Marble",
+      "color": 15263976,
+      "char": "?",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "redpower2:marble_brick",
+      "category": "mod",
+      "label": "Marble Brick",
+      "color": 14737632,
+      "char": "?",
+      "builtIn": false,
+      "modId": "redpower2",
+      "modName": "RedPower 2"
+    },
+    {
+      "id": "bookshelf",
+      "category": "vanilla",
+      "label": "Bookshelf",
+      "color": 7691322,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 47,
+      "terrainIndex": 35
+    },
+    {
+      "id": "double_stone_slab",
+      "category": "vanilla",
+      "label": "Double Stone Slab",
+      "color": 8224125,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 43,
+      "terrainIndex": 6
+    },
+    {
+      "id": "fence",
+      "category": "vanilla",
+      "label": "Fence",
+      "color": 12359778,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 85,
+      "terrainIndex": 4
+    },
+    {
+      "id": "log",
+      "category": "vanilla",
+      "label": "Log",
+      "color": 7033136,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 17,
+      "terrainIndex": 20
+    },
+    {
+      "id": "mossy_cobblestone",
+      "category": "vanilla",
+      "label": "Mossy Cobblestone",
+      "color": 6781287,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 48,
+      "terrainIndex": 36
+    },
+    {
+      "id": "sandstone",
+      "category": "vanilla",
+      "label": "Sandstone",
+      "color": 14207884,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 24,
+      "terrainIndex": 192
+    },
+    {
+      "id": "sponge",
+      "category": "vanilla",
+      "label": "Sponge",
+      "color": 12829498,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 19,
+      "terrainIndex": 48
+    },
+    {
+      "id": "stone_slab",
+      "category": "vanilla",
+      "label": "Stone Slab",
+      "color": 8224125,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 44,
+      "terrainIndex": 6
+    },
+    {
+      "id": "wool",
+      "category": "vanilla",
+      "label": "Wool",
+      "color": 15263976,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 35,
+      "terrainIndex": 64
+    },
+    {
+      "id": "chest",
+      "category": "vanilla",
+      "label": "Chest",
+      "color": 10514492,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 54,
+      "terrainIndex": 26
+    },
+    {
+      "id": "crafting_table",
+      "category": "vanilla",
+      "label": "Crafting Table",
+      "color": 11570004,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 58,
+      "terrainIndex": 59
+    },
+    {
+      "id": "dispenser",
+      "category": "vanilla",
+      "label": "Dispenser",
+      "color": 9079434,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 23,
+      "terrainIndex": 46
+    },
+    {
+      "id": "furnace",
+      "category": "vanilla",
+      "label": "Furnace",
+      "color": 9079434,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 61,
+      "terrainIndex": 45
+    },
+    {
+      "id": "glowstone",
+      "category": "vanilla",
+      "label": "Glowstone",
+      "color": 14271607,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 89,
+      "terrainIndex": 105
+    },
+    {
+      "id": "jack_o_lantern",
+      "category": "vanilla",
+      "label": "Jack o'Lantern",
+      "color": 15245360,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 91,
+      "terrainIndex": 102
+    },
+    {
+      "id": "jukebox",
+      "category": "vanilla",
+      "label": "Jukebox",
+      "color": 7030322,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 84,
+      "terrainIndex": 74
+    },
+    {
+      "id": "lever",
+      "category": "vanilla",
+      "label": "Lever",
+      "color": 8026746,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 69,
+      "terrainIndex": 96
+    },
+    {
+      "id": "note_block",
+      "category": "vanilla",
+      "label": "Note Block",
+      "color": 7030322,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 25,
+      "terrainIndex": 74
+    },
+    {
+      "id": "pumpkin",
+      "category": "vanilla",
+      "label": "Pumpkin",
+      "color": 13007386,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 86,
+      "terrainIndex": 102
+    },
+    {
+      "id": "redstone_torch",
+      "category": "vanilla",
+      "label": "Redstone Torch",
+      "color": 16711680,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 76,
+      "terrainIndex": 99
+    },
+    {
+      "id": "tnt",
+      "category": "vanilla",
+      "label": "TNT",
+      "color": 14367524,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 46,
+      "terrainIndex": 8
+    },
+    {
+      "id": "lapis_block",
+      "category": "vanilla",
+      "label": "Lapis Block",
+      "color": 1981058,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 22,
+      "terrainIndex": 144
+    },
+    {
+      "id": "bedrock",
+      "category": "vanilla",
+      "label": "Bedrock",
+      "color": 5592405,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 7,
+      "terrainIndex": 17
+    },
+    {
+      "id": "clay",
+      "category": "vanilla",
+      "label": "Clay",
+      "color": 10791096,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 82,
+      "terrainIndex": 72
+    },
+    {
+      "id": "dirt",
+      "category": "vanilla",
+      "label": "Dirt",
+      "color": 8806467,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 3,
+      "terrainIndex": 2
+    },
+    {
+      "id": "gravel",
+      "category": "vanilla",
+      "label": "Gravel",
+      "color": 8747899,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 13,
+      "terrainIndex": 19
+    },
+    {
+      "id": "ice",
+      "category": "vanilla",
+      "label": "Ice",
+      "color": 8236543,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 79,
+      "terrainIndex": 67
+    },
+    {
+      "id": "netherrack",
+      "category": "vanilla",
+      "label": "Netherrack",
+      "color": 7288117,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 87,
+      "terrainIndex": 103
+    },
+    {
+      "id": "sand",
+      "category": "vanilla",
+      "label": "Sand",
+      "color": 14406560,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 12,
+      "terrainIndex": 18
+    },
+    {
+      "id": "snow_block",
+      "category": "vanilla",
+      "label": "Snow Block",
+      "color": 15792890,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 80,
+      "terrainIndex": 66
+    },
+    {
+      "id": "soul_sand",
+      "category": "vanilla",
+      "label": "Soul Sand",
+      "color": 5981496,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 88,
+      "terrainIndex": 104
+    },
+    {
+      "id": "diamond_ore",
+      "category": "vanilla",
+      "label": "Diamond Ore",
+      "color": 8490895,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 56,
+      "terrainIndex": 50
+    },
+    {
+      "id": "lapis_ore",
+      "category": "vanilla",
+      "label": "Lapis Ore",
+      "color": 7045024,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 21,
+      "terrainIndex": 160
+    },
+    {
+      "id": "ore_coal",
+      "category": "vanilla",
+      "label": "Coal Ore",
+      "color": 7566195,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 16,
+      "terrainIndex": 34
+    },
+    {
+      "id": "ore_gold",
+      "category": "vanilla",
+      "label": "Gold Ore",
+      "color": 9405016,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 14,
+      "terrainIndex": 32
+    },
+    {
+      "id": "ore_iron",
+      "category": "vanilla",
+      "label": "Iron Ore",
+      "color": 8878445,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 15,
+      "terrainIndex": 33
+    },
+    {
+      "id": "redstone_ore",
+      "category": "vanilla",
+      "label": "Redstone Ore",
+      "color": 9069925,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 73,
+      "terrainIndex": 51
+    },
+    {
+      "id": "piston",
+      "category": "vanilla",
+      "label": "Piston",
+      "color": 10127462,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 33,
+      "terrainIndex": 107
+    },
+    {
+      "id": "sticky_piston",
+      "category": "vanilla",
+      "label": "Sticky Piston",
+      "color": 9087590,
+      "char": "?",
+      "builtIn": false,
+      "mcId": 29,
+      "terrainIndex": 106
+    }
+  ]
+}
