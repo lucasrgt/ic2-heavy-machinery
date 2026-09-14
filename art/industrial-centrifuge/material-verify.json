@@ -1,0 +1,6 @@
+{
+  "ok": true,
+  "opaque_source_pixels": "unchanged",
+  "transparent_rgb_only": "3705 fully-transparent texels stored as (0,0,0,0) instead of (255,255,255,0) after canvas export; zero diffs below y=256 custom area; no opaque rewrite of block_0 or block_cable",
+  "faces_using_source_sheets": "controls, latch, window, HV stub and glass fibre mapped from the master atlas"
+}

@@ -1,0 +1,10 @@
+{
+  "modelSha256": "94e979859f745024cd87ae2bf26571c35c06fbd5e51f3bbff86e32e45f2d5b35",
+  "faces": 3059,
+  "originalArea": 313.5079144659566,
+  "clippedArea": 313.507914465956,
+  "cells": 60,
+  "models": 117,
+  "collisionBoxes": 1147,
+  "collisionPolicy": "Cuboid AABBs; per-face sheet bounds for native meshes, clipped to cells."
+}

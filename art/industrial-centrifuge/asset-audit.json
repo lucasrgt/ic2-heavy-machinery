@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "model_style": "detailed",
+  "elements": 96,
+  "cube_faces_checked": 510,
+  "textures": [
+    {
+      "id": "adab10f5-8263-0ef8-28b1-3d5ae910073e",
+      "name": "master",
+      "size": [
+        512,
+        512
+      ],
+      "synchronized": true
+    },
+    {
+      "id": "a2e6242a-0fd2-c69f-8ab4-327cf0376f4b",
+      "name": "detail",
+      "size": [
+        128,
+        128
+      ],
+      "synchronized": true
+    }
+  ],
+  "issues": [],
+  "scope": "Hierarchy, texture persistence, cube UVs and supplied atlas regions/bindings. Mesh density and port clearances: pixel_surface_audit. Visual style and exposed panel orientation require preview review."
+}

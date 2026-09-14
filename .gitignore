@@ -21,3 +21,9 @@ config/
 # Build artifacts
 options.cfg
 RetroMCP-Java-CLI.jar
+
+# Reproducible local builds and actual-game evidence
+.local/
+build/
+dist/
+__pycache__/

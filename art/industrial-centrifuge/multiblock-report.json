@@ -1,0 +1,1072 @@
+{
+  "contract": {
+    "schema_version": 1,
+    "palette": {
+      "I": {
+        "block": "minecraft:iron_block",
+        "label": "Skid iron",
+        "role": "structure"
+      },
+      "M": {
+        "block": "ic2:machine_block",
+        "label": "Machine casing",
+        "role": "engineering"
+      },
+      "A": {
+        "block": "ic2:advanced_machine_block",
+        "label": "Controller",
+        "role": "controller"
+      },
+      "G": {
+        "block": "ic2:reinforced_glass",
+        "label": "Water tank glass",
+        "role": "decorative"
+      }
+    },
+    "layers": [
+      [
+        "IMI",
+        "MMG",
+        "IAM"
+      ],
+      [
+        "MMG",
+        "MMG",
+        "MA."
+      ],
+      [
+        "MMM",
+        "MMM",
+        "..."
+      ]
+    ],
+    "master": [
+      1,
+      0,
+      2
+    ],
+    "trigger": [
+      1,
+      0,
+      2
+    ],
+    "formed_model": "split"
+  },
+  "formed_visual": {
+    "ok": true,
+    "size": [
+      3,
+      3,
+      3
+    ],
+    "master_from_origin": [
+      1,
+      0,
+      2
+    ],
+    "trigger_from_origin": [
+      1,
+      0,
+      2
+    ],
+    "solid_cell_count": 23,
+    "material_bill": [
+      {
+        "symbol": "I",
+        "block": "minecraft:iron_block",
+        "label": "Skid iron",
+        "role": "structure",
+        "count": 3
+      },
+      {
+        "symbol": "M",
+        "block": "ic2:machine_block",
+        "label": "Machine casing",
+        "role": "engineering",
+        "count": 15
+      },
+      {
+        "symbol": "A",
+        "block": "ic2:advanced_machine_block",
+        "label": "Controller",
+        "role": "controller",
+        "count": 2
+      },
+      {
+        "symbol": "G",
+        "block": "ic2:reinforced_glass",
+        "label": "Water tank glass",
+        "role": "decorative",
+        "count": 3
+      }
+    ],
+    "split_parts": [
+      [
+        -1,
+        0,
+        -2
+      ],
+      [
+        0,
+        0,
+        -2
+      ],
+      [
+        1,
+        0,
+        -2
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        -2
+      ],
+      [
+        0,
+        1,
+        -2
+      ],
+      [
+        1,
+        1,
+        -2
+      ],
+      [
+        -1,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        -1,
+        2,
+        -2
+      ],
+      [
+        0,
+        2,
+        -2
+      ],
+      [
+        1,
+        2,
+        -2
+      ],
+      [
+        -1,
+        2,
+        -1
+      ],
+      [
+        0,
+        2,
+        -1
+      ],
+      [
+        1,
+        2,
+        -1
+      ]
+    ],
+    "visual_coverage": {
+      "covered_cells": 23,
+      "required_cells": 23,
+      "ratio": 1
+    },
+    "cross_cell_geometry": [
+      {
+        "name": "rail_n",
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "rail_s",
+        "cells": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "rail_w",
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "rail_e",
+        "cells": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            2
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "cabinet_lid",
+        "cells": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "controls",
+        "cells": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "latch",
+        "cells": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "tank_body",
+        "cells": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "tank_lid",
+        "cells": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "window",
+        "cells": [
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "power_body",
+        "cells": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "hv_stub",
+        "cells": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "chute",
+        "cells": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "water_fill_0",
+        "cells": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "water_fill_1",
+        "cells": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "water_fill_2",
+        "cells": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "water_fill_3",
+        "cells": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "fibre_rise_b",
+        "cells": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "cabinet_body_0_0",
+        "cells": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "cabinet_body_0_1",
+        "cells": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "cabinet_body_0_2",
+        "cells": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "cabinet_body_0_3",
+        "cells": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "cabinet_body_1_2",
+        "cells": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "cabinet_body_2_1",
+        "cells": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "rotated": false
+      },
+      {
+        "name": "bowl_floor",
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "rotated": true
+      },
+      {
+        "name": "bowl_lower",
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "rotated": true
+      },
+      {
+        "name": "bowl_upper",
+        "cells": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "rotated": true
+      },
+      {
+        "name": "bowl_lid",
+        "cells": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "rotated": true
+      },
+      {
+        "name": "band_low",
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "rotated": true
+      },
+      {
+        "name": "band_cage_lo",
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "rotated": true
+      },
+      {
+        "name": "band_cage_hi",
+        "cells": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "rotated": true
+      },
+      {
+        "name": "band_lid",
+        "cells": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ]
+        ],
+        "rotated": true
+      },
+      {
+        "name": "motor_body",
+        "cells": [
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "rotated": true
+      },
+      {
+        "name": "motor_cap",
+        "cells": [
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "rotated": true
+      }
+    ],
+    "warnings": {
+      "empty_required_visual": [],
+      "rotated_aabb_approximation": [
+        "bowl_floor",
+        "bowl_lower",
+        "bowl_upper",
+        "bowl_lid",
+        "band_low",
+        "band_cage_lo",
+        "band_cage_hi",
+        "band_lid",
+        "drive_shaft",
+        "motor_body",
+        "motor_cap"
+      ]
+    },
+    "issues": {
+      "visual_in_air": []
+    }
+  },
+  "pixel_assert": {
+    "ok": true,
+    "model_style": "detailed",
+    "fit": "aabb",
+    "size_blocks": [
+      3,
+      3,
+      3
+    ],
+    "size_pixels": [
+      48,
+      48,
+      48
+    ],
+    "cube_count": 85,
+    "mesh_count": 11,
+    "mesh_precision": "Local surface dimensions; transformed mesh vertices are not rounded",
+    "bounds": {
+      "min": [
+        0,
+        0,
+        0
+      ],
+      "max": [
+        48,
+        46,
+        48
+      ]
+    },
+    "issues": []
+  }
+}

@@ -1,0 +1,2695 @@
+{
+  "schema": "machine.contract.v1",
+  "id": "ic2hm:fractionator",
+  "title": "Fractionator",
+  "target": {
+    "game": "Minecraft Beta 1.7.3",
+    "loader": "ModLoaderMP + Forge 1.0.6",
+    "adapter": "IC2 Heavy Machinery 0.2.0 / AeroModelLib 3.0.0"
+  },
+  "structure": {
+    "size_px": [
+      80,
+      64,
+      48
+    ],
+    "model": "active.bbmodel",
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "ports": [
+      {
+        "id": "energy",
+        "label": "HV 512 EU",
+        "cell": [
+          2,
+          1,
+          0
+        ],
+        "face": "north",
+        "direction": "input",
+        "resource": "energy",
+        "code_ref": "fractionator/FractionatorEnergyTile.java",
+        "extensions": {}
+      },
+      {
+        "id": "oil_a",
+        "label": "Crude oil A",
+        "cell": [
+          4,
+          0,
+          0
+        ],
+        "face": "east",
+        "direction": "input",
+        "resource": "oil",
+        "code_ref": "fractionator/FractionatorTile.java",
+        "extensions": {}
+      },
+      {
+        "id": "oil_b",
+        "label": "Crude oil B",
+        "cell": [
+          4,
+          0,
+          1
+        ],
+        "face": "east",
+        "direction": "input",
+        "resource": "oil",
+        "code_ref": "fractionator/FractionatorTile.java",
+        "extensions": {}
+      },
+      {
+        "id": "water",
+        "label": "Water",
+        "cell": [
+          4,
+          0,
+          2
+        ],
+        "face": "east",
+        "direction": "input",
+        "resource": "water",
+        "code_ref": "fractionator/FractionatorTile.java",
+        "extensions": {}
+      },
+      {
+        "id": "fuel",
+        "label": "Fuel output",
+        "cell": [
+          0,
+          0,
+          1
+        ],
+        "face": "west",
+        "direction": "output",
+        "resource": "fuel",
+        "code_ref": "fractionator/FractionatorTile.java",
+        "extensions": {}
+      },
+      {
+        "id": "redstone",
+        "label": "Redstone enable",
+        "cell": [
+          2,
+          0,
+          2
+        ],
+        "face": "south",
+        "direction": "input",
+        "resource": "redstone",
+        "code_ref": "fractionator/FractionatorSignal.java",
+        "extensions": {
+          "ic2hm:signal": {
+            "powered": "enable",
+            "unpowered": "pause"
+          }
+        }
+      }
+    ],
+    "formation": {
+      "master": [
+        2,
+        1,
+        2
+      ],
+      "trigger": [
+        2,
+        1,
+        2
+      ],
+      "cells": [
+        {
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            1,
+            0,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            2,
+            0,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            3,
+            0,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            4,
+            0,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            1,
+            0,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            2,
+            0,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            3,
+            0,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            4,
+            0,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            0,
+            0,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            1,
+            0,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            2,
+            0,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            3,
+            0,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            4,
+            0,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            1,
+            1,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            2,
+            1,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            3,
+            1,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            4,
+            1,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            0,
+            1,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            1,
+            1,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            2,
+            1,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            3,
+            1,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            4,
+            1,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            0,
+            1,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            1,
+            1,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            2,
+            1,
+            2
+          ],
+          "material": "minecraft:gold_block"
+        },
+        {
+          "at": [
+            3,
+            1,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            4,
+            1,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            0,
+            2,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            1,
+            2,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            2,
+            2,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            3,
+            2,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            4,
+            2,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            0,
+            2,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            1,
+            2,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            2,
+            2,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            3,
+            2,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            4,
+            2,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            0,
+            2,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            1,
+            2,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            2,
+            2,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            3,
+            2,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            4,
+            2,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            0,
+            3,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            1,
+            3,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            2,
+            3,
+            0
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            0,
+            3,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            1,
+            3,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            2,
+            3,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            3,
+            3,
+            1
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            0,
+            3,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        },
+        {
+          "at": [
+            1,
+            3,
+            2
+          ],
+          "material": "minecraft:iron_block"
+        }
+      ],
+      "required_air": [
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          2
+        ]
+      ],
+      "teardown": "restore"
+    },
+    "collisions": []
+  },
+  "packs": [
+    {
+      "schema": "machine.types.v1",
+      "id": "core:resources",
+      "version": "1.0.0",
+      "title": "Core machine resources",
+      "types": [
+        {
+          "id": "core:fluid",
+          "label": "Fluid",
+          "capabilities": [
+            "storage.fluid"
+          ],
+          "properties": {
+            "amount": {
+              "type": "integer",
+              "unit": "mB",
+              "access": "read",
+              "min": 0
+            },
+            "capacity": {
+              "type": "integer",
+              "unit": "mB",
+              "access": "read",
+              "min": 0
+            }
+          }
+        },
+        {
+          "id": "core:gas",
+          "label": "Gas",
+          "capabilities": [
+            "storage.gas"
+          ],
+          "properties": {
+            "amount": {
+              "type": "integer",
+              "unit": "mB",
+              "access": "read",
+              "min": 0
+            },
+            "capacity": {
+              "type": "integer",
+              "unit": "mB",
+              "access": "read",
+              "min": 0
+            }
+          }
+        },
+        {
+          "id": "core:energy",
+          "label": "Energy",
+          "capabilities": [
+            "storage.energy"
+          ],
+          "properties": {
+            "amount": {
+              "type": "integer",
+              "unit": "energy",
+              "access": "read",
+              "min": 0
+            },
+            "capacity": {
+              "type": "integer",
+              "unit": "energy",
+              "access": "read",
+              "min": 0
+            }
+          }
+        },
+        {
+          "id": "core:items",
+          "label": "Item inventory",
+          "capabilities": [
+            "inventory.items"
+          ],
+          "properties": {
+            "item": {
+              "type": "integer",
+              "unit": "item_id",
+              "access": "read",
+              "min": 0
+            },
+            "count": {
+              "type": "integer",
+              "unit": "items",
+              "access": "read",
+              "min": 0
+            },
+            "capacity": {
+              "type": "integer",
+              "unit": "items",
+              "access": "read",
+              "min": 0
+            }
+          }
+        },
+        {
+          "id": "core:signal",
+          "label": "Boolean signal",
+          "capabilities": [
+            "state.signal"
+          ],
+          "properties": {
+            "value": {
+              "type": "boolean",
+              "access": "read"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "machine.types.v1",
+      "id": "ic2hm:resources",
+      "version": "1.0.0",
+      "title": "Fractionator resources",
+      "types": [
+        {
+          "id": "ic2hm:eu",
+          "label": "IndustrialCraft EU",
+          "capabilities": [
+            "storage.energy"
+          ],
+          "properties": {
+            "amount": {
+              "type": "integer",
+              "unit": "EU",
+              "access": "read",
+              "min": 0,
+              "max": 64000
+            },
+            "capacity": {
+              "type": "integer",
+              "unit": "EU",
+              "access": "read",
+              "min": 0,
+              "max": 64000
+            }
+          }
+        },
+        {
+          "id": "ic2hm:fluid",
+          "label": "Permanently typed fluid tank",
+          "capabilities": [
+            "storage.fluid"
+          ],
+          "properties": {
+            "amount": {
+              "type": "integer",
+              "unit": "mB",
+              "access": "read",
+              "min": 0,
+              "max": 16000
+            },
+            "capacity": {
+              "type": "integer",
+              "unit": "mB",
+              "access": "read",
+              "min": 0,
+              "max": 16000
+            },
+            "fluid": {
+              "type": "string",
+              "access": "read"
+            }
+          }
+        },
+        {
+          "id": "ic2hm:process",
+          "label": "Recipe clock",
+          "capabilities": [],
+          "properties": {
+            "progress": {
+              "type": "integer",
+              "unit": "ticks",
+              "access": "read",
+              "min": 0
+            },
+            "ticks": {
+              "type": "integer",
+              "unit": "ticks",
+              "access": "read",
+              "min": 0
+            },
+            "batches": {
+              "type": "integer",
+              "unit": "batches",
+              "access": "read",
+              "min": 0
+            },
+            "state": {
+              "type": "string",
+              "access": "read"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "oil",
+      "label": "Crude oil",
+      "type": "ic2hm:fluid",
+      "initial": {
+        "amount": 0,
+        "capacity": 16000,
+        "fluid": "ic2hm:crude_oil"
+      },
+      "persistent": true,
+      "sync": "none"
+    },
+    {
+      "id": "water",
+      "label": "water",
+      "type": "ic2hm:fluid",
+      "initial": {
+        "amount": 0,
+        "capacity": 16000,
+        "fluid": "minecraft:water"
+      },
+      "persistent": true,
+      "sync": "none"
+    },
+    {
+      "id": "fuel",
+      "label": "fuel",
+      "type": "ic2hm:fluid",
+      "initial": {
+        "amount": 0,
+        "capacity": 16000,
+        "fluid": "ic2hm:fuel"
+      },
+      "persistent": true,
+      "sync": "none"
+    },
+    {
+      "id": "energy",
+      "label": "HV energy buffer",
+      "type": "ic2hm:eu",
+      "initial": {
+        "amount": 0,
+        "capacity": 64000
+      },
+      "persistent": true,
+      "sync": "none"
+    },
+    {
+      "id": "redstone",
+      "label": "Enable signal",
+      "type": "core:signal",
+      "initial": {
+        "value": false
+      },
+      "persistent": false,
+      "sync": "none"
+    },
+    {
+      "id": "process",
+      "label": "Fractionation recipe",
+      "type": "ic2hm:process",
+      "initial": {
+        "progress": 0,
+        "ticks": 200,
+        "batches": 0,
+        "state": "UNFORMED"
+      },
+      "persistent": true,
+      "sync": "none"
+    }
+  ],
+  "states": [
+    {
+      "id": "UNFORMED",
+      "label": "unformed"
+    },
+    {
+      "id": "REDSTONE_OFF",
+      "label": "redstone off"
+    },
+    {
+      "id": "INPUT_MISSING",
+      "label": "input missing"
+    },
+    {
+      "id": "OUTPUT_FULL",
+      "label": "output full"
+    },
+    {
+      "id": "NO_ENERGY",
+      "label": "no energy"
+    },
+    {
+      "id": "RUNNING",
+      "label": "running"
+    }
+  ],
+  "initial_state": "UNFORMED",
+  "actions": [
+    {
+      "id": "tick",
+      "description": "Recompute guards in priority order; retain clock while paused; consume 64 EU per running tick and atomically commit fluids on tick 200.",
+      "guards": [],
+      "effects": [],
+      "implementation": "fractionator/FractionatorProcess.java#tick"
+    },
+    {
+      "id": "form",
+      "description": "Validate all 60 cells and occupants, then install all rotated parts atomically.",
+      "guards": [],
+      "effects": [],
+      "implementation": "fractionator/FractionatorStructure.java#form"
+    },
+    {
+      "id": "dismantle",
+      "description": "Restore construction cells and drop each stored fluid once.",
+      "guards": [],
+      "effects": [],
+      "implementation": "fractionator/FractionatorStructure.java#dismantle"
+    }
+  ],
+  "transitions": [],
+  "recipes": [
+    {
+      "id": "crude_oil_fractionation",
+      "ticks": 200,
+      "inputs": [
+        {
+          "resource": "oil",
+          "property": "amount",
+          "amount": 1000
+        },
+        {
+          "resource": "water",
+          "property": "amount",
+          "amount": 100
+        },
+        {
+          "resource": "energy",
+          "property": "amount",
+          "amount": 12800
+        }
+      ],
+      "outputs": [
+        {
+          "resource": "fuel",
+          "property": "amount",
+          "amount": 1000
+        }
+      ],
+      "guards": [
+        {
+          "source": {
+            "resource": "redstone",
+            "property": "value"
+          },
+          "op": "eq",
+          "value": true
+        }
+      ]
+    }
+  ],
+  "gui": [
+    {
+      "screen": "fractionator",
+      "element": "fractionator",
+      "label": "Fractionator",
+      "role": "screen",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [],
+      "actions": [],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.0",
+      "label": "Player inventory 1",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.1",
+      "label": "Player inventory 2",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.2",
+      "label": "Player inventory 3",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.3",
+      "label": "Player inventory 4",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.4",
+      "label": "Player inventory 5",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.5",
+      "label": "Player inventory 6",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.6",
+      "label": "Player inventory 7",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.7",
+      "label": "Player inventory 8",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.8",
+      "label": "Player inventory 9",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.9",
+      "label": "Player inventory 10",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.10",
+      "label": "Player inventory 11",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.11",
+      "label": "Player inventory 12",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.12",
+      "label": "Player inventory 13",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.13",
+      "label": "Player inventory 14",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.14",
+      "label": "Player inventory 15",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.15",
+      "label": "Player inventory 16",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.16",
+      "label": "Player inventory 17",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.17",
+      "label": "Player inventory 18",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.18",
+      "label": "Player inventory 19",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.19",
+      "label": "Player inventory 20",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.20",
+      "label": "Player inventory 21",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.21",
+      "label": "Player inventory 22",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.22",
+      "label": "Player inventory 23",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.23",
+      "label": "Player inventory 24",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.24",
+      "label": "Player inventory 25",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.25",
+      "label": "Player inventory 26",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.26",
+      "label": "Player inventory 27",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.27",
+      "label": "Player inventory 28",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.28",
+      "label": "Player inventory 29",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.29",
+      "label": "Player inventory 30",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.30",
+      "label": "Player inventory 31",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.31",
+      "label": "Player inventory 32",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.32",
+      "label": "Player inventory 33",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.33",
+      "label": "Player inventory 34",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.34",
+      "label": "Player inventory 35",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "player.35",
+      "label": "Player inventory 36",
+      "role": "slot",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "item": {
+          "type": "integer",
+          "access": "read"
+        },
+        "count": {
+          "type": "integer",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [
+        "inventory.items"
+      ],
+      "actions": [
+        "click",
+        "right_click"
+      ],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "progress",
+      "label": "Processing progress",
+      "role": "progress",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "value": {
+          "type": "number",
+          "access": "read"
+        },
+        "max": {
+          "type": "number",
+          "access": "read"
+        }
+      },
+      "capabilities": [],
+      "accepts": [],
+      "actions": [],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "energy",
+      "label": "Stored energy (EU)",
+      "role": "energy",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "value": {
+          "type": "number",
+          "access": "read"
+        },
+        "max": {
+          "type": "number",
+          "access": "read"
+        }
+      },
+      "capabilities": [
+        "energy.store",
+        "energy.inspect"
+      ],
+      "accepts": [
+        "storage.energy"
+      ],
+      "actions": [],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "water",
+      "label": "Water",
+      "role": "tank",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "value": {
+          "type": "number",
+          "access": "read"
+        },
+        "max": {
+          "type": "number",
+          "access": "read"
+        }
+      },
+      "capabilities": [
+        "fluid.store",
+        "fluid.inspect"
+      ],
+      "accepts": [
+        "storage.fluid"
+      ],
+      "actions": [],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "feed",
+      "label": "Feedstock",
+      "role": "tank",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "value": {
+          "type": "number",
+          "access": "read"
+        },
+        "max": {
+          "type": "number",
+          "access": "read"
+        }
+      },
+      "capabilities": [
+        "fluid.store",
+        "fluid.inspect"
+      ],
+      "accepts": [
+        "storage.fluid"
+      ],
+      "actions": [],
+      "events": {}
+    },
+    {
+      "screen": "fractionator",
+      "element": "fuel",
+      "label": "Fuel",
+      "role": "tank",
+      "fields": {
+        "enabled": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "visible": {
+          "type": "boolean",
+          "access": "read"
+        },
+        "value": {
+          "type": "number",
+          "access": "read"
+        },
+        "max": {
+          "type": "number",
+          "access": "read"
+        }
+      },
+      "capabilities": [
+        "fluid.store",
+        "fluid.inspect"
+      ],
+      "accepts": [
+        "storage.fluid"
+      ],
+      "actions": [],
+      "events": {}
+    }
+  ],
+  "bindings": [
+    {
+      "id": "feed.value",
+      "source": {
+        "resource": "oil",
+        "property": "amount"
+      },
+      "port": "oil_a",
+      "target": {
+        "screen": "fractionator",
+        "element": "feed",
+        "field": "value"
+      }
+    },
+    {
+      "id": "feed.max",
+      "source": {
+        "resource": "oil",
+        "property": "capacity"
+      },
+      "port": "oil_a",
+      "target": {
+        "screen": "fractionator",
+        "element": "feed",
+        "field": "max"
+      }
+    },
+    {
+      "id": "water.value",
+      "source": {
+        "resource": "water",
+        "property": "amount"
+      },
+      "port": "water",
+      "target": {
+        "screen": "fractionator",
+        "element": "water",
+        "field": "value"
+      }
+    },
+    {
+      "id": "water.max",
+      "source": {
+        "resource": "water",
+        "property": "capacity"
+      },
+      "port": "water",
+      "target": {
+        "screen": "fractionator",
+        "element": "water",
+        "field": "max"
+      }
+    },
+    {
+      "id": "fuel.value",
+      "source": {
+        "resource": "fuel",
+        "property": "amount"
+      },
+      "port": "fuel",
+      "target": {
+        "screen": "fractionator",
+        "element": "fuel",
+        "field": "value"
+      }
+    },
+    {
+      "id": "fuel.max",
+      "source": {
+        "resource": "fuel",
+        "property": "capacity"
+      },
+      "port": "fuel",
+      "target": {
+        "screen": "fractionator",
+        "element": "fuel",
+        "field": "max"
+      }
+    },
+    {
+      "id": "energy.value",
+      "source": {
+        "resource": "energy",
+        "property": "amount"
+      },
+      "port": "energy",
+      "target": {
+        "screen": "fractionator",
+        "element": "energy",
+        "field": "value"
+      }
+    },
+    {
+      "id": "energy.max",
+      "source": {
+        "resource": "energy",
+        "property": "capacity"
+      },
+      "port": "energy",
+      "target": {
+        "screen": "fractionator",
+        "element": "energy",
+        "field": "max"
+      }
+    },
+    {
+      "id": "progress.value",
+      "source": {
+        "resource": "process",
+        "property": "progress"
+      },
+      "target": {
+        "screen": "fractionator",
+        "element": "progress",
+        "field": "value"
+      }
+    },
+    {
+      "id": "progress.max",
+      "source": {
+        "resource": "process",
+        "property": "ticks"
+      },
+      "target": {
+        "screen": "fractionator",
+        "element": "progress",
+        "field": "max"
+      }
+    }
+  ],
+  "commands": [],
+  "presentation": {
+    "animations": [
+      {
+        "id": "running_flow",
+        "state": "RUNNING",
+        "clip": "/fractionator/texture-{0,2}-1-{level}-{phase}.png"
+      },
+      {
+        "id": "heater",
+        "state": "RUNNING",
+        "clip": "/fractionator/emission-0-1.png"
+      }
+    ],
+    "sounds": [
+      {
+        "id": "fractionator_loop",
+        "event": "tick",
+        "asset": "/fractionator/process.wav"
+      }
+    ]
+  },
+  "invariants": [
+    {
+      "id": "oil.nonnegative",
+      "description": "Stored amount never negative.",
+      "assert": {
+        "source": {
+          "resource": "oil",
+          "property": "amount"
+        },
+        "op": "gte",
+        "value": 0
+      }
+    },
+    {
+      "id": "oil.capacity",
+      "description": "Stored amount never exceeds capacity.",
+      "assert": {
+        "source": {
+          "resource": "oil",
+          "property": "amount"
+        },
+        "op": "lte",
+        "value": 16000
+      }
+    },
+    {
+      "id": "water.nonnegative",
+      "description": "Stored amount never negative.",
+      "assert": {
+        "source": {
+          "resource": "water",
+          "property": "amount"
+        },
+        "op": "gte",
+        "value": 0
+      }
+    },
+    {
+      "id": "water.capacity",
+      "description": "Stored amount never exceeds capacity.",
+      "assert": {
+        "source": {
+          "resource": "water",
+          "property": "amount"
+        },
+        "op": "lte",
+        "value": 16000
+      }
+    },
+    {
+      "id": "fuel.nonnegative",
+      "description": "Stored amount never negative.",
+      "assert": {
+        "source": {
+          "resource": "fuel",
+          "property": "amount"
+        },
+        "op": "gte",
+        "value": 0
+      }
+    },
+    {
+      "id": "fuel.capacity",
+      "description": "Stored amount never exceeds capacity.",
+      "assert": {
+        "source": {
+          "resource": "fuel",
+          "property": "amount"
+        },
+        "op": "lte",
+        "value": 16000
+      }
+    },
+    {
+      "id": "energy.nonnegative",
+      "description": "Stored amount never negative.",
+      "assert": {
+        "source": {
+          "resource": "energy",
+          "property": "amount"
+        },
+        "op": "gte",
+        "value": 0
+      }
+    },
+    {
+      "id": "energy.capacity",
+      "description": "Stored amount never exceeds capacity.",
+      "assert": {
+        "source": {
+          "resource": "energy",
+          "property": "amount"
+        },
+        "op": "lte",
+        "value": 64000
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "power_off",
+      "description": "Unpowered formed machine pauses without consuming fluids or EU.",
+      "steps": [
+        {
+          "event": "form",
+          "ticks": 5,
+          "expect_state": "REDSTONE_OFF",
+          "assertions": [
+            {
+              "source": {
+                "resource": "process",
+                "property": "progress"
+              },
+              "op": "eq",
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "one_batch",
+      "description": "With native IC2 power, enabled signal, 1000 mB oil and 100 mB water, one batch commits after 200 running ticks.",
+      "steps": [
+        {
+          "event": "tick",
+          "ticks": 200,
+          "expect_state": "INPUT_MISSING",
+          "assertions": [
+            {
+              "source": {
+                "resource": "fuel",
+                "property": "amount"
+              },
+              "op": "eq",
+              "value": 1000
+            },
+            {
+              "source": {
+                "resource": "oil",
+                "property": "amount"
+              },
+              "op": "eq",
+              "value": 0
+            },
+            {
+              "source": {
+                "resource": "water",
+                "property": "amount"
+              },
+              "op": "eq",
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "output_blocked",
+      "description": "A full output tank pauses before consuming any new inputs.",
+      "steps": [
+        {
+          "event": "tick",
+          "ticks": 10,
+          "expect_state": "OUTPUT_FULL",
+          "assertions": [
+            {
+              "source": {
+                "resource": "fuel",
+                "property": "amount"
+              },
+              "op": "eq",
+              "value": 16000
+            },
+            {
+              "source": {
+                "resource": "process",
+                "property": "progress"
+              },
+              "op": "eq",
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extensions": {
+    "ic2hm:runtime": {
+      "singleplayer": true,
+      "required": [
+        "IC2 v1.00",
+        "AeroModelLib 3.0.0"
+      ],
+      "optional": "BuildCraft 2.1.1 oil transport",
+      "configuration": "config/IC2HeavyMachinery.properties",
+      "recipe_accounting": "EU is consumed per running tick; fluids commit atomically at completion.",
+      "collision_asset": "/fractionator/geometry.bin",
+      "inventory": "36 native player slots; no machine item buffer",
+      "proof_suites": [
+        "formation",
+        "process",
+        "fluids",
+        "visual",
+        "buildcraft",
+        "legacy"
+      ],
+      "proof_command": "python tools/gate.py --full",
+      "reservoir_frame_ticks": 16,
+      "gui_liquids": {
+        "water": "live Minecraft terrain water sprite, 16px tiling",
+        "colored": "native TextureWaterFX simulation, Retronism grayscale range 130..210 and draw-time tint",
+        "graduations": "original Butter overlay"
+      }
+    }
+  }
+}
