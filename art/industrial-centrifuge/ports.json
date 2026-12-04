@@ -1,0 +1,106 @@
+{
+  "schema": "pixel.ports.v1",
+  "name": "industrial-centrifuge",
+  "units": "model_pixels",
+  "pixels_per_block": 16,
+  "coordinate_frame": {
+    "origin": "contract_min",
+    "axes": {
+      "east": "+X",
+      "up": "+Y",
+      "south": "+Z"
+    }
+  },
+  "size_px": [
+    48,
+    48,
+    48
+  ],
+  "runtime_verified": false,
+  "ports": [
+    {
+      "id": "eu_in",
+      "label": "HV 512 EU",
+      "cell": [
+        1,
+        0,
+        0
+      ],
+      "type": "energy",
+      "direction": "input",
+      "face": "north",
+      "description": "",
+      "code_ref": "",
+      "resource": "eu",
+      "color": "#f5bb45",
+      "anchor_px": [
+        24,
+        8,
+        0
+      ]
+    },
+    {
+      "id": "pulp_in",
+      "label": "Mineral pulp",
+      "cell": [
+        0,
+        1,
+        1
+      ],
+      "type": "fluid",
+      "direction": "input",
+      "face": "west",
+      "description": "",
+      "code_ref": "",
+      "resource": "pulp",
+      "color": "#48bcec",
+      "anchor_px": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "id": "water_out",
+      "label": "Clarified water",
+      "cell": [
+        2,
+        0,
+        1
+      ],
+      "type": "fluid",
+      "direction": "output",
+      "face": "east",
+      "description": "",
+      "code_ref": "",
+      "resource": "water",
+      "color": "#48bcec",
+      "anchor_px": [
+        48,
+        8,
+        24
+      ]
+    },
+    {
+      "id": "solids_out",
+      "label": "Solid concentrate",
+      "cell": [
+        1,
+        0,
+        2
+      ],
+      "type": "item",
+      "direction": "output",
+      "face": "south",
+      "description": "",
+      "code_ref": "",
+      "resource": "concentrate",
+      "color": "#80cb77",
+      "anchor_px": [
+        24,
+        8,
+        48
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "ic2hm.dependencies.v1",
+  "worldline": "6f25297bf8b42e7650ae958ab12f449f77386296",
+  "aeromodellib": "24da4ff04451ff568b67a26656ed32d739a180f6",
+  "aero_machine_api": "b1776855e7499e439c90ee8e6b1d4ac2b6bc28ef",
+  "archives": {
+    "minecraft.jar": "6aa49dd974a19175fbf8996343acdbe0f0ff624ff0fbbdc7fba203b44ba7508f",
+    "ModLoaderMp 1.7.3 Unofficial v2.zip": "69dc20ce6cb578e0101471ea9a4e270a45f7f771cc46fcbab993bef7e9da4e23",
+    "IndustrialCraft2 v1.00.zip": "0c72d3480b1574eba1ef76fa42fe3bea270a49859fba730be7bf2f7e73e54409",
+    "buildcraft-client-A-core-2.1.1.zip": "ffb1caa708ae1ced9eb944c4b899d45e31d1047605886594b5c8b91c9a772a00",
+    "buildcraft-client-B-transport-2.1.1.zip": "95021eef6874cbf3762a46ecaa967f3b009a4663ec2530a6fcdcea5c704ff7f8",
+    "buildcraft-client-B-factory-2.1.1.zip": "4fee9290f59ad7a5060276f7d2a0c3d81e453698a4bff6f41cfda81937981199",
+    "buildcraft-client-B-energy-2.1.1.zip": "d3a60c351ba999960264988d6830568a20327723e6abd92e5b4783dbfafd2851"
+  }
+}

@@ -1,0 +1,1712 @@
+{
+  "contract": {
+    "schema": "machine.contract.v1",
+    "id": "ic2hm:industrial-centrifuge",
+    "title": "Industrial Centrifuge",
+    "target": {
+      "game": "Minecraft Beta 1.7.3",
+      "loader": "ModLoaderMP + Forge 1.0.6",
+      "adapter": "visual-only"
+    },
+    "structure": {
+      "size_px": [
+        48,
+        48,
+        48
+      ],
+      "model": "industrial-centrifuge.bbmodel",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "ports": [
+        {
+          "id": "eu_in",
+          "label": "HV 512 EU",
+          "cell": [
+            1,
+            0,
+            0
+          ],
+          "face": "north",
+          "direction": "input",
+          "resource": "eu",
+          "code_ref": "",
+          "extensions": {}
+        },
+        {
+          "id": "pulp_in",
+          "label": "Mineral pulp",
+          "cell": [
+            0,
+            1,
+            1
+          ],
+          "face": "west",
+          "direction": "input",
+          "resource": "pulp",
+          "code_ref": "",
+          "extensions": {}
+        },
+        {
+          "id": "water_out",
+          "label": "Clarified water",
+          "cell": [
+            2,
+            0,
+            1
+          ],
+          "face": "east",
+          "direction": "output",
+          "resource": "water",
+          "code_ref": "",
+          "extensions": {}
+        },
+        {
+          "id": "solids_out",
+          "label": "Solid concentrate",
+          "cell": [
+            1,
+            0,
+            2
+          ],
+          "face": "south",
+          "direction": "output",
+          "resource": "concentrate",
+          "code_ref": "",
+          "extensions": {}
+        }
+      ],
+      "formation": {
+        "master": [
+          1,
+          0,
+          2
+        ],
+        "trigger": [
+          1,
+          0,
+          2
+        ],
+        "cells": [
+          {
+            "at": [
+              0,
+              0,
+              0
+            ],
+            "material": "minecraft:iron_block"
+          },
+          {
+            "at": [
+              1,
+              0,
+              0
+            ],
+            "material": "ic2:machine_block"
+          },
+          {
+            "at": [
+              2,
+              0,
+              0
+            ],
+            "material": "minecraft:iron_block"
+          },
+          {
+            "at": [
+              0,
+              0,
+              1
+            ],
+            "material": "ic2:machine_block"
+          },
+          {
+            "at": [
+              1,
+              0,
+              1
+            ],
+            "material": "ic2:machine_block"
+          },
+          {
+            "at": [
+              2,
+              0,
+              1
+            ],
+            "material": "ic2:reinforced_glass"
+          },
+          {
+            "at": [
+              0,
+              0,
+              2
+            ],
+            "material": "minecraft:iron_block"
+          },
+          {
+            "at": [
+              1,
+              0,
+              2
+            ],
+            "material": "ic2:advanced_machine_block"
+          },
+          {
+            "at": [
+              2,
+              0,
+              2
+            ],
+            "material": "ic2:machine_block"
+          },
+          {
+            "at": [
+              1,
+              1,
+              0
+            ],
+            "material": "ic2:machine_block"
+          },
+          {
+            "at": [
+              0,
+              1,
+              1
+            ],
+            "material": "ic2:machine_block"
+          },
+          {
+            "at": [
+              1,
+              1,
+              1
+            ],
+            "material": "ic2:machine_block"
+          },
+          {
+            "at": [
+              2,
+              1,
+              1
+            ],
+            "material": "ic2:reinforced_glass"
+          },
+          {
+            "at": [
+              1,
+              1,
+              2
+            ],
+            "material": "ic2:advanced_machine_block"
+          },
+          {
+            "at": [
+              1,
+              2,
+              0
+            ],
+            "material": "ic2:machine_block"
+          },
+          {
+            "at": [
+              1,
+              2,
+              1
+            ],
+            "material": "ic2:machine_block"
+          }
+        ],
+        "required_air": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "teardown": "restore"
+      },
+      "collisions": []
+    },
+    "packs": [
+      {
+        "schema": "machine.types.v1",
+        "id": "core:resources",
+        "version": "1.0.0",
+        "title": "Core machine resources",
+        "types": [
+          {
+            "id": "core:fluid",
+            "label": "Fluid",
+            "capabilities": [
+              "storage.fluid"
+            ],
+            "properties": {
+              "amount": {
+                "type": "integer",
+                "unit": "mB",
+                "access": "read",
+                "min": 0
+              },
+              "capacity": {
+                "type": "integer",
+                "unit": "mB",
+                "access": "read",
+                "min": 0
+              }
+            }
+          },
+          {
+            "id": "core:gas",
+            "label": "Gas",
+            "capabilities": [
+              "storage.gas"
+            ],
+            "properties": {
+              "amount": {
+                "type": "integer",
+                "unit": "mB",
+                "access": "read",
+                "min": 0
+              },
+              "capacity": {
+                "type": "integer",
+                "unit": "mB",
+                "access": "read",
+                "min": 0
+              }
+            }
+          },
+          {
+            "id": "core:energy",
+            "label": "Energy",
+            "capabilities": [
+              "storage.energy"
+            ],
+            "properties": {
+              "amount": {
+                "type": "integer",
+                "unit": "energy",
+                "access": "read",
+                "min": 0
+              },
+              "capacity": {
+                "type": "integer",
+                "unit": "energy",
+                "access": "read",
+                "min": 0
+              }
+            }
+          },
+          {
+            "id": "core:items",
+            "label": "Item inventory",
+            "capabilities": [
+              "inventory.items"
+            ],
+            "properties": {
+              "item": {
+                "type": "integer",
+                "unit": "item_id",
+                "access": "read",
+                "min": 0
+              },
+              "count": {
+                "type": "integer",
+                "unit": "items",
+                "access": "read",
+                "min": 0
+              },
+              "capacity": {
+                "type": "integer",
+                "unit": "items",
+                "access": "read",
+                "min": 0
+              }
+            }
+          },
+          {
+            "id": "core:signal",
+            "label": "Boolean signal",
+            "capabilities": [
+              "state.signal"
+            ],
+            "properties": {
+              "value": {
+                "type": "boolean",
+                "access": "read"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "states": [],
+    "actions": [],
+    "transitions": [],
+    "recipes": [],
+    "gui": [
+      {
+        "screen": "menu",
+        "element": "menu",
+        "label": "menu",
+        "role": "screen",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [],
+        "actions": [],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.0",
+        "label": "Player inventory 1",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.1",
+        "label": "Player inventory 2",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.2",
+        "label": "Player inventory 3",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.3",
+        "label": "Player inventory 4",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.4",
+        "label": "Player inventory 5",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.5",
+        "label": "Player inventory 6",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.6",
+        "label": "Player inventory 7",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.7",
+        "label": "Player inventory 8",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.8",
+        "label": "Player inventory 9",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.9",
+        "label": "Player inventory 10",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.10",
+        "label": "Player inventory 11",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.11",
+        "label": "Player inventory 12",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.12",
+        "label": "Player inventory 13",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.13",
+        "label": "Player inventory 14",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.14",
+        "label": "Player inventory 15",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.15",
+        "label": "Player inventory 16",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.16",
+        "label": "Player inventory 17",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.17",
+        "label": "Player inventory 18",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.18",
+        "label": "Player inventory 19",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.19",
+        "label": "Player inventory 20",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.20",
+        "label": "Player inventory 21",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.21",
+        "label": "Player inventory 22",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.22",
+        "label": "Player inventory 23",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.23",
+        "label": "Player inventory 24",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.24",
+        "label": "Player inventory 25",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.25",
+        "label": "Player inventory 26",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.26",
+        "label": "Player inventory 27",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.27",
+        "label": "Player inventory 28",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.28",
+        "label": "Player inventory 29",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.29",
+        "label": "Player inventory 30",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.30",
+        "label": "Player inventory 31",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.31",
+        "label": "Player inventory 32",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.32",
+        "label": "Player inventory 33",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.33",
+        "label": "Player inventory 34",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.34",
+        "label": "Player inventory 35",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      },
+      {
+        "screen": "menu",
+        "element": "player.35",
+        "label": "Player inventory 36",
+        "role": "slot",
+        "fields": {
+          "enabled": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "visible": {
+            "type": "boolean",
+            "access": "read"
+          },
+          "item": {
+            "type": "integer",
+            "access": "read"
+          },
+          "count": {
+            "type": "integer",
+            "access": "read"
+          }
+        },
+        "capabilities": [],
+        "accepts": [
+          "inventory.items"
+        ],
+        "actions": [
+          "click",
+          "right_click"
+        ],
+        "events": {}
+      }
+    ],
+    "bindings": [],
+    "commands": [],
+    "presentation": {
+      "animations": [],
+      "sounds": []
+    },
+    "invariants": [],
+    "scenarios": [],
+    "extensions": {}
+  },
+  "report": {
+    "valid": false,
+    "issues": [
+      {
+        "severity": "error",
+        "code": "missing_resource",
+        "path": "ports.eu_in",
+        "message": "eu"
+      },
+      {
+        "severity": "error",
+        "code": "missing_resource",
+        "path": "ports.pulp_in",
+        "message": "pulp"
+      },
+      {
+        "severity": "error",
+        "code": "missing_resource",
+        "path": "ports.water_out",
+        "message": "water"
+      },
+      {
+        "severity": "error",
+        "code": "missing_resource",
+        "path": "ports.solids_out",
+        "message": "concentrate"
+      },
+      {
+        "severity": "warning",
+        "code": "no_resources",
+        "path": "resources",
+        "message": "Define machine data before implementing bindings"
+      },
+      {
+        "severity": "warning",
+        "code": "no_scenarios",
+        "path": "scenarios",
+        "message": "Declare acceptance scenarios for the mod implementation"
+      }
+    ],
+    "runtime_verified": false
+  },
+  "implementation": {
+    "schema": "machine.implementation.v1",
+    "machine": "ic2hm:industrial-centrifuge",
+    "target": {
+      "game": "Minecraft Beta 1.7.3",
+      "loader": "ModLoaderMP + Forge 1.0.6",
+      "adapter": "visual-only"
+    },
+    "contract_valid": false,
+    "runtime_verified": false,
+    "tasks": [
+      {
+        "id": "structure",
+        "description": "Implement registration, formation, orientations, collision, port hit tests and teardown conservation",
+        "declarations": [
+          "eu_in",
+          "pulp_in",
+          "water_out",
+          "solids_out"
+        ]
+      },
+      {
+        "id": "resources",
+        "description": "Implement resource accounting and declared persistence/synchronization",
+        "declarations": []
+      },
+      {
+        "id": "behavior",
+        "description": "Implement state transitions, guarded actions and atomic recipe input/output handling",
+        "declarations": []
+      },
+      {
+        "id": "gui",
+        "description": "Read bindings and validate GUI commands on the authoritative game side",
+        "declarations": []
+      },
+      {
+        "id": "presentation",
+        "description": "Map state animations and sound events through the target renderer",
+        "declarations": []
+      },
+      {
+        "id": "proof",
+        "description": "Run declared scenarios and invariants against installed mod bytes, including save/reload and multiplayer if supported",
+        "declarations": []
+      }
+    ]
+  },
+  "gui_source": "live_editor"
+}

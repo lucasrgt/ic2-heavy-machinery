@@ -1,0 +1,149 @@
+{
+  "server_generation": "6c14930d-952e-416e-ac6a-2636865d39f8",
+  "project_id": "eab17e8a-a880-f5af-4a39-1bc88a325fe4",
+  "name": "industrial-centrifuge",
+  "save_path": "",
+  "mode": "edit",
+  "edit_revision": "0:0",
+  "camera": {
+    "preview_id": "main",
+    "projection": "perspective",
+    "position": [
+      -79.52531739960443,
+      51.9725012035114,
+      -80.36249568181628
+    ],
+    "target": [
+      0,
+      12,
+      0
+    ],
+    "zoom": 0.19328598299874789,
+    "perspective_position": [
+      -79.52531739960443,
+      51.9725012035114,
+      -80.36249568181628
+    ],
+    "orthographic_position": [
+      38.90259787449727,
+      23.23912070707735,
+      154.5453110868735
+    ]
+  },
+  "projects": [
+    {
+      "id": "890afdbe-f039-0d6c-77c0-870a93c75c46",
+      "name": "CrusherControl",
+      "save_path": "C:/Users/lucas/Documents/Codex/2026-09-07/no-nosso-blockbench-pixel-harness/outputs/CrusherControl.bbmodel",
+      "active": false
+    },
+    {
+      "id": "08a9addf-1508-abfd-0262-37b744a51609",
+      "name": "ie-refinery",
+      "save_path": "C:/Users/lucas/dev/blockbench-pixel-harness/workspace/machines/ie-refinery-validation/ie-refinery.bbmodel",
+      "active": false
+    },
+    {
+      "id": "49e88207-12d0-ae97-4a2f-f36c61a02818",
+      "name": "electrolysis-array",
+      "save_path": "C:\\Users\\lucas\\Pictures\\ic2-multiblocks\\electrolysis-array\\electrolysis-array.bbmodel",
+      "active": false
+    },
+    {
+      "id": "ba8020aa-419b-6243-b36d-8a6e76215270",
+      "name": "surface-workshop-demo",
+      "save_path": "C:\\Users\\lucas\\dev\\blockbench-pixel-harness\\workspace\\surface-workshop-proof\\surface-workshop-demo.bbmodel",
+      "active": false
+    },
+    {
+      "id": "37a4b610-48d2-6b7d-482e-c529e0818997",
+      "name": "fractionation-plant",
+      "save_path": "C:\\Users\\lucas\\Pictures\\ic2-multiblocks\\fractionation-plant\\fractionation-plant.bbmodel",
+      "active": false
+    },
+    {
+      "id": "5fe317af-b853-35ec-ec01-29891baadc16",
+      "name": "IC2 Classic Pack",
+      "save_path": "C:/Users/lucas/dev/minecraft-beta-modding/tools/butter-packs/ic2-v1.00/previews/ic2-classic-gallery.bbmodel",
+      "active": false
+    },
+    {
+      "id": "f0079a05-bc73-bf57-118b-57690f8db9fc",
+      "name": "IC2 Adjustable Glass",
+      "save_path": "C:/Users/lucas/dev/minecraft-beta-modding/tools/butter-packs/ic2-v1.00/previews/glass-resizable.bbmodel",
+      "active": false
+    },
+    {
+      "id": "08ff9f6c-80b5-b64c-029f-4522afcb1ffb",
+      "name": "fractionation-plant-active-v32",
+      "save_path": "C:\\Users\\lucas\\Pictures\\ic2-multiblocks\\fractionation-plant\\fractionation-plant-active-v32.bbmodel",
+      "active": false
+    },
+    {
+      "id": "0666233f-7588-d237-585c-b64d8a6dfaef",
+      "name": "industrial-centrifuge",
+      "save_path": "",
+      "active": false
+    },
+    {
+      "id": "e0baaf3e-805b-8e80-715f-91e5e9b867dc",
+      "name": "harness-asset-quality-proof",
+      "save_path": "",
+      "active": false
+    },
+    {
+      "id": "140630fa-158f-562b-35ad-f0eea65941b2",
+      "name": "harness-asset-quality-proof-v2",
+      "save_path": "",
+      "active": false
+    },
+    {
+      "id": "f2f0c057-d48e-6b5a-8fa0-df5b11d19f4c",
+      "name": "harness-asset-quality-proof-v2",
+      "save_path": "",
+      "active": false
+    },
+    {
+      "id": "afb5fcef-517c-c8dd-508c-f14fae2e6d56",
+      "name": "centrifuge-greenfield",
+      "save_path": "",
+      "active": false
+    },
+    {
+      "id": "effcf725-52f0-3266-7cf1-e406e31a2ca0",
+      "name": "harness-model-style-proof",
+      "save_path": "",
+      "active": false
+    },
+    {
+      "id": "b0895925-1b28-e73e-bc46-51da4bf4272c",
+      "name": "harness-pixel-style-proof",
+      "save_path": "",
+      "active": false
+    },
+    {
+      "id": "006a0132-2a78-d44b-7653-0c136720bf56",
+      "name": "harness-pixel-style-proof",
+      "save_path": "",
+      "active": false
+    },
+    {
+      "id": "8f76a668-574a-5d2a-071e-64864b10af9c",
+      "name": "harness-model-style-proof",
+      "save_path": "",
+      "active": false
+    },
+    {
+      "id": "04fee3f9-268f-100b-7e04-dccac3e17083",
+      "name": "harness-pixel-style-proof",
+      "save_path": "",
+      "active": false
+    },
+    {
+      "id": "eab17e8a-a880-f5af-4a39-1bc88a325fe4",
+      "name": "industrial-centrifuge",
+      "save_path": "",
+      "active": true
+    }
+  ]
+}

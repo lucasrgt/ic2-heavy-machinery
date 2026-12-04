@@ -1,0 +1,26 @@
+{
+  "name": "Industrial Centrifuge",
+  "proposed_blueprint": true,
+  "runtime_verified": false,
+  "dimensions": [3, 3, 3],
+  "master": [1, 0, 2],
+  "trigger": [1, 0, 2],
+  "legend": {
+    "I": "minecraft:iron_block",
+    "M": "ic2:machine_block",
+    "A": "ic2:advanced_machine_block",
+    "G": "ic2:reinforced_glass",
+    ".": "air"
+  },
+  "layers": [
+    ["IMI", "MMG", "IAM"],
+    ["MMG", "MMG", "MA."],
+    ["MMM", "MMM", "..."]
+  ],
+  "ports": {
+    "eu_in": { "cell": [1, 0, 0], "face": "north", "type": "energy", "direction": "input" },
+    "pulp_in": { "cell": [0, 1, 1], "face": "west", "type": "fluid", "direction": "input" },
+    "water_out": { "cell": [2, 0, 1], "face": "east", "type": "fluid", "direction": "output" },
+    "solids_out": { "cell": [1, 0, 2], "face": "south", "type": "item", "direction": "output" }
+  }
+}

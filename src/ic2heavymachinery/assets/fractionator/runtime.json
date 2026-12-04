@@ -1,0 +1,96 @@
+{
+  "schema": "ic2hm.fractionator.runtime.v1",
+  "dimensions": [
+    5,
+    4,
+    3
+  ],
+  "master": [
+    2,
+    1,
+    2
+  ],
+  "constructionSha256": "83d09a334a59707f28d94c8e8b8e04ebe6a575d21fa7c5bd13085455a462fa6e",
+  "modelSha256": "94e979859f745024cd87ae2bf26571c35c06fbd5e51f3bbff86e32e45f2d5b35",
+  "machineContractSha256": "7c071abf5069ef28d499696f719a959e989b47768946e0d7f48d5f683eac18de",
+  "ports": [
+    {
+      "id": "energy",
+      "cell": [
+        2,
+        1,
+        0
+      ],
+      "face": "north",
+      "direction": "input"
+    },
+    {
+      "id": "oil_a",
+      "cell": [
+        4,
+        0,
+        0
+      ],
+      "face": "east",
+      "direction": "input"
+    },
+    {
+      "id": "oil_b",
+      "cell": [
+        4,
+        0,
+        1
+      ],
+      "face": "east",
+      "direction": "input"
+    },
+    {
+      "id": "water",
+      "cell": [
+        4,
+        0,
+        2
+      ],
+      "face": "east",
+      "direction": "input"
+    },
+    {
+      "id": "fuel",
+      "cell": [
+        0,
+        0,
+        1
+      ],
+      "face": "west",
+      "direction": "output"
+    },
+    {
+      "id": "redstone",
+      "cell": [
+        2,
+        0,
+        2
+      ],
+      "face": "south",
+      "direction": "input"
+    }
+  ],
+  "recipeDefaults": {
+    "oilMb": 1000,
+    "waterMb": 100,
+    "fuelMb": 1000,
+    "ticks": 200,
+    "euPerTick": 64
+  },
+  "tanksMb": 16000,
+  "energyEu": 64000,
+  "maxPacketEu": 512,
+  "states": [
+    "unformed",
+    "redstone_off",
+    "input_missing",
+    "output_full",
+    "no_energy",
+    "running"
+  ]
+}

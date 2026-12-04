@@ -1,0 +1,393 @@
+{
+  "screen": "fractionator",
+  "nodes": [
+    {
+      "role": "screen",
+      "name": "fractionator",
+      "index": -1,
+      "attributes": {
+        "id": "fractionator",
+        "label": "Fractionator",
+        "description": "GUI authoring draft. Processing recipe, capacities and runtime wiring are pending."
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.0",
+      "index": 0,
+      "attributes": {
+        "id": "player.0",
+        "label": "Player inventory 1"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.1",
+      "index": 1,
+      "attributes": {
+        "id": "player.1",
+        "label": "Player inventory 2"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.2",
+      "index": 2,
+      "attributes": {
+        "id": "player.2",
+        "label": "Player inventory 3"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.3",
+      "index": 3,
+      "attributes": {
+        "id": "player.3",
+        "label": "Player inventory 4"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.4",
+      "index": 4,
+      "attributes": {
+        "id": "player.4",
+        "label": "Player inventory 5"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.5",
+      "index": 5,
+      "attributes": {
+        "id": "player.5",
+        "label": "Player inventory 6"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.6",
+      "index": 6,
+      "attributes": {
+        "id": "player.6",
+        "label": "Player inventory 7"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.7",
+      "index": 7,
+      "attributes": {
+        "id": "player.7",
+        "label": "Player inventory 8"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.8",
+      "index": 8,
+      "attributes": {
+        "id": "player.8",
+        "label": "Player inventory 9"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.9",
+      "index": 9,
+      "attributes": {
+        "id": "player.9",
+        "label": "Player inventory 10"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.10",
+      "index": 10,
+      "attributes": {
+        "id": "player.10",
+        "label": "Player inventory 11"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.11",
+      "index": 11,
+      "attributes": {
+        "id": "player.11",
+        "label": "Player inventory 12"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.12",
+      "index": 12,
+      "attributes": {
+        "id": "player.12",
+        "label": "Player inventory 13"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.13",
+      "index": 13,
+      "attributes": {
+        "id": "player.13",
+        "label": "Player inventory 14"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.14",
+      "index": 14,
+      "attributes": {
+        "id": "player.14",
+        "label": "Player inventory 15"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.15",
+      "index": 15,
+      "attributes": {
+        "id": "player.15",
+        "label": "Player inventory 16"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.16",
+      "index": 16,
+      "attributes": {
+        "id": "player.16",
+        "label": "Player inventory 17"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.17",
+      "index": 17,
+      "attributes": {
+        "id": "player.17",
+        "label": "Player inventory 18"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.18",
+      "index": 18,
+      "attributes": {
+        "id": "player.18",
+        "label": "Player inventory 19"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.19",
+      "index": 19,
+      "attributes": {
+        "id": "player.19",
+        "label": "Player inventory 20"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.20",
+      "index": 20,
+      "attributes": {
+        "id": "player.20",
+        "label": "Player inventory 21"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.21",
+      "index": 21,
+      "attributes": {
+        "id": "player.21",
+        "label": "Player inventory 22"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.22",
+      "index": 22,
+      "attributes": {
+        "id": "player.22",
+        "label": "Player inventory 23"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.23",
+      "index": 23,
+      "attributes": {
+        "id": "player.23",
+        "label": "Player inventory 24"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.24",
+      "index": 24,
+      "attributes": {
+        "id": "player.24",
+        "label": "Player inventory 25"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.25",
+      "index": 25,
+      "attributes": {
+        "id": "player.25",
+        "label": "Player inventory 26"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.26",
+      "index": 26,
+      "attributes": {
+        "id": "player.26",
+        "label": "Player inventory 27"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.27",
+      "index": 27,
+      "attributes": {
+        "id": "player.27",
+        "label": "Player inventory 28"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.28",
+      "index": 28,
+      "attributes": {
+        "id": "player.28",
+        "label": "Player inventory 29"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.29",
+      "index": 29,
+      "attributes": {
+        "id": "player.29",
+        "label": "Player inventory 30"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.30",
+      "index": 30,
+      "attributes": {
+        "id": "player.30",
+        "label": "Player inventory 31"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.31",
+      "index": 31,
+      "attributes": {
+        "id": "player.31",
+        "label": "Player inventory 32"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.32",
+      "index": 32,
+      "attributes": {
+        "id": "player.32",
+        "label": "Player inventory 33"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.33",
+      "index": 33,
+      "attributes": {
+        "id": "player.33",
+        "label": "Player inventory 34"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.34",
+      "index": 34,
+      "attributes": {
+        "id": "player.34",
+        "label": "Player inventory 35"
+      }
+    },
+    {
+      "role": "slot",
+      "name": "player.35",
+      "index": 35,
+      "attributes": {
+        "id": "player.35",
+        "label": "Player inventory 36"
+      }
+    },
+    {
+      "role": "progress",
+      "name": "progress",
+      "index": -1,
+      "attributes": {
+        "ic2.source": "ic2.GuiExtractor.a(float)",
+        "ic2.fill-rule": "gaugeProgressScaled(24)+1 width; GUI (79,34), source (176,14), height 16.",
+        "id": "progress",
+        "label": "Processing progress"
+      }
+    },
+    {
+      "role": "energy",
+      "name": "energy",
+      "index": -1,
+      "attributes": {
+        "ic2.source-transform": "Original pixels quarter-turned; fixed light direction on end caps.",
+        "id": "energy",
+        "label": "Stored energy (EU)",
+        "capabilities": "energy.store,energy.inspect"
+      }
+    },
+    {
+      "role": "tank",
+      "name": "water",
+      "index": -1,
+      "attributes": {
+        "id": "water",
+        "label": "Water",
+        "capabilities": "fluid.store,fluid.inspect"
+      }
+    },
+    {
+      "role": "tank",
+      "name": "feed",
+      "index": -1,
+      "attributes": {
+        "id": "feed",
+        "label": "Feedstock",
+        "capabilities": "fluid.store,fluid.inspect",
+        "description": "Proposed inlet buffer. Feedstock and recipe remain to be defined."
+      }
+    },
+    {
+      "role": "tank",
+      "name": "fuel",
+      "index": -1,
+      "attributes": {
+        "id": "fuel",
+        "label": "Fuel",
+        "capabilities": "fluid.store,fluid.inspect",
+        "description": "Refined fuel buffer; amber level independent of machine activity."
+      }
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "name": "rail_w",
+    "face": "up",
+    "size": [
+      4,
+      36
+    ],
+    "region": "found_metal",
+    "rw": 48,
+    "rh": 8
+  },
+  {
+    "name": "rail_w",
+    "face": "down",
+    "size": [
+      4,
+      36
+    ],
+    "region": "found_metal",
+    "rw": 48,
+    "rh": 8
+  },
+  {
+    "name": "rail_e",
+    "face": "up",
+    "size": [
+      4,
+      36
+    ],
+    "region": "found_metal",
+    "rw": 48,
+    "rh": 8
+  },
+  {
+    "name": "rail_e",
+    "face": "down",
+    "size": [
+      4,
+      36
+    ],
+    "region": "found_metal",
+    "rw": 48,
+    "rh": 8
+  },
+  {
+    "name": "fibre_rise",
+    "face": "north",
+    "size": [
+      4,
+      18
+    ],
+    "region": "glass_fibre",
+    "rw": 16,
+    "rh": 16
+  },
+  {
+    "name": "fibre_rise",
+    "face": "south",
+    "size": [
+      4,
+      18
+    ],
+    "region": "glass_fibre",
+    "rw": 16,
+    "rh": 16
+  },
+  {
+    "name": "fibre_rise",
+    "face": "east",
+    "size": [
+      4,
+      18
+    ],
+    "region": "glass_fibre",
+    "rw": 16,
+    "rh": 16
+  },
+  {
+    "name": "fibre_rise",
+    "face": "west",
+    "size": [
+      4,
+      18
+    ],
+    "region": "glass_fibre",
+    "rw": 16,
+    "rh": 16
+  },
+  {
+    "name": "hopper",
+    "face": "up",
+    "size": [
+      12,
+      12
+    ],
+    "region": "found_metal",
+    "rw": 48,
+    "rh": 8
+  },
+  {
+    "name": "hopper",
+    "face": "down",
+    "size": [
+      12,
+      12
+    ],
+    "region": "found_metal",
+    "rw": 48,
+    "rh": 8
+  },
+  {
+    "name": "chute",
+    "face": "up",
+    "size": [
+      6,
+      16
+    ],
+    "region": "found_metal",
+    "rw": 48,
+    "rh": 8
+  },
+  {
+    "name": "chute",
+    "face": "down",
+    "size": [
+      6,
+      16
+    ],
+    "region": "found_metal",
+    "rw": 48,
+    "rh": 8
+  }
+]

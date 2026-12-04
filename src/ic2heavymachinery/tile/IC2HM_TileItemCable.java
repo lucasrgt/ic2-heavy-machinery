@@ -53,35 +53,8 @@ public class IC2HM_TileItemCable extends TileEntity implements IInventory, Aero_
         return Aero_SideConfig.get(sideConfig, side, Aero_SideConfig.TYPE_ITEM);
     }
 
-    private boolean canSendTo(int side, TileEntity te) {
-        if (!Aero_SideConfig.canOutput(getSideMode(side))) return false;
-        int oppSide = Aero_SideConfig.oppositeSide(side);
-        if (te instanceof Aero_ISideConfigurable) {
-            int neighborMode = Aero_SideConfig.get(((Aero_ISideConfigurable) te).getSideConfig(), oppSide, Aero_SideConfig.TYPE_ITEM);
-            if (!Aero_SideConfig.canInput(neighborMode)) return false;
-        }
-        // If target declares slot access, it must have insert slots
-        if (te instanceof Aero_ISlotAccess) {
-            int[] insertSlots = ((Aero_ISlotAccess) te).getInsertSlots();
-            if (insertSlots != null && insertSlots.length == 0) return false;
-        }
-        return true;
-    }
-
     private boolean canReceiveFrom(int side) {
         return Aero_SideConfig.canInput(getSideMode(side));
-    }
-
-    private int[] getExtractSlotsFor(TileEntity te) {
-        if (te instanceof Aero_ISlotAccess) return ((Aero_ISlotAccess) te).getExtractSlots();
-        if (te instanceof TileEntityFurnace) return new int[]{2};
-        return null;
-    }
-
-    private int[] getInsertSlotsFor(TileEntity te) {
-        if (te instanceof Aero_ISlotAccess) return ((Aero_ISlotAccess) te).getInsertSlots();
-        if (te instanceof TileEntityFurnace) return new int[]{0};
-        return null;
     }
 
     private boolean isItemCable(TileEntity te) {
@@ -97,7 +70,7 @@ public class IC2HM_TileItemCable extends TileEntity implements IInventory, Aero_
             TileEntity te = Aero_PortRegistry.resolveHandler(worldObj, nx, ny, nz);
             if (te == null) continue;
             if (isItemCable(te)) return true;
-            if (te instanceof IInventory && canSendTo(side, te)) return true;
+            if (te instanceof IInventory && IC2HM_ItemCableTransfer.canSend(this, side, te)) return true;
         }
         return false;
     }
@@ -133,30 +106,11 @@ public class IC2HM_TileItemCable extends TileEntity implements IInventory, Aero_
                     if (eSlots == null || eSlots.length == 0) continue;
                 }
                 if (!hasViableOutput(xCoord + d[0], yCoord + d[1], zCoord + d[2])) continue;
-                IInventory inv = (IInventory) te;
-                int[] extractSlots = getExtractSlotsFor(te);
-                if (extractSlots != null) {
-                    for (int slot : extractSlots) {
-                        ItemStack stack = inv.getStackInSlot(slot);
-                        if (stack != null) {
-                            int amount = Math.min(transferRate, stack.stackSize);
-                            buffer = inv.decrStackSize(slot, amount);
-                            cooldown = TRANSFER_COOLDOWN;
-                            lastReceivedFrom = side;
-                            return;
-                        }
-                    }
-                } else {
-                    for (int slot = 0; slot < inv.getSizeInventory(); slot++) {
-                        ItemStack stack = inv.getStackInSlot(slot);
-                        if (stack != null) {
-                            int amount = Math.min(transferRate, stack.stackSize);
-                            buffer = inv.decrStackSize(slot, amount);
-                            cooldown = TRANSFER_COOLDOWN;
-                            lastReceivedFrom = side;
-                            return;
-                        }
-                    }
+                buffer = IC2HM_ItemCableTransfer.extract(te, transferRate);
+                if (buffer != null) {
+                    cooldown = TRANSFER_COOLDOWN;
+                    lastReceivedFrom = side;
+                    return;
                 }
             }
             return;
@@ -172,7 +126,7 @@ public class IC2HM_TileItemCable extends TileEntity implements IInventory, Aero_
             if (!Aero_SideConfig.canOutput(getSideMode(side))) continue;
             int[] d = DIRS[side];
             TileEntity te = Aero_PortRegistry.resolveHandler(worldObj, xCoord + d[0], yCoord + d[1], zCoord + d[2]);
-            if (te == null || !canSendTo(side, te)) continue;
+            if (te == null || !IC2HM_ItemCableTransfer.canSend(this, side, te)) continue;
 
             if (isItemCable(te)) {
                 IC2HM_TileItemCable other = (IC2HM_TileItemCable) te;
@@ -197,75 +151,11 @@ public class IC2HM_TileItemCable extends TileEntity implements IInventory, Aero_
                 }
             } else if (te instanceof IInventory) {
                 IInventory inv = (IInventory) te;
-                int[] insertSlots = getInsertSlotsFor(te);
-                buffer = addToInventory(inv, buffer, insertSlots);
+                int[] insertSlots = IC2HM_ItemCableTransfer.getInsertSlotsFor(te);
+                buffer = IC2HM_ItemCableTransfer.addToInventory(inv, buffer, insertSlots, transferRate);
                 if (buffer == null) lastReceivedFrom = -1;
             }
         }
-    }
-
-    private ItemStack addToInventory(IInventory inv, ItemStack stack, int[] slots) {
-        // Limit by transfer rate
-        int maxToInsert = Math.min(transferRate, stack.stackSize);
-        ItemStack toInsert;
-        ItemStack remainder = null;
-        if (maxToInsert < stack.stackSize) {
-            toInsert = new ItemStack(stack.itemID, maxToInsert, stack.getItemDamage());
-            remainder = new ItemStack(stack.itemID, stack.stackSize - maxToInsert, stack.getItemDamage());
-        } else {
-            toInsert = stack;
-        }
-
-        ItemStack leftover = insertIntoSlots(inv, toInsert, slots);
-        if (leftover != null && remainder != null) {
-            remainder.stackSize += leftover.stackSize;
-            return remainder;
-        }
-        if (leftover != null) return leftover;
-        return remainder;
-    }
-
-    private ItemStack insertIntoSlots(IInventory inv, ItemStack stack, int[] slots) {
-        if (slots != null) {
-            for (int i : slots) {
-                ItemStack existing = inv.getStackInSlot(i);
-                if (existing != null && existing.itemID == stack.itemID && existing.getItemDamage() == stack.getItemDamage()) {
-                    int space = existing.getMaxStackSize() - existing.stackSize;
-                    if (space > 0) {
-                        int toAdd = Math.min(stack.stackSize, space);
-                        existing.stackSize += toAdd;
-                        stack.stackSize -= toAdd;
-                        if (stack.stackSize <= 0) return null;
-                    }
-                }
-            }
-            for (int i : slots) {
-                if (inv.getStackInSlot(i) == null) {
-                    inv.setInventorySlotContents(i, stack);
-                    return null;
-                }
-            }
-        } else {
-            for (int i = 0; i < inv.getSizeInventory(); i++) {
-                ItemStack existing = inv.getStackInSlot(i);
-                if (existing != null && existing.itemID == stack.itemID && existing.getItemDamage() == stack.getItemDamage()) {
-                    int space = existing.getMaxStackSize() - existing.stackSize;
-                    if (space > 0) {
-                        int toAdd = Math.min(stack.stackSize, space);
-                        existing.stackSize += toAdd;
-                        stack.stackSize -= toAdd;
-                        if (stack.stackSize <= 0) return null;
-                    }
-                }
-            }
-            for (int i = 0; i < inv.getSizeInventory(); i++) {
-                if (inv.getStackInSlot(i) == null) {
-                    inv.setInventorySlotContents(i, stack);
-                    return null;
-                }
-            }
-        }
-        return stack;
     }
 
     // === IInventory (single slot buffer) ===

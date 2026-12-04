@@ -1,0 +1,75 @@
+{
+  "info": {
+    "project": {
+      "name": "industrial-centrifuge.reopen",
+      "uuid": "68312b2a-da11-bc99-55ef-8c608f0a7315",
+      "save_path": "C:/Users/lucas/dev/minecraft-beta-modding/mods/authoral/ic2-heavy-machinery/art/industrial-centrifuge/industrial-centrifuge.reopen.bbmodel"
+    },
+    "format": {
+      "id": "free",
+      "name": "Generic Model"
+    },
+    "resolution": {
+      "texture_width": 16,
+      "texture_height": 16
+    },
+    "counts": {
+      "cubes": 85,
+      "meshes": 11,
+      "groups": 9,
+      "textures": 2,
+      "outliner_elements": 96
+    },
+    "root_groups": [
+      {
+        "name": "structure",
+        "uuid": "dbf2468b-7e1a-5d10-c3db-c69656e2f840",
+        "children": 24
+      },
+      {
+        "name": "skid",
+        "uuid": "3148532f-b94c-ca87-4118-a02158285de1",
+        "children": 12
+      },
+      {
+        "name": "drum",
+        "uuid": "0dcb6372-3c6d-4eec-4dbe-6b576546579e",
+        "children": 17
+      },
+      {
+        "name": "motor",
+        "uuid": "62d2d696-4931-44be-961e-6f9b7f1e9d3f",
+        "children": 2
+      },
+      {
+        "name": "cabinet",
+        "uuid": "99f8b33c-c1b1-daad-f63e-f7de2bd94ab3",
+        "children": 13
+      },
+      {
+        "name": "tank",
+        "uuid": "115736a7-8f9f-f4ea-5da2-5411c416058f",
+        "children": 8
+      },
+      {
+        "name": "power",
+        "uuid": "d3f40758-a766-2f6c-7aed-b251d7254d45",
+        "children": 5
+      },
+      {
+        "name": "solids",
+        "uuid": "a41fcf68-5909-773b-f069-903c0f6b1a02",
+        "children": 7
+      },
+      {
+        "name": "pulp_line",
+        "uuid": "c8a64036-6d27-f987-0cd5-b14fa6899a55",
+        "children": 8
+      }
+    ]
+  },
+  "audit": {
+    "ok": false,
+    "issues": 54
+  }
+}
